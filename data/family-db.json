@@ -1,0 +1,2769 @@
+{
+  "$schema": "./schema.json",
+  "schemaVersion": "2.0",
+  "meta": {
+    "title": "Our Family Archive",
+    "monogram": "FA",
+    "subtitle": "Spain · Turkey · Iraq · Siberia · Birobidzhan · Israel · USA",
+    "residenceNote": "David, Inessa & Elon live in the United States",
+    "readOnly": true,
+    "roots": {
+      "david": "david_tsedaka",
+      "inna": "inna_vladykina",
+      "elon": "elon_tsedaka"
+    },
+    "branches": {
+      "tsedaka": {
+        "label": "Tsedaka",
+        "legend": "Tsedaka (Spain → Turkey → Israel)",
+        "color": "#B87D4B"
+      },
+      "ambar": {
+        "label": "Ambar",
+        "legend": "Amber / Ambar (Hai, Iraq → Israel)",
+        "color": "#5E7F6E"
+      },
+      "vladykina": {
+        "label": "Vladykin / Miller",
+        "legend": "Vladykin / Miller / Skalnik (Russia)",
+        "color": "#5C7FA1"
+      },
+      "modern": {
+        "label": "Combined / Modern",
+        "legend": "Combined / Modern (David & Elon)",
+        "color": "#231F1B"
+      }
+    },
+    "immediateFamilyStrip": [
+      {
+        "personId": "inna_vladykina",
+        "label": "Inna (Inessa Vladykina / Vladykin)",
+        "summary": "Wife · b. Apr 15, 1986 · Russian Federation",
+        "branch": "vladykina",
+        "rootSwitch": "inna"
+      },
+      {
+        "personId": "elon_tsedaka",
+        "label": "Elon Mark Tsedaka",
+        "summary": "Son · b. Jun 20, 2022 · United States",
+        "branch": "modern",
+        "rootSwitch": "elon"
+      },
+      {
+        "personId": "vered_tsedaka",
+        "label": "Vered Tsedaka",
+        "summary": "Sister · b. Jun 7, 1977 · m. Assaf Zimmermann (Eyal, Maor, Noami)",
+        "branch": "tsedaka"
+      },
+      {
+        "personId": "evgeniy_vladykin",
+        "label": "Evgeniy Vladykin",
+        "summary": "Inna’s Brother · b. Dec 10, 1996",
+        "branch": "vladykina"
+      }
+    ]
+  },
+  "snapshots": {
+    "demir_hisar_1949": {
+      "title": "MyHeritage — Demir Hisar Manifest (Aug 31, 1949, Page 204)",
+      "content": "Source: MyHeritage — Israel, Immigration Lists, 1919–1974 (Record 11018-508248)\nPublication: 1949, Page 204 | Viewer image: 202 of 225 | Manifest sheet: - 3 -\nShip: דמיר-היסר (Demir Hisar) | Arrival: August 31, 1949\nOrigin (ditto row 124): תורכיה (Turkey — no specific city listed)\nDestination (ditto row 182): שער עליה (Sha'ar HaAliyah intake camp, Haifa)\n\nRow 183: צדקה | דוד | 1917 | אברהם / מזל-טוב | [תורכיה] | 101258 | 49610 | [שער עליה]\nRow 184: \"    | חיה | 1911 | (clearly written חיה, not חווה; no Fanny/פאני listed)\nRow 185: \"    | מזל-טוב | 1937 | (age 12 in 1949 — matches Matilda/Mazal b. 1937)\nRow 186: \"    | סולטנה | 1931 | (age ~18 in 1949; no separate notes)\n\nAdjacent sheets checked (201 & 203): No Suzana/Shoshana (b. 1939) listed.\nNote: Marked PROBABLE pending confirmation of Avraham/Mazal-Tov and Sultana (1931)."
+    },
+    "iraq_ambar_1951": {
+      "title": "MyHeritage — Iraqi עמבר Airlift Records (July 1951)",
+      "content": "Source: MyHeritage — Israel, Immigration Lists, 1919–1974 (colid-11018)\nSearch: Hebrew surname אמבר / עמבר (Iraq-to-Israel arrivals by airplane, July 1951)\nNote: No exact match for Yacov + Sultana + Eliyahu/Zamir/Ovadya/Ira yet.\n\n1) July 8, 1951 (1951, Page 28, image 25/279) — עירק (by airplane)\n   סלמן עמבר (b. ~1892; parents יצחק, טובה) | לולו (b. ~1900)\n   מוריס (b. ~1933) | יצחק (b. ~1945)\n\n2) July 10, 1951 (1951, Page 35, image 32/279) — עירק (by airplane)\n   ציון עמבר (b. ~1910; parents צלח, מסעודה) | נעומה (b. ~1910)\n   צבאח (b. ~1938) | סועד עמבר (b. ~1940, age 11)\n\n3) July 20, 1951 (1951, Page 62, image 59/279) — עירק (by airplane)\n   שפיקה עמבר (b. 1913; parents יצחק, רבקה)"
+    },
+    "etsi_14": {
+      "title": "JewishGen Sephardim.com Namelist — Tsedaka(31/4/14)",
+      "content": "Source: JewishGen Sephardim.com Namelist (22,524 records, Harry Stein z\"l)\nExact entry: Tsedaka(31/4/14)\nCode (31) = ETSI (Sephardic Genealogical and Historical Review, France, 1998–2009)\nVolume 4, Issue n°14 — September 2001:\n- \"Marriages and engagements announcements records from the newspaper 'El Tiempo' of Istanbul\" by Claude Missistrano [French, English summary]\n- \"'Short' stories of a 'great' family: About some Toledanos in Tangier\" by Philip Abensur\n- \"The Jewish Community of Zante in the 1890's\" by Laurence Abensur-Hazan"
+    },
+    "miller_2013": {
+      "title": "Birobidzhaner Shtern — «Жизнь на полном ходу» (Apr 16, 2013)",
+      "content": "Source: Birobidzhaner Shtern — \"Жизнь на полном ходу\" (April 16, 2013), interview \"Фамилия как гордость\" by Sergei Revutsky\nDirect URL: https://www.gazetaeao.ru/zhizn-na-polnom-hodu/\nVerified quote: \"В Биробиджане похоронены два моих деда — Борис Миллер и Владимир Скальник, а также бабушка Сима Скальник.\"\n\n- Boris Izrailevich Miller (Buzi Miller, born Ber Meyler): Apr 21, 1913 (Kopai, Ukraine) – Jan 25, 1988 (Birobidzhan, USSR).\n- Wife: Anna Abramovna Miller.\n- Children: Mark (eldest son, factory/agency director, memoirist; z\"l), Sofya (teacher of Russian language & literature), Izrail (poet, Moscow as of 2013).\n- Mark's in-laws (wife's parents): Vladimir Skalnik and Sima Skalnik.\n- Mark's children: Alexander Miller (surgeon & chief urologist of Khabarovsk Krai; son Boris Miller + daughter) and Evelina (cultural studies scholar focusing on Jewish history in Siberia & the Far East).\n- Honor: Miller Street (ulitsa Millera) and Boris Miller Square (2013 centenary) in Birobidzhan."
+    }
+  },
+  "people": {
+    "david_tsedaka": {
+      "id": "david_tsedaka",
+      "name": "David Tsedaka",
+      "surname": "Tsedaka",
+      "relation": "Self",
+      "branch": "modern",
+      "dates": "b. Mar 1984",
+      "birthplace": "Haifa, Israel",
+      "residence": "Odessa, Florida, United States",
+      "status": "PROVEN",
+      "fatherId": "avraham_tsedaka",
+      "motherId": "nira_amber",
+      "spouseIds": ["inna_vladykina"],
+      "story": "Born in Haifa, Israel in March 1984. Married to Inna (Inessa) Vladykina and father of Elon Mark Tsedaka. Lives with his family in Odessa, Florida.",
+      "sources": [
+        "User-provided family details",
+        "Profile record"
+      ],
+      "notes": "Sister: Vered Tsedaka. Spouse: Inna (Inessa) Vladykina. Son: Elon Mark Tsedaka. Residence: Odessa, Florida.",
+      "docs": [
+        {
+          "title": "Immediate Family & Birth Details",
+          "type": "Family Record",
+          "status": "User-Provided",
+          "note": "Born March 1984 in Haifa, Israel. Sister: Vered Tsedaka (b. Jun 7, 1977, Israel), m. Assaf Zimmermann (b. Israel); children Eyal, Maor, Noami (born & live in London, UK). Lives in the United States (Odessa, FL) with wife Inna (Inessa Vladykina / Vladykin, b. Apr 15, 1986, Russian Federation) and son Elon Mark Tsedaka (b. Jun 20, 2022, United States)."
+        },
+        {
+          "title": "Sephardim.com Namelist — Tsedaka(31/4/14)",
+          "type": "Archival Index",
+          "status": "Direct Link",
+          "url": "https://jewishgen.org/databases/sephardic/SephardimComNames.html",
+          "note": "Exact paternal surname index entry pointing to ETSI Vol. 4, Issue 14 (Sep 2001).",
+          "snapshotId": "etsi_14"
+        },
+        {
+          "title": "Consolidated Baghdadi Jewish Surnames Index (1874–2001)",
+          "type": "Archival Index",
+          "status": "Direct Link",
+          "url": "https://avotaynuonline.com/2020/08/baghdadi-consolidated-jewish-surnames-index-1874-2001/",
+          "note": "Documents the maternal surname Ambar alongside Anbar, Ambarji, and Anbarji."
+        }
+      ]
+    },
+    "avraham_tsedaka": {
+      "id": "avraham_tsedaka",
+      "name": "Avraham (Nisim) Tsedaka",
+      "surname": "Tsedaka",
+      "relation": "Father",
+      "branch": "tsedaka",
+      "dates": "b. Dec 17, 1949",
+      "birthplace": "Israel",
+      "residence": "Haifa, Israel",
+      "status": "PROVEN",
+      "fatherId": "david_tsedaka_sr",
+      "motherId": "hava_tsedaka",
+      "spouseIds": ["nira_amber"],
+      "story": "Born in Israel on December 17, 1949. Son of David Tsedaka and Hava (Fanny) Tsedaka. Married to Nira (Ira) Amber; father of David Tsedaka and Vered Tsedaka.",
+      "sources": [
+        "User-provided family details"
+      ],
+      "notes": "Born in Israel — exclude Turkish records for Avraham (Nisim) himself. Siblings: Matilda (Mazal, b. 1937), Suzana → Shoshana (b. 1939).",
+      "docs": [
+        {
+          "title": "Birth Record Note (December 17, 1949, Israel)",
+          "type": "Family Record",
+          "status": "User-Provided",
+          "note": "Born in Israel on December 17, 1949 (12/17/1949). Turkish records are excluded for Avraham (Nisim) himself."
+        }
+      ]
+    },
+    "nira_amber": {
+      "id": "nira_amber",
+      "name": "Nira (Ira) Amber",
+      "surname": "Amber",
+      "relation": "Mother",
+      "branch": "ambar",
+      "dates": "b. Jun 9, 1952",
+      "birthplace": "Israel (Hai, Iraq heritage)",
+      "residence": "",
+      "status": "PROVEN",
+      "fatherId": "yacov_amber",
+      "motherId": "sultana_amber",
+      "spouseIds": ["avraham_tsedaka"],
+      "story": "Born in Israel on June 9, 1952. Daughter of Yacov Amber and Sultana Amber, whose family came from Hai, Iraq and settled in Ashkelon, Israel. Married to Avraham (Nisim) Tsedaka; mother of David Tsedaka and Vered Tsedaka.",
+      "sources": [
+        "User-provided family details",
+        "Consolidated Baghdadi Jewish Surnames Index (1874–2001)"
+      ],
+      "notes": "Siblings: Eliyahu, Zamir, Ornat (Suad), Ovadya, David Amber (certified electrical inspector, Hod HaSharon — אמבר הנדסת חשמל בע\"מ; m. Batya; kids: Kobi, Moran; half-son: Jonathan Tintinger). Add birth year and year the family arrived in Ashkelon.",
+      "docs": [
+        {
+          "title": "Maternal Family Details (Hai, Iraq → Ashkelon)",
+          "type": "Family Record",
+          "status": "User-Provided",
+          "note": "Daughter of Yacov and Sultana Amber. Siblings: Eliyahu, Zamir, Ornat (Suad), and Ovadya (possibly born in Iraq)."
+        },
+        {
+          "title": "MyHeritage — Iraqi עמבר Airlift Records (July 1951)",
+          "type": "Immigration Ledgers",
+          "status": "Archived Snapshot",
+          "url": "https://www.myheritage.com/research/record-11018-737497/%D7%A1%D7%95%D7%A2%D7%93-%D7%A2%D7%9E%D7%91%D7%A8-in-israel-immigration-lists",
+          "note": "Three Iraq-to-Israel airlift clusters found under עמבר (with ayin), including a Suad Amber (b. ~1940). Embedded transcript saved locally.",
+          "snapshotId": "iraq_ambar_1951"
+        },
+        {
+          "title": "Consolidated Baghdadi Jewish Surnames Index (1874–2001)",
+          "type": "Archival Index",
+          "status": "Direct Link",
+          "url": "https://avotaynuonline.com/2020/08/baghdadi-consolidated-jewish-surnames-index-1874-2001/",
+          "note": "732 Iraqi Jewish surnames including Ambar, Ambarji, Anbar, and Anbarji."
+        },
+        {
+          "title": "Iraqi Jewish Archive (IJA)",
+          "type": "Digital Archive",
+          "status": "Direct Link",
+          "url": "https://ijarchive.org/",
+          "note": "Historic Iraqi Jewish community records, school lists, and papers."
+        }
+      ]
+    },
+    "david_tsedaka_sr": {
+      "id": "david_tsedaka_sr",
+      "name": "David Tsedaka",
+      "surname": "Tsedaka",
+      "relation": "Paternal Grandfather",
+      "branch": "tsedaka",
+      "dates": "b. ~1917 (probable) · Imm. Aug 31, 1949",
+      "birthplace": "Turkey (grandparents from Spain)",
+      "residence": "Sha’ar HaAliyah → Beit Lid → Haifa, Israel",
+      "status": "PROVEN",
+      "fatherId": null,
+      "motherId": null,
+      "spouseIds": ["hava_tsedaka"],
+      "story": "Born in Turkey; his grandparents came from Spain. Married to Hava (Fanny) Tsedaka. Probable 1949 immigration match (MyHeritage 11018-508248, Page 204): דוד צדקה (b. 1917), arrived August 31, 1949 on the Demir Hisar to Sha’ar HaAliyah with חיה (b. 1911), מזל-טוב (b. 1937), and סולטנה (b. 1931); parents listed as אברהם and מזל-טוב. Later worked in Haifa at the Shell Palestine pesticide plant, which became Paz (Paz Chemicals / Pazchem) after Shell withdrew from Israel in 1957.",
+      "sources": [
+        "User-provided family details",
+        "MyHeritage record 11018-508248 (Demir Hisar, Aug 31, 1949)",
+        "Sephardim.com Namelist — Tsedaka(31/4/14)"
+      ],
+      "notes": "Hebrew surname confirmed: צדקה. Verify scanned Page 204 of 1949 Demir Hisar ledger for Suzana (b. 1939) and Chaya (חיה) vs. Hava (חווה). ? To validate: Galante (1940, Vol. IV, p. 21) records a general Sedaka family in Çeşme, Turkey (Izmir Province), 19th–early 20th c. — no given names, spouses, or parents listed.",
+      "docs": [
+        {
+          "title": "Demir Hisar Manifest — דוד צדקה (Aug 31, 1949, Page 204)",
+          "type": "Immigration Ledger",
+          "status": "Archived Snapshot",
+          "url": "https://www.myheritage.com/research/record-11018-508248/%D7%93%D7%95%D7%93-%D7%A6%D7%93%D7%A7%D7%94-in-israel-immigration-lists",
+          "note": "Probable match: b. 1917, parents אברהם & מזל-טוב, arrived with חיה (1911), מזל-טוב (1937), and סולטנה (1931). Embedded transcript saved locally.",
+          "snapshotId": "demir_hisar_1949"
+        },
+        {
+          "title": "HaTzofeh (Aug 1, 1949) — Demir Hisar Turkey → Haifa Route",
+          "type": "Newspaper Report",
+          "status": "Direct Link",
+          "url": "https://www.nli.org.il/he/newspapers/?a=d&d=hzh19490801-01.2.52&l=he",
+          "note": "Confirms Turkish ship דמיר היסר (Demir Hisar) carried Jewish immigrants from Turkey to Haifa Port in summer 1949 (338 passengers on the late-July sailing alongside Aktan and Amasya)."
+        },
+        {
+          "title": "? To Validate — Galante (1940): Sedaka Family in Çeşme",
+          "type": "Unconfirmed Lead",
+          "status": "Unverified (?)",
+          "url": "https://www.sephardicgen.com/databases/turkeygalanteSrchFrm.html",
+          "note": "Abraham Galante, Histoire des Juifs de Turquie (Vol. IV, p. 21): lists a general Sedaka family living in Çeşme (Izmir Province, Turkey) in the 19th–early 20th century. No given names, spouses, or parents recorded."
+        },
+        {
+          "title": "Sephardim.com Namelist — Tsedaka(31/4/14)",
+          "type": "Archival Index",
+          "status": "Direct Link",
+          "url": "https://jewishgen.org/databases/sephardic/SephardimComNames.html",
+          "note": "Exact citation pointing to ETSI Vol. 4, Issue 14 (\"El Tiempo\" of Istanbul marriage/engagement records).",
+          "snapshotId": "etsi_14"
+        },
+        {
+          "title": "ETSI Issue n°14 Archive Listing (Sephardic Genealogical Society)",
+          "type": "Journal Reference",
+          "status": "Direct Link",
+          "url": "https://www.sephardic.world/archives",
+          "note": "Confirms September 2001 table of contents featuring Claude Missistrano’s Istanbul \"El Tiempo\" index."
+        },
+        {
+          "title": "JewishGen Turkey Database",
+          "type": "Regional Archive",
+          "status": "Direct Link",
+          "url": "https://www.jewishgen.org/databases/Turkey/",
+          "note": "Izmir 1831–1832 census (1,043 rows), 1820–1933 marriage notebooks (11,308 rows), ketubot (84), and JOWBR burials (14,297)."
+        },
+        {
+          "title": "Paz Oil Company — Shell Palestine → Paz History (Haifa)",
+          "type": "Historical Context",
+          "status": "Direct Link",
+          "url": "https://en.wikipedia.org/wiki/Paz_Oil_Company",
+          "note": "Documents Shell Palestine (operating from 1927, headquartered in Haifa), Shell’s 1957 withdrawal from Israel, and its transition to Paz (Paz Chemicals / Pazchem)."
+        },
+        {
+          "title": "Turkish Jews in Israel (1949 Aliyah Wave)",
+          "type": "Historical Context",
+          "status": "Direct Link",
+          "url": "https://en.wikipedia.org/wiki/Turkish_Jews_in_Israel",
+          "note": "Documents the March 1949 recognition of Israel and 26,000 Turkish Jews immigrating in 1949."
+        },
+        {
+          "title": "Ma’abarat Beit Lid (Shvut Am) — Historical Record",
+          "type": "Historical Context",
+          "status": "Direct Link",
+          "url": "https://maabarot-story.org/maabarot/%D7%A4%D7%A8%D7%93%D7%A1%D7%99%D7%94-%D7%A9%D7%91%D7%95%D7%AA-%D7%A2%D7%9D/",
+          "note": "Transit camp history (~12,000 in July 1949, ~14,000 in Sep 1949; operated through 1967)."
+        }
+      ]
+    },
+    "hava_tsedaka": {
+      "id": "hava_tsedaka",
+      "name": "Hava (Fanny) Tsedaka",
+      "surname": "Tsedaka",
+      "relation": "Paternal Grandmother",
+      "branch": "tsedaka",
+      "dates": "Immigrated 1949",
+      "birthplace": "Turkey (grandparents from Spain)",
+      "residence": "Beit Lid ma’abara, Israel",
+      "status": "PROVEN",
+      "fatherId": null,
+      "motherId": "sultana_tsedaka",
+      "spouseIds": ["david_tsedaka_sr"],
+      "story": "Born in Turkey; her grandparents came from Spain. Daughter of Sultana Tsedaka and wife of David Tsedaka. Known by the Sephardic double name Hava / Fanny (Funny). Arrived in Israel in 1949 and settled at Ma’abarat Beit Lid (Shvut Am).",
+      "sources": [
+        "User-provided family details",
+        "Turkish Jews in Israel (1949 wave)"
+      ],
+      "notes": "Mother: Sultana Tsedaka. Children: Avraham (Nisim), Matilda (Mazal, b. 1937), Suzana → Shoshana (b. 1939).",
+      "docs": [
+        {
+          "title": "Demir Hisar Manifest — Row 184 (חיה, b. 1911)",
+          "type": "Immigration Ledger",
+          "status": "Archived Snapshot",
+          "url": "https://www.myheritage.com/research/record-11018-508248/%D7%93%D7%95%D7%93-%D7%A6%D7%93%D7%A7%D7%94-in-israel-immigration-lists",
+          "note": "Row 184 clearly reads חיה (not חווה), with no Fanny/פאני listed. Verify with family whether this matches Hava/Fanny.",
+          "snapshotId": "demir_hisar_1949"
+        },
+        {
+          "title": "Ma’abarat Beit Lid (Shvut Am) — Historical Record",
+          "type": "Historical Context",
+          "status": "Direct Link",
+          "url": "https://maabarot-story.org/maabarot/%D7%A4%D7%A8%D7%93%D7%A1%D7%99%D7%94-%D7%A9%D7%91%D7%95%D7%AA-%D7%A2%D7%9D/",
+          "note": "Transit camp history where David and Hava/Fanny settled after arriving in 1949."
+        }
+      ]
+    },
+    "yacov_amber": {
+      "id": "yacov_amber",
+      "name": "Yacov Amber",
+      "surname": "Amber",
+      "relation": "Maternal Grandfather",
+      "branch": "ambar",
+      "dates": "Dates pending",
+      "birthplace": "Hai (Al-Hayy), Wasit, Iraq",
+      "residence": "Ashkelon ma’abara, Israel",
+      "status": "PROVEN",
+      "fatherId": "ezra_ambar",
+      "motherId": "rachel_ambar",
+      "spouseIds": ["sultana_amber"],
+      "story": "Husband of Sultana Amber. Son of Ezra Ambar and Rachel Ambar, confirmed by Eliyahu Amber. From Hai (Al-Hayy) in Wasit Governorate, Iraq. Flew from Baghdad to Lod in December 1950 aboard a “Constellation” aircraft during Operation Ezra and Nehemiah (most 1950 charters operated via Nicosia, Cyprus) and settled in a ma’abara in Ashkelon (Migdal), Israel.",
+      "sources": [
+        "User-provided family details (Eli Ambar)",
+        "Consolidated Baghdadi Jewish Surnames Index (1874–2001)"
+      ],
+      "notes": "Parents: Ezra & Rachel Ambar (עזרא ורחל אמבר). Children: Ira, Eliyahu, Zamir, Ornat (Suad), Ovadya, David. Check CZA/ISA Dec 1950 arrival lists.",
+      "docs": [
+        {
+          "title": "Consolidated Baghdadi Jewish Surnames Index (1874–2001)",
+          "type": "Archival Index",
+          "status": "Direct Link",
+          "url": "https://avotaynuonline.com/2020/08/baghdadi-consolidated-jewish-surnames-index-1874-2001/",
+          "note": "Documents Ambar, Ambarji, Anbar, and Anbarji across 1892/1899 Ottoman lists and 1951 denationalization register."
+        },
+        {
+          "title": "Ma’abarot Ashkelon (Migdal) — Historical Record",
+          "type": "Historical Context",
+          "status": "Direct Link",
+          "url": "https://he.wikipedia.org/wiki/%D7%9E%D7%A2%D7%91%D7%A8%D7%AA_%D7%90%D7%A9%D7%A7%D7%9C%D7%95%D7%9F_(%D7%9E%D7%92%27%D7%93%D7%9C)",
+          "note": "Camps A, B, and C opened August 1950 and housed Iraqi Jewish families through August 1959."
+        },
+        {
+          "title": "MyHeritage — Iraqi עמבר Airlift Records (July 1951)",
+          "type": "Immigration Ledgers",
+          "status": "Archived Snapshot",
+          "url": "https://www.myheritage.com/research/collection/israel-immigration-lists/colid-11018",
+          "note": "No exact match for Yacov Amber yet; embedded July 1951 עמבר airlift families saved for cross-checking.",
+          "snapshotId": "iraq_ambar_1951"
+        },
+        {
+          "title": "JewishGen Iraq Database (Burial Ledger 1949–2001)",
+          "type": "Regional Archive",
+          "status": "Direct Link",
+          "url": "https://www.jewishgen.org/databases/Iraq/",
+          "note": "1,856 Baghdad burials + JOWBR Iraq (1,894 records)."
+        }
+      ]
+    },
+    "sultana_amber": {
+      "id": "sultana_amber",
+      "name": "Sultana Amber",
+      "surname": "Samra / Amber",
+      "relation": "Maternal Grandmother",
+      "branch": "ambar",
+      "dates": "Dates pending",
+      "birthplace": "Hai (Al-Hayy), Wasit, Iraq",
+      "residence": "Ashkelon ma’abara, Israel",
+      "status": "PROVEN",
+      "fatherId": "eliyahu_samra",
+      "motherId": "julia_samra",
+      "spouseIds": ["yacov_amber"],
+      "relatedLinks": [
+        {
+          "personId": "daoud_samra",
+          "label": "Uncle (1877–1960)"
+        }
+      ],
+      "story": "Wife of Yacov Amber; maiden surname Samra (סמרה / סמרא, Arabic for brunette), verified in the Consolidated Baghdadi Jewish Surnames Index (1874–2001). Daughter of Eliyahu Samra and Julia Samra, and niece of Judge Daoud (David) Samra (1877–1960, Vice President of the Iraqi Supreme Court), confirmed by Eliyahu Amber. From Hai (Al-Hayy), Iraq; arrived via the December 1950 Baghdad→Lod airlift during Operation Ezra and Nehemiah and settled in Ashkelon (Migdal), Israel.",
+      "sources": [
+        "User-provided family details (Eli Ambar)",
+        "Consolidated Baghdadi Jewish Surnames Index (1874–2001)",
+        "Hebrew Wikipedia: דאוד סמרה"
+      ],
+      "notes": "Parents: Eliyahu & Julia Samra (אליהו וג׳וליה סמרה). Uncle: Judge Daoud (David) Samra (דאוד סמרה). Children: Ira, Eliyahu, Zamir, Ornat (Suad), Ovadya, David.",
+      "docs": [
+        {
+          "title": "Geni — Farha Ambar (Baghdad Sasson Tree, 1831)",
+          "type": "Unconfirmed Lead",
+          "status": "Not Linked",
+          "url": "https://www.geni.com/people/Khalifa-Khelef-Sasson/5234983889920136245",
+          "note": "19th-century Baghdadi family tree containing the Ambar surname; no confirmed link to Hai, Iraq."
+        },
+        {
+          "title": "Ma’abarot Ashkelon (Migdal) — Historical Record",
+          "type": "Historical Context",
+          "status": "Direct Link",
+          "url": "https://he.wikipedia.org/wiki/%D7%9E%D7%A2%D7%91%D7%A8%D7%AA_%D7%90%D7%A9%D7%A7%D7%9C%D7%95%D7%9F_(%D7%9E%D7%92%27%D7%93%D7%9C)",
+          "note": "Settlement history of the Ashkelon transit camps (1950–1959)."
+        }
+      ]
+    },
+    "sultana_tsedaka": {
+      "id": "sultana_tsedaka",
+      "name": "Sultana Tsedaka",
+      "surname": "Tsedaka",
+      "relation": "Paternal Great-Grandmother",
+      "branch": "tsedaka",
+      "dates": "Dates pending",
+      "birthplace": "Turkey (heritage from Spain)",
+      "residence": "",
+      "status": "PROVEN",
+      "fatherId": null,
+      "motherId": null,
+      "spouseIds": [],
+      "story": "Paternal great-grandmother of David Tsedaka and mother of Hava (Fanny) Tsedaka. Cleanly separate from Sultana Amber from Hai, Iraq. Sultana was a common Ottoman Sephardic given name in Istanbul, Izmir, and Anatolian communities.",
+      "sources": [
+        "User-provided family details"
+      ],
+      "notes": "Identify her maiden surname (via ketubah or gravestone bat [father’s name]) to open a new Sephardic branch alongside Tsedaka / Sedaka.",
+      "docs": [
+        {
+          "title": "Demir Hisar Manifest Note — סולטנה (b. 1931) vs. Older Sultana",
+          "type": "Immigration Ledger",
+          "status": "Archived Snapshot",
+          "url": "https://www.myheritage.com/research/record-11018-508248/%D7%93%D7%95%D7%93-%D7%A6%D7%93%D7%A7%D7%94-in-israel-immigration-lists",
+          "note": "Row 186 lists a סולטנה צדקה born 1931 (age ~18)—too young to be Hava’s mother unless a clerical error or older namesake.",
+          "snapshotId": "demir_hisar_1949"
+        },
+        {
+          "title": "JewishGen Turkey Database",
+          "type": "Regional Archive",
+          "status": "Direct Link",
+          "url": "https://www.jewishgen.org/databases/Turkey/",
+          "note": "Best repository to search for Hava/Fanny’s Turkish ketubah or gravestone listing Sultana’s maiden surname."
+        }
+      ]
+    },
+    "ezra_ambar": {
+      "id": "ezra_ambar",
+      "name": "Ezra Ambar",
+      "surname": "Ambar",
+      "relation": "Maternal Great-Grandfather",
+      "branch": "ambar",
+      "dates": "Dates pending",
+      "birthplace": "Iraq",
+      "residence": "",
+      "status": "PROVEN",
+      "fatherId": null,
+      "motherId": null,
+      "spouseIds": ["rachel_ambar"],
+      "story": "Father of Yacov Amber and husband of Rachel Ambar, confirmed by Eliyahu Amber. The Ambar surname appears in the Consolidated Baghdadi Jewish Surnames Index (1874–2001).",
+      "sources": [
+        "User-provided family details (Eli Ambar)",
+        "Consolidated Baghdadi Jewish Surnames Index (1874–2001)"
+      ],
+      "notes": "Confirm birth/death years, exact town in Iraq, and whether he ever immigrated to Israel.",
+      "docs": []
+    },
+    "rachel_ambar": {
+      "id": "rachel_ambar",
+      "name": "Rachel Ambar",
+      "surname": "Ambar",
+      "relation": "Maternal Great-Grandmother",
+      "branch": "ambar",
+      "dates": "Dates pending",
+      "birthplace": "Iraq",
+      "residence": "",
+      "status": "PROVEN",
+      "fatherId": null,
+      "motherId": null,
+      "spouseIds": ["ezra_ambar"],
+      "story": "Mother of Yacov Amber and wife of Ezra Ambar, confirmed by Eliyahu Amber.",
+      "sources": [
+        "User-provided family details (Eli Ambar)"
+      ],
+      "notes": "Confirm maiden surname, birth/death years, and exact town in Iraq.",
+      "docs": []
+    },
+    "eliyahu_samra": {
+      "id": "eliyahu_samra",
+      "name": "Eliyahu Samra",
+      "surname": "Samra",
+      "relation": "Maternal Great-Grandfather",
+      "branch": "ambar",
+      "dates": "Dates pending",
+      "birthplace": "Iraq (probable)",
+      "residence": "",
+      "status": "PROVEN",
+      "fatherId": null,
+      "motherId": null,
+      "spouseIds": ["julia_samra"],
+      "relatedLinks": [
+        {
+          "personId": "daoud_samra",
+          "label": "Brother (probable)"
+        }
+      ],
+      "story": "Father of Sultana Amber and husband of Julia Samra, confirmed by Eliyahu Amber. Brother of Judge Daoud (David) Samra (1877–1960, Vice President of the Iraqi Supreme Court) if the uncle tie is paternal.",
+      "sources": [
+        "User-provided family details (Eli Ambar)",
+        "Consolidated Baghdadi Jewish Surnames Index (1874–2001)"
+      ],
+      "notes": "Confirm birth/death years and confirm Eliyahu Samra’s exact sibling link to Judge Daoud Samra.",
+      "docs": []
+    },
+    "julia_samra": {
+      "id": "julia_samra",
+      "name": "Julia Samra",
+      "surname": "Samra",
+      "relation": "Maternal Great-Grandmother",
+      "branch": "ambar",
+      "dates": "Dates pending",
+      "birthplace": "Iraq (probable)",
+      "residence": "",
+      "status": "PROVEN",
+      "fatherId": null,
+      "motherId": null,
+      "spouseIds": ["eliyahu_samra"],
+      "story": "Mother of Sultana Amber and wife of Eliyahu Samra, confirmed by Eliyahu Amber.",
+      "sources": [
+        "User-provided family details (Eli Ambar)"
+      ],
+      "notes": "Confirm maiden surname, birth/death years, and whether she ever immigrated to Israel.",
+      "docs": []
+    },
+    "inna_vladykina": {
+      "id": "inna_vladykina",
+      "name": "Inna (Inessa) Vladykina",
+      "surname": "Vladykina",
+      "relation": "Wife",
+      "branch": "vladykina",
+      "dates": "b. Apr 15, 1986",
+      "birthplace": "Russian Federation",
+      "residence": "United States (Odessa, Florida)",
+      "status": "PROVEN",
+      "fatherId": "valeriy_vladykin",
+      "motherId": "evelina_vladykina",
+      "spouseIds": ["david_tsedaka"],
+      "story": "Born April 15, 1986 in the Russian Federation. Daughter of Valeriy Vladykin and Evelina Vladykina; sister of Evgeniy Vladykin. Married to David Tsedaka and mother of Elon Mark Tsedaka. Lives with her family in Odessa, Florida.",
+      "sources": [
+        "User-provided family details"
+      ],
+      "notes": "Alternate surname spelling: Vladykin. Parents: Valeriy Vladykin (b. 08/18/1959) & Evelina Vladykina (b. 08/17/1964). Brother: Evgeniy Vladykin (b. 12/10/1996). Next step: add city/region in the Russian Federation and grandparents’ names.",
+      "docs": [
+        {
+          "title": "Immediate Family & Birth Details",
+          "type": "Family Record",
+          "status": "User-Provided",
+          "note": "Born April 15, 1986 (04/15/1986) in the Russian Federation. Parents: Valeriy Vladykin (b. Aug 18, 1959) and Evelina Vladykina née Miller (b. Aug 17, 1964). Brother: Evgeniy Vladykin (b. Dec 10, 1996). Lives in the United States (Odessa, FL) with husband David Tsedaka and son Elon Mark Tsedaka."
+        }
+      ]
+    },
+    "valeriy_vladykin": {
+      "id": "valeriy_vladykin",
+      "name": "Valeriy Vladykin",
+      "surname": "Vladykin",
+      "relation": "Inna’s Father",
+      "branch": "vladykina",
+      "dates": "b. Aug 18, 1959",
+      "birthplace": "Russian Federation (city pending)",
+      "residence": "",
+      "status": "PROVEN",
+      "fatherId": "leonid_vladykin",
+      "motherId": "evgeniya_vladykina",
+      "spouseIds": ["evelina_vladykina"],
+      "story": "Born August 18, 1959. Son of Leonid Vladykin and Evgeniya Vladykina. Married to Evelina Vladykina; father of Inna (Inessa) Vladykina and Evgeniy Vladykin.",
+      "sources": [
+        "User-provided family details"
+      ],
+      "notes": "Parents: Leonid Vladykin & Evgeniya Vladykina (Dobchur, Irkutsk Oblast). Siblings: Tamara (sons: Sergey, Ivan), Alla, Ellena. Children: Inna (Inessa) Vladykina (b. 04/15/1986), Evgeniy Vladykin (b. 12/10/1996).",
+      "docs": [
+        {
+          "title": "Birth Record Note (August 18, 1959)",
+          "type": "Family Record",
+          "status": "User-Provided",
+          "note": "Born August 18, 1959 (08/18/1959). Father of Inna (Inessa) Vladykina and Evgeniy Vladykin. City/region pending."
+        }
+      ]
+    },
+    "evelina_vladykina": {
+      "id": "evelina_vladykina",
+      "name": "Evelina Vladykina",
+      "surname": "Vladykina",
+      "relation": "Inna’s Mother",
+      "branch": "vladykina",
+      "dates": "b. Aug 17, 1964",
+      "birthplace": "Birobidzhan / Russian Federation",
+      "residence": "",
+      "status": "PROVEN",
+      "fatherId": "mark_miller_sr",
+      "motherId": "svetlana_miller",
+      "spouseIds": ["valeriy_vladykin"],
+      "story": "Born August 17, 1964. Married to Valeriy Vladykin; mother of Inna (Inessa) Vladykina and Evgeniy Vladykin. Daughter of Mark Borisovich Miller and granddaughter of Soviet Yiddish writer Boris (Buzi) Miller (1913–1988). Cultural studies scholar focusing on Jewish history in Siberia and the Far East who published research on her grandfather. Sister of Alexander Miller.",
+      "sources": [
+        "User-provided family details",
+        "Birobidzhaner Shtern (2013 interview with Alexander Markovich Miller)",
+        "Research summary: Historical Birabejan Origins"
+      ],
+      "notes": "Children: Inna (Inessa) Vladykina (b. 04/15/1986), Evgeniy Vladykin (b. 12/10/1996). Brother: Alexander Miller (children: Boris Miller and a daughter).",
+      "docs": [
+        {
+          "title": "Birth Record Note (August 17, 1964)",
+          "type": "Family Record",
+          "status": "User-Provided",
+          "note": "Born August 17, 1964 (08/17/1964). Daughter of Mark Borisovich Miller; married to Valeriy Vladykin."
+        },
+        {
+          "title": "Birobidzhaner Shtern (Apr 16, 2013) — «Жизнь на полном ходу»",
+          "type": "Newspaper Interview",
+          "status": "Direct Link",
+          "url": "https://www.gazetaeao.ru/zhizn-na-polnom-hodu/",
+          "note": "Full article by Anatoly Rabinovich & interview «Фамилия как гордость» with Alexander Miller (names Evelina, Mark, Boris, Anna Abramovna, and the Skalnik grandparents).",
+          "snapshotId": "miller_2013"
+        }
+      ]
+    },
+    "leonid_vladykin": {
+      "id": "leonid_vladykin",
+      "name": "Leonid Vladykin",
+      "surname": "Vladykin",
+      "relation": "Paternal Grandfather (Inna)",
+      "branch": "vladykina",
+      "dates": "Dates pending",
+      "birthplace": "USSR / Russian Federation (city pending)",
+      "residence": "Dobchur (Добчур), Bratsky District, Irkutsk Oblast, Russia",
+      "status": "PROVEN",
+      "fatherId": null,
+      "motherId": null,
+      "spouseIds": ["evgeniya_vladykina"],
+      "story": "Father of Valeriy Vladykin; husband of Evgeniya Vladykina. Lives in Dobchur (Добчур), a rural village (~1,069 residents in the 2010 census) in Bratsky District, Irkutsk Oblast, Eastern Siberia, Russia (historically part of Tanguysky District). Public searches found no confirmed indexed biography matching Leonid & Evgeniya Vladykin together.",
+      "sources": [
+        "User-provided family details"
+      ],
+      "notes": "Spouse: Evgeniya Vladykina. Children: Valeriy Vladykin (b. Aug 18, 1959), Tamara (sons: Sergey, Ivan), Alla, Ellena. Add patronymic and birth year to narrow archival searches.",
+      "docs": [
+        {
+          "title": "Family Record — Leonid Vladykin",
+          "type": "Family Record",
+          "status": "User-Provided",
+          "note": "Father of Valeriy Vladykin (b. Aug 18, 1959); husband of Evgeniya Vladykina. No confirmed public record linking Leonid & Evgeniya Vladykin found yet."
+        }
+      ]
+    },
+    "evgeniya_vladykina": {
+      "id": "evgeniya_vladykina",
+      "name": "Evgeniya Vladykina",
+      "surname": "Vladykina",
+      "relation": "Paternal Grandmother (Inna)",
+      "branch": "vladykina",
+      "dates": "Dates pending",
+      "birthplace": "USSR / Russian Federation (city pending)",
+      "residence": "Dobchur (Добчур), Bratsky District, Irkutsk Oblast, Russia",
+      "status": "PROVEN",
+      "fatherId": null,
+      "motherId": null,
+      "spouseIds": ["leonid_vladykin"],
+      "story": "Mother of Valeriy Vladykin; wife of Leonid Vladykin. Lives in Dobchur (Добчур), Bratsky District, Irkutsk Oblast, Eastern Siberia, Russia (near Tanguy, ~1,069 residents in the 2010 census). Public searches found no confirmed match linking Evgeniya Vladykina to Leonid Vladykin online.",
+      "sources": [
+        "User-provided family details"
+      ],
+      "notes": "Spouse: Leonid Vladykin. Children: Valeriy Vladykin (b. Aug 18, 1959), Tamara (sons: Sergey, Ivan), Alla, Ellena. Add maiden surname, patronymic, and dates.",
+      "docs": [
+        {
+          "title": "Family Record — Evgeniya Vladykina",
+          "type": "Family Record",
+          "status": "User-Provided",
+          "note": "Mother of Valeriy Vladykin (b. Aug 18, 1959); wife of Leonid Vladykin."
+        }
+      ]
+    },
+    "mark_miller_sr": {
+      "id": "mark_miller_sr",
+      "name": "Mark Borisovich Miller",
+      "surname": "Miller",
+      "relation": "Maternal Grandfather (Inna)",
+      "branch": "vladykina",
+      "dates": "Deceased (z\"l)",
+      "birthplace": "Birobidzhan, USSR (probable)",
+      "residence": "Birobidzhan",
+      "status": "PROVEN",
+      "fatherId": "boris_miller",
+      "motherId": "anna_miller",
+      "spouseIds": ["svetlana_miller"],
+      "story": "Eldest son of Boris (Buzi) Miller and Anna Abramovna. Father of Evelina and Alexander Miller. Worked for many years as a director of various factories and agencies, and wrote memoirs after retiring. Remembered as \"Mark Miller, z\\\"l\" in the acknowledgments to Broken Heart / Broken Wholeness for his crucial help with Birobidzhan archival records. Much of the public record of Boris Miller’s labor-camp years and 1956 rehabilitation came from Mark and his mother.",
+      "sources": [
+        "Birobidzhaner Shtern (2013 interview)",
+        "Broken Heart / Broken Wholeness acknowledgments"
+      ],
+      "notes": "Siblings: Sofya (Russian language & literature teacher) and Izrail (poet, lived in Moscow as of 2013). Son: Alexander Miller. Daughter: Evelina. In-laws: Vladimir and Sima Skalnik.",
+      "docs": [
+        {
+          "title": "Birobidzhaner Shtern (Apr 16, 2013) — «Жизнь на полном ходу»",
+          "type": "Newspaper Interview",
+          "status": "Direct Link",
+          "url": "https://www.gazetaeao.ru/zhizn-na-polnom-hodu/",
+          "note": "Documents Mark Borisovich Miller (eldest son of Boris & Anna Miller) and his role preserving Birobidzhan family memories.",
+          "snapshotId": "miller_2013"
+        }
+      ]
+    },
+    "svetlana_miller": {
+      "id": "svetlana_miller",
+      "name": "Svetlana Miller",
+      "surname": "Skalnik",
+      "relation": "Maternal Grandmother (Inna)",
+      "branch": "vladykina",
+      "dates": "Dates pending",
+      "birthplace": "USSR / Russian Federation",
+      "residence": "",
+      "status": "PROVEN",
+      "fatherId": "vladimir_skalnik",
+      "motherId": "sima_skalnik",
+      "spouseIds": ["mark_miller_sr"],
+      "story": "Wife of Mark Borisovich Miller and mother of Evelina Vladykina (née Miller) and Alexander Miller. First name provided by family; the April 16, 2013 Birobidzhaner Shtern interview identifies her parents as Vladimir and Sima Skalnik (both buried in Birobidzhan).",
+      "sources": [
+        "User-provided family details",
+        "Birobidzhaner Shtern (Apr 16, 2013 interview with Alexander Markovich Miller)"
+      ],
+      "notes": "Parents: Vladimir Skalnik and Sima Skalnik (buried in Birobidzhan). Brother (validated by Inna & public records): Viktor (\"Vity\") Vladimirovich Skalnik — Japanese-to-Russian translator; sons Veniamin Viktorovich Skalnik (b. 1970, Moscow theater director) & Ken (Japan). Sister: Daria (Dora) Urina (née Skalnik) — directed Birobidzhan Jewish Sunday School (opened Sep 19, 1990; 160 students); subject of 2018 Sefer Center emigration correspondence study; sons Vitaliy Urin/Ourin (verified) & Yuri Urin/Ourin in Be’er Sheva, Israel.",
+      "docs": [
+        {
+          "title": "Birobidzhaner Shtern (Apr 16, 2013) — Skalnik Family Reference",
+          "type": "Newspaper Interview",
+          "status": "Direct Link",
+          "url": "https://www.gazetaeao.ru/zhizn-na-polnom-hodu/",
+          "note": "First name Svetlana provided by family. The 2013 interview names her parents as Vladimir and Sima Skalnik (buried in Birobidzhan).",
+          "snapshotId": "miller_2013"
+        }
+      ]
+    },
+    "boris_miller": {
+      "id": "boris_miller",
+      "name": "Boris (Buzi) Miller",
+      "surname": "Miller",
+      "relation": "Maternal Great-Grandfather (Inna)",
+      "branch": "vladykina",
+      "dates": "Apr 21, 1913 – Jan 25, 1988",
+      "birthplace": "Kopai, Ukraine (Podolia Gov.)",
+      "residence": "Birobidzhan, USSR",
+      "status": "PROVEN",
+      "fatherId": null,
+      "motherId": null,
+      "spouseIds": ["anna_miller"],
+      "story": "Prominent Soviet Yiddish writer, poet, playwright, and journalist—born Ber Meyler and known by his pen name Buzi Miller. Studied at Kharkiv Pedagogical Institute (1932) and Lenin Moscow Pedagogical Institute; assigned to Birobidzhan in 1936. Joined the Union of Soviet Writers and editorial board of Forpost (1938). Served as editor-in-chief of Birobidzhaner Shtern (1941–1948). Arrested in 1949 during Stalin’s crackdown on Yiddish culture and sentenced in 1950 to 10 years in labor camps; released and rehabilitated in 1956. Later served on the editorial board of Sovetish Heymland. Honored in Birobidzhan with Miller Street (ulitsa Millera) and Boris Miller Square (2013).",
+      "sources": [
+        "Birobidzhaner Shtern archives & 2013 centenary booklet",
+        "Research summary: Historical Birabejan Origins"
+      ],
+      "notes": "Notable works: He Is from Birobidzhan (play), Under the Rainbow, Brothers / Native Land (1965), To Each Generation Its Own (1980), The Clear Spring (1984), While a Person Lives (1986), and the camp poem \"To My Son\" (Sep 1954).",
+      "docs": [
+        {
+          "title": "Birobidzhaner Shtern (Apr 16, 2013) — «Жизнь на полном ходу»",
+          "type": "Newspaper Interview",
+          "status": "Direct Link",
+          "url": "https://www.gazetaeao.ru/zhizn-na-polnom-hodu/",
+          "note": "Centenary feature on Boris (Buzi) Miller, pen name D. Ritter, address ul. Torgovaya 13, 1954 camp poems «Сыну» & «Сосна», and family interview.",
+          "snapshotId": "miller_2013"
+        }
+      ]
+    },
+    "anna_miller": {
+      "id": "anna_miller",
+      "name": "Anna Abramovna Miller",
+      "surname": "Miller",
+      "relation": "Maternal Great-Grandmother (Inna)",
+      "branch": "vladykina",
+      "dates": "Dates pending",
+      "birthplace": "USSR (city pending)",
+      "residence": "Birobidzhan, USSR",
+      "status": "PROVEN",
+      "fatherId": null,
+      "motherId": null,
+      "spouseIds": ["boris_miller"],
+      "story": "Wife of Boris (Buzi) Miller and mother of Mark, Sofya, and Izrail. Along with her son Mark, she preserved and shared the family’s recollections of Boris Miller’s 1949–1956 labor-camp years and rehabilitation.",
+      "sources": [
+        "Birobidzhaner Shtern (2013 interview)"
+      ],
+      "notes": "Add maiden surname, birth/death dates, and parents’ names.",
+      "docs": [
+        {
+          "title": "Birobidzhaner Shtern (Apr 16, 2013) — «Жизнь на полном ходу»",
+          "type": "Newspaper Interview",
+          "status": "Direct Link",
+          "url": "https://www.gazetaeao.ru/zhizn-na-polnom-hodu/",
+          "note": "Confirms Anna Abramovna as wife of Boris Izrailevich Miller and mother of Mark, Sofya, and Izrail.",
+          "snapshotId": "miller_2013"
+        }
+      ]
+    },
+    "vladimir_skalnik": {
+      "id": "vladimir_skalnik",
+      "name": "Vladimir Skalnik",
+      "surname": "Skalnik",
+      "relation": "Maternal Great-Grandfather (Inna)",
+      "branch": "vladykina",
+      "dates": "Dates pending",
+      "birthplace": "USSR / Russian Federation",
+      "residence": "",
+      "status": "PROVEN",
+      "fatherId": null,
+      "motherId": null,
+      "spouseIds": ["sima_skalnik"],
+      "story": "Father-in-law of Mark Borisovich Miller (father of Mark’s wife), named in the 2013 Birobidzhaner Shtern interview with his grandson Alexander Markovich Miller.",
+      "sources": [
+        "Birobidzhaner Shtern (2013 interview with Alexander Markovich Miller)"
+      ],
+      "notes": "Married to Sima Skalnik (both buried in Birobidzhan). Children: Svetlana Miller (née Skalnik), Viktor (\"Vity\") Vladimirovich Skalnik, and Daria (Dora) Urina (née Skalnik) — sons Vitaliy & Yuri Urin (Ourin), Be’er Sheva, Israel. 1941 historical note: Skalnik relatives on the Jewish side killed in Romanovskoye village near Zhytomyr, Ukraine.",
+      "docs": [
+        {
+          "title": "Birobidzhaner Shtern (Apr 16, 2013) — «Жизнь на полном ходу»",
+          "type": "Newspaper Interview",
+          "status": "Direct Link",
+          "url": "https://www.gazetaeao.ru/zhizn-na-polnom-hodu/",
+          "note": "Names Vladimir Skalnik as Alexander Miller’s grandfather buried in Birobidzhan.",
+          "snapshotId": "miller_2013"
+        },
+        {
+          "title": "Perspectum (May 17, 2024) — Veniamin Skalnik Interview",
+          "type": "Newspaper Interview",
+          "status": "Direct Link",
+          "url": "https://perspectum.info/veniamin-skalnik/",
+          "note": "Confirms Viktor (“Vity”) Skalnik from Birobidzhan, wife Yutaka Ishijima (Tokyo), sons Veniamin (b. 1970) & Ken (Japan), and 1941 Zhytomyr (Romanovskoye) Skalnik family history."
+        },
+        {
+          "title": "FantLab — Viktor Vladimirovich Skalnik Translations",
+          "type": "Archival Bibliography",
+          "status": "Direct Link",
+          "url": "https://fantlab.ru/translator4931",
+          "note": "Bibliography confirming patronymic Vladimirovich (son of Vladimir Skalnik) and Japanese-to-Russian literary translations."
+        },
+        {
+          "title": "Pushkin Theater — Veniamin Skalnik Bio",
+          "type": "Biography",
+          "status": "Direct Link",
+          "url": "https://teatrpushkin.ru/en/persona/detail/skalnik-veniamin/",
+          "note": "Official theater biography confirming birth date Jan 1, 1970."
+        },
+        {
+          "title": "Birobidzhanskaya Zvezda (Jul 21, 2021) — Daria Urina & 1990 School",
+          "type": "Newspaper Article",
+          "status": "Direct Link",
+          "url": "https://www.gazetaeao.ru/pust-tyotya-sonya-poet-tam-pesni/",
+          "note": "Documents the Jewish Sunday School opened Sep 19, 1990 in Birobidzhan under the direction of Daria Urina (160 children enrolled)."
+        },
+        {
+          "title": "Birobidzhaner Shtern (Jul 25, 2012) — «Пока не поздно»",
+          "type": "Newspaper Article",
+          "status": "Direct Link",
+          "url": "https://www.gazetaeao.ru/poka-ne-pozdno/",
+          "note": "Lists Daria Urina among the founders of the Jewish cultural revival in Birobidzhan."
+        },
+        {
+          "title": "Sefer Center (2018) — Dora (Daria) Urina Correspondence",
+          "type": "Conference Program (PDF)",
+          "status": "Direct Link",
+          "url": "https://sefercenter.org/rus/education/international_conferences/2018_%D0%98%D1%82%D0%BE%D0%B3%D0%BE%D0%B2%D0%B0%D1%8F_%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B0.pdf",
+          "note": "Maria Shishigina paper on the correspondence of Emmanuil Shtern and Dora (Daria) Urina as a source on Birobidzhan emigrants in Israel."
+        }
+      ]
+    },
+    "sima_skalnik": {
+      "id": "sima_skalnik",
+      "name": "Sima Skalnik",
+      "surname": "Skalnik",
+      "relation": "Maternal Great-Grandmother (Inna)",
+      "branch": "vladykina",
+      "dates": "Dates pending",
+      "birthplace": "USSR / Russian Federation",
+      "residence": "",
+      "status": "PROVEN",
+      "fatherId": null,
+      "motherId": null,
+      "spouseIds": ["vladimir_skalnik"],
+      "story": "Mother-in-law of Mark Borisovich Miller (mother of Mark’s wife), named in the 2013 Birobidzhaner Shtern interview with her grandson Alexander Markovich Miller.",
+      "sources": [
+        "Birobidzhaner Shtern (2013 interview with Alexander Markovich Miller)"
+      ],
+      "notes": "Married to Vladimir Skalnik (both buried in Birobidzhan). Children: Svetlana Miller (née Skalnik), Viktor (\"Vity\") Vladimirovich Skalnik, and Daria (Dora) Urina (née Skalnik) — sons Vitaliy & Yuri Urin (Ourin), Be’er Sheva, Israel.",
+      "docs": [
+        {
+          "title": "Birobidzhaner Shtern (Apr 16, 2013) — «Жизнь на полном ходу»",
+          "type": "Newspaper Interview",
+          "status": "Direct Link",
+          "url": "https://www.gazetaeao.ru/zhizn-na-polnom-hodu/",
+          "note": "Names Sima Skalnik as Alexander Miller’s grandmother buried in Birobidzhan.",
+          "snapshotId": "miller_2013"
+        },
+        {
+          "title": "Perspectum (May 17, 2024) — Veniamin Skalnik Interview",
+          "type": "Newspaper Interview",
+          "status": "Direct Link",
+          "url": "https://perspectum.info/veniamin-skalnik/",
+          "note": "Confirms Viktor (“Vity”) Skalnik from Birobidzhan, wife Yutaka Ishijima (Tokyo), sons Veniamin (b. 1970) & Ken (Japan), and 1941 Zhytomyr (Romanovskoye) Skalnik family history."
+        },
+        {
+          "title": "FantLab — Viktor Vladimirovich Skalnik Translations",
+          "type": "Archival Bibliography",
+          "status": "Direct Link",
+          "url": "https://fantlab.ru/translator4931",
+          "note": "Bibliography confirming patronymic Vladimirovich (son of Vladimir Skalnik) and Japanese-to-Russian literary translations."
+        },
+        {
+          "title": "Pushkin Theater — Veniamin Skalnik Bio",
+          "type": "Biography",
+          "status": "Direct Link",
+          "url": "https://teatrpushkin.ru/en/persona/detail/skalnik-veniamin/",
+          "note": "Official theater biography confirming birth date Jan 1, 1970."
+        },
+        {
+          "title": "Birobidzhanskaya Zvezda (Jul 21, 2021) — Daria Urina & 1990 School",
+          "type": "Newspaper Article",
+          "status": "Direct Link",
+          "url": "https://www.gazetaeao.ru/pust-tyotya-sonya-poet-tam-pesni/",
+          "note": "Documents the Jewish Sunday School opened Sep 19, 1990 in Birobidzhan under the direction of Daria Urina (160 children enrolled)."
+        },
+        {
+          "title": "Birobidzhaner Shtern (Jul 25, 2012) — «Пока не поздно»",
+          "type": "Newspaper Article",
+          "status": "Direct Link",
+          "url": "https://www.gazetaeao.ru/poka-ne-pozdno/",
+          "note": "Lists Daria Urina among the founders of the Jewish cultural revival in Birobidzhan."
+        },
+        {
+          "title": "Sefer Center (2018) — Dora (Daria) Urina Correspondence",
+          "type": "Conference Program (PDF)",
+          "status": "Direct Link",
+          "url": "https://sefercenter.org/rus/education/international_conferences/2018_%D0%98%D1%82%D0%BE%D0%B3%D0%BE%D0%B2%D0%B0%D1%8F_%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B0.pdf",
+          "note": "Maria Shishigina paper on the correspondence of Emmanuil Shtern and Dora (Daria) Urina as a source on Birobidzhan emigrants in Israel."
+        }
+      ]
+    },
+    "elon_tsedaka": {
+      "id": "elon_tsedaka",
+      "name": "Elon Mark Tsedaka",
+      "surname": "Tsedaka",
+      "relation": "Son",
+      "branch": "modern",
+      "dates": "b. Jun 20, 2022",
+      "birthplace": "United States",
+      "residence": "United States (Odessa, Florida)",
+      "status": "PROVEN",
+      "dataOrigin": "User-Provided",
+      "fatherId": "david_tsedaka",
+      "motherId": "inna_vladykina",
+      "spouseIds": [],
+      "story": "Born June 20, 2022 in the United States. Son of David Tsedaka and Inna (Inessa) Vladykina. Lives with his parents in Odessa, Florida.",
+      "sources": [
+        "User-provided family details"
+      ],
+      "notes": "Lives in the United States with parents David Tsedaka and Inessa Vladykina.",
+      "docs": [
+        {
+          "title": "Immediate Family & Birth Details",
+          "type": "Family Record",
+          "status": "User-Provided",
+          "note": "Born June 20, 2022 (06/20/2022) in the United States. Son of David Tsedaka and Inna (Inessa Vladykina / Vladykin). Lives in the United States (Odessa, FL)."
+        }
+      ]
+    },
+    "vered_tsedaka": {
+      "id": "vered_tsedaka",
+      "name": "Vered Tsedaka",
+      "surname": "Tsedaka",
+      "relation": "David’s Sister",
+      "branch": "tsedaka",
+      "dates": "b. Jun 7, 1977",
+      "birthplace": "Israel",
+      "residence": "",
+      "status": "PROVEN",
+      "fatherId": "avraham_tsedaka",
+      "motherId": "nira_amber",
+      "spouseIds": ["assaf_zimmermann"],
+      "story": "Born June 7, 1977 in Israel. Daughter of Avraham (Nisim) Tsedaka and Nira (Ira) Amber; sister of David Tsedaka. Married to Assaf Zimmermann; mother of Eyal, Maor, and Noami (London, UK).",
+      "sources": [
+        "User-provided family details"
+      ],
+      "notes": "Birth date confirmed: 06/07/1977.",
+      "docs": []
+    },
+    "assaf_zimmermann": {
+      "id": "assaf_zimmermann",
+      "name": "Assaf Zimmermann",
+      "surname": "Zimmermann",
+      "relation": "Vered’s Husband",
+      "branch": "tsedaka",
+      "dates": "Dates pending",
+      "birthplace": "Israel",
+      "residence": "",
+      "status": "PROVEN",
+      "fatherId": null,
+      "motherId": null,
+      "spouseIds": ["vered_tsedaka"],
+      "story": "Husband of Vered Tsedaka. Born in Israel. Their three children—Eyal, Maor, and Noami—were all born and live in London, United Kingdom.",
+      "sources": [
+        "User-provided family details"
+      ],
+      "notes": "Add birth date and parents’ names if available.",
+      "docs": []
+    },
+    "evgeniy_vladykin": {
+      "id": "evgeniy_vladykin",
+      "name": "Evgeniy Vladykin",
+      "surname": "Vladykin",
+      "relation": "Inna’s Brother",
+      "branch": "vladykina",
+      "dates": "b. Dec 10, 1996",
+      "birthplace": "Russian Federation (city pending)",
+      "residence": "",
+      "status": "PROVEN",
+      "fatherId": "valeriy_vladykin",
+      "motherId": "evelina_vladykina",
+      "spouseIds": [],
+      "story": "Born December 10, 1996. Son of Valeriy Vladykin and Evelina Vladykina; brother of Inna (Inessa) Vladykina.",
+      "sources": [
+        "User-provided family details"
+      ],
+      "notes": "Birth date confirmed: 12/10/1996.",
+      "docs": []
+    },
+    "matilda_tsedaka": {
+      "id": "matilda_tsedaka",
+      "name": "Matilda (Mazal) Tsedaka",
+      "surname": "Tsedaka",
+      "relation": "Paternal Aunt (Avraham’s Sister)",
+      "branch": "tsedaka",
+      "dates": "b. 1937",
+      "birthplace": "Turkey",
+      "residence": "",
+      "status": "PROVEN",
+      "fatherId": "david_tsedaka_sr",
+      "motherId": "hava_tsedaka",
+      "spouseIds": [],
+      "story": "Born in Turkey in 1937. Daughter of David Tsedaka and Hava (Fanny) Tsedaka; sister of Avraham (Nisim) Tsedaka and Suzana (Shoshana) Tsedaka.",
+      "sources": [
+        "User-provided family details"
+      ],
+      "notes": "Confirm marriage date and descendants.",
+      "docs": [
+        {
+          "title": "Demir Hisar Manifest (Aug 31, 1949) — Row 185: מזל-טוב (b. 1937)",
+          "type": "Immigration Ledger",
+          "status": "Direct Link",
+          "url": "https://www.myheritage.com/research/record-11018-508248/%D7%93%D7%95%D7%93-%D7%A6%D7%93%D7%A7%D7%94-in-israel-immigration-lists",
+          "note": "Probable match (not yet confirmed): Row 185 lists מזל-טוב, born 1937 (age 12), arriving with דוד (1917), חיה (1911), and סולטנה (1931)."
+        }
+      ]
+    },
+    "suzana_tsedaka": {
+      "id": "suzana_tsedaka",
+      "name": "Suzana (Shoshana) Tsedaka",
+      "surname": "Tsedaka",
+      "relation": "Paternal Aunt (Avraham’s Sister)",
+      "branch": "tsedaka",
+      "dates": "b. 1939",
+      "birthplace": "Turkey",
+      "residence": "",
+      "status": "PROVEN",
+      "fatherId": "david_tsedaka_sr",
+      "motherId": "hava_tsedaka",
+      "spouseIds": [],
+      "story": "Born in Turkey in 1939; renamed Shoshana after arriving in Israel. Daughter of David Tsedaka and Hava (Fanny) Tsedaka; sister of Avraham (Nisim) Tsedaka and Matilda (Mazal) Tsedaka.",
+      "sources": [
+        "User-provided family details"
+      ],
+      "notes": "Absent from Demir Hisar Aug 31, 1949 manifest rows 183–186 (adjacent sheets 201 & 203 checked too). Unconfirmed lead: farhi.org card pairing Shoshana Sedaka with Shmuel Recanati (b. 1920).",
+      "docs": [
+        {
+          "title": "farhi.org — Shoshana Sedaka (Unconfirmed Lead)",
+          "type": "Unconfirmed Lead",
+          "status": "Not Linked",
+          "url": "https://www.farhi.org/wc294/wc294_013.html",
+          "note": "Pairs Shoshana Sedaka with Shmuel Recanati (b. 1920). Not verified as a match."
+        }
+      ]
+    },
+    "eliyahu_amber": {
+      "id": "eliyahu_amber",
+      "name": "Eliyahu Amber",
+      "surname": "Amber",
+      "relation": "Maternal Uncle (Nira (Ira)’s Brother)",
+      "branch": "ambar",
+      "dates": "Dates pending",
+      "birthplace": "Iraq / Israel (pending)",
+      "residence": "",
+      "status": "PROVEN",
+      "fatherId": "yacov_amber",
+      "motherId": "sultana_amber",
+      "spouseIds": [],
+      "story": "Brother of Nira (Ira) Amber; son of Yacov Amber and Sultana Amber, who came from Hai, Iraq and settled in Ashkelon, Israel. Confirmed the family flew from Baghdad to Lod in December 1950 aboard a “Constellation” aircraft during Operation Ezra and Nehemiah.",
+      "sources": [
+        "User-provided family details"
+      ],
+      "notes": "Eli’s December 1950 flight date rules out the unconfirmed July 10, 1951 MyHeritage airplane lead (7 months later). Next target: Israel Immigration Lists (Dec 1950, Lod) & JDC Archives File JER.394.",
+      "docs": [
+        {
+          "title": "El Al Heritage — “Al El in Disguise: Operation Ezra and Nehemiah”",
+          "type": "Historical Account",
+          "status": "Direct Link",
+          "url": "https://www.elal.com/magazine/portfolio-items/moreshet/ezra-and-nehemiah/",
+          "note": "Details NEAT/El Al disguised flights from Baghdad via Nicosia to Lod (1950–1952)."
+        },
+        {
+          "title": "JDC Archives — File JER.394 (Aliya from Iraq 1950–1951)",
+          "type": "Archival Finding Aid",
+          "status": "Direct Link",
+          "url": "https://archives.jdc.org/our-collections/finding-aids/jerusalem/1944-1952/subject-matter/",
+          "note": "Catalog of cables, passenger-per-flight statistics, and NEAT/El Al air transport files."
+        },
+        {
+          "title": "Shlomi Rosenfeld — “One Night of Aliyah” (Constellation Account)",
+          "type": "Eyewitness Memoir",
+          "status": "Direct Link",
+          "url": "https://www.shlomirosenfeld.co.il/en/%D7%9C%D7%99%D7%9C%D7%94-%D7%90%D7%97%D7%93-%D7%A9%D7%9C-%D7%A2%D7%9C%D7%99%D7%99%D7%94",
+          "note": "Eyewitness memoir recalling boarding a British-marked “Constellation” aircraft from Baghdad to Lod."
+        },
+        {
+          "title": "Near East Air Transport (NEAT) — Wikipedia",
+          "type": "Historical Reference",
+          "status": "Direct Link",
+          "url": "https://en.wikipedia.org/wiki/Near_East_Air_Transport",
+          "note": "Background on the US-registered charter front controlled by El Al for Operation Ezra and Nehemiah."
+        }
+      ]
+    },
+    "zamir_amber": {
+      "id": "zamir_amber",
+      "name": "Zamir Amber",
+      "surname": "Amber",
+      "relation": "Maternal Uncle (Nira (Ira)’s Brother)",
+      "branch": "ambar",
+      "dates": "Dates pending",
+      "birthplace": "Iraq / Israel (pending)",
+      "residence": "",
+      "status": "PROVEN",
+      "fatherId": "yacov_amber",
+      "motherId": "sultana_amber",
+      "spouseIds": [],
+      "story": "Brother of Nira (Ira) Amber; son of Yacov Amber and Sultana Amber, who came from Hai, Iraq and settled in Ashkelon, Israel.",
+      "sources": [
+        "User-provided family details"
+      ],
+      "notes": "No exact match found under אמבר in MyHeritage Israel Immigration Lists.",
+      "docs": []
+    },
+    "suad_amber": {
+      "id": "suad_amber",
+      "name": "Ornat (Suad) Amber",
+      "surname": "Amber",
+      "relation": "Maternal Aunt (Nira (Ira)’s Sister)",
+      "branch": "ambar",
+      "dates": "Dates pending",
+      "birthplace": "Iraq / Israel (pending)",
+      "residence": "",
+      "status": "PROVEN",
+      "fatherId": "yacov_amber",
+      "motherId": "sultana_amber",
+      "spouseIds": [],
+      "story": "Sister of Nira (Ira) Amber; daughter of Yacov Amber and Sultana Amber, who came from Hai, Iraq and settled in Ashkelon, Israel.",
+      "sources": [
+        "User-provided family details"
+      ],
+      "notes": "Unconfirmed MyHeritage lead (July 10, 1951 airplane, spelled עמבר with ayin): lists סועד עמבר (b. ~1940, age 11) flying with ציון עמבר (b. ~1910; parents צלח, מסעודה), נעומה (b. ~1910), and צבאח (b. ~1938). NOT confirmed to be your family.",
+      "docs": [
+        {
+          "title": "MyHeritage (Jul 10, 1951) — סועד עמבר (b. ~1940, unconfirmed)",
+          "type": "Immigration Ledger",
+          "status": "Not Linked",
+          "url": "https://www.myheritage.com/research/record-11018-737497/%D7%A1%D7%95%D7%A2%D7%93-%D7%A2%D7%9E%D7%91%D7%A8-in-israel-immigration-lists",
+          "note": "1951, Page 35 (image 32/279). Arrived from Iraq by airplane with Zion, Naoma, and Sabah — NOT Yacov & Sultana."
+        },
+        {
+          "title": "MyHeritage (Jul 10, 1951) — ציון עמבר (b. ~1910, same group)",
+          "type": "Immigration Ledger",
+          "status": "Not Linked",
+          "url": "https://www.myheritage.com/research/record-11018-737495/%D7%A6%D7%99%D7%95%D7%9F-%D7%A2%D7%9E%D7%91%D7%A8-in-israel-immigration-lists",
+          "note": "Same family entry (parents listed as צלח, מסעודה)."
+        },
+        {
+          "title": "MyHeritage (Jul 10, 1951) — צבאח עמבר (b. ~1938, same group)",
+          "type": "Immigration Ledger",
+          "status": "Not Linked",
+          "url": "https://www.myheritage.com/research/record-11018-737496/%D7%A6%D7%91%D7%90%D7%97-%D7%A2%D7%9E%D7%91%D7%A8-in-israel-immigration-lists",
+          "note": "Same family entry."
+        }
+      ]
+    },
+    "ovadya_amber": {
+      "id": "ovadya_amber",
+      "name": "Ovadya Amber",
+      "surname": "Amber",
+      "relation": "Maternal Uncle (Nira (Ira)’s Brother)",
+      "branch": "ambar",
+      "dates": "Dates pending",
+      "birthplace": "Possibly Iraq",
+      "residence": "",
+      "status": "PROVEN",
+      "fatherId": "yacov_amber",
+      "motherId": "sultana_amber",
+      "spouseIds": [],
+      "story": "Brother of Nira (Ira) Amber; son of Yacov Amber and Sultana Amber, who came from Hai, Iraq and settled in Ashkelon, Israel. Possibly born in Iraq. Father of Yakov (Yaki) Ambar, Roy Ambar, and Idan Ambar.",
+      "sources": [
+        "User-provided family details"
+      ],
+      "notes": "MyHeritage searches for עובדיה אמבר / עמבר / ענבר found no Iraq-to-Israel match.",
+      "docs": []
+    },
+    "david_ambar": {
+      "id": "david_ambar",
+      "name": "David Amber",
+      "surname": "Amber",
+      "relation": "Maternal Uncle (Nira (Ira)’s Brother)",
+      "branch": "ambar",
+      "dates": "Living (Hod HaSharon, Israel)",
+      "birthplace": "Iraq / Israel (pending)",
+      "residence": "Hod HaSharon, Israel",
+      "status": "PROVEN",
+      "fatherId": "yacov_amber",
+      "motherId": "sultana_amber",
+      "spouseIds": ["batya_ambar"],
+      "story": "Brother of Nira (Ira) Amber; son of Yacov Amber and Sultana Amber, who came from Hai, Iraq and settled in Ashkelon, Israel. Married to Batya Amber; father of Kobi and Moran, and half-son Jonathan Tintinger. Certified electrical inspector (types 2 & 3) and owner of Amber Electrical Engineering Ltd. (אמבר הנדסת חשמל בע\"מ, company no. 516043791) in Hod HaSharon, Israel, specializing in electrical inspections and infrared thermographic scans.",
+      "sources": [
+        "User-provided family details"
+      ],
+      "notes": "Add birth year, birthplace (Iraq or Israel), and any immigration record details.",
+      "docs": [
+        {
+          "title": "אמבר הנדסת חשמל בע\"מ (Amber Electrical Engineering Ltd.) — Official Website",
+          "type": "Business Website",
+          "status": "Direct Link",
+          "url": "https://amber-electrical.co.il/",
+          "note": "Confirmed match: David Amber (דוד אמבר), certified electrical inspector types 2 & 3; inspections & IR thermographic scans, EV chargers, solar PV, fire/insurance/police certificates, construction sites, mass events. Public phone: 052-3669919."
+        },
+        {
+          "title": "Easy Business Directory — אמבר הנדסת חשמל (Hod HaSharon)",
+          "type": "Business Registry",
+          "status": "Direct Link",
+          "url": "https://easy.co.il/page/10063906",
+          "note": "Public Israeli business directory listing company registration no. 516043791 in Hod HaSharon (rating 8.5)."
+        }
+      ]
+    },
+    "alexander_miller": {
+      "id": "alexander_miller",
+      "name": "Alexander Miller",
+      "surname": "Miller",
+      "relation": "Evelina’s Brother (Inna’s Uncle)",
+      "branch": "vladykina",
+      "dates": "Living (Khabarovsk)",
+      "birthplace": "Birobidzhan, USSR",
+      "residence": "Khabarovsk, Russia",
+      "status": "PROVEN",
+      "fatherId": "mark_miller_sr",
+      "motherId": "svetlana_miller",
+      "spouseIds": [],
+      "story": "Son of Mark Borisovich Miller and Svetlana Miller (née Skalnik); grandson of Boris (Buzi) Miller and Anna Abramovna. Prominent surgeon, Head of Urology at Khabarovsk Regional Hospital No. 1, Associate Professor, and Chief Urologist of Khabarovsk Krai. Author of three popular medical books. Named his son Boris Miller in honor of his grandfather; his daughter Julia vowed to keep the Miller surname.",
+      "sources": [
+        "Birobidzhaner Shtern (Apr 16, 2013 interview)"
+      ],
+      "notes": "Primary source for the 2013 Birobidzhaner Shtern family interview.",
+      "docs": [
+        {
+          "title": "Birobidzhaner Shtern (Apr 16, 2013) — «Жизнь на полном ходу»",
+          "type": "Newspaper Interview",
+          "status": "Direct Link",
+          "url": "https://www.gazetaeao.ru/zhizn-na-polnom-hodu/",
+          "note": "Full feature & interview «Фамилия как гордость» by Sergei Revutsky with Alexander Miller."
+        }
+      ]
+    },
+    "sofya_miller": {
+      "id": "sofya_miller",
+      "name": "Sofya Miller",
+      "surname": "Miller",
+      "relation": "Mark’s Sister (Boris’s Daughter)",
+      "branch": "vladykina",
+      "dates": "Dates pending",
+      "birthplace": "Birobidzhan, USSR",
+      "residence": "",
+      "status": "PROVEN",
+      "fatherId": "boris_miller",
+      "motherId": "anna_miller",
+      "spouseIds": [],
+      "story": "Middle child (daughter) of Boris (Buzi) Miller and Anna Abramovna Miller. Taught Russian language and literature; noted in the 2013 interview for annotating classic volumes of Pushkin and Dostoevsky.",
+      "sources": [
+        "Birobidzhaner Shtern (Apr 16, 2013 interview)"
+      ],
+      "notes": "Documented in the April 16, 2013 Birobidzhaner Shtern interview.",
+      "docs": [
+        {
+          "title": "Birobidzhaner Shtern (Apr 16, 2013) — «Жизнь на полном ходу»",
+          "type": "Newspaper Interview",
+          "status": "Direct Link",
+          "url": "https://www.gazetaeao.ru/zhizn-na-polnom-hodu/",
+          "note": "Mentions Sofya teaching Russian language and literature."
+        }
+      ]
+    },
+    "izrail_miller": {
+      "id": "izrail_miller",
+      "name": "Izrail Miller",
+      "surname": "Miller",
+      "relation": "Mark’s Brother (Boris’s Son)",
+      "branch": "vladykina",
+      "dates": "Dates pending",
+      "birthplace": "Birobidzhan, USSR",
+      "residence": "Moscow (as of 2013)",
+      "status": "PROVEN",
+      "fatherId": "boris_miller",
+      "motherId": "anna_miller",
+      "spouseIds": [],
+      "story": "Youngest son of Boris (Buzi) Miller and Anna Abramovna Miller. Lived in Moscow (as of 2013) and was a prolific unpublished poet.",
+      "sources": [
+        "Birobidzhaner Shtern (Apr 16, 2013 interview)"
+      ],
+      "notes": "Documented in the April 16, 2013 Birobidzhaner Shtern interview.",
+      "docs": [
+        {
+          "title": "Birobidzhaner Shtern (Apr 16, 2013) — «Жизнь на полном ходу»",
+          "type": "Newspaper Interview",
+          "status": "Direct Link",
+          "url": "https://www.gazetaeao.ru/zhizn-na-polnom-hodu/",
+          "note": "Mentions Izrail living in Moscow and writing poetry."
+        }
+      ]
+    },
+    "viktor_skalnik": {
+      "id": "viktor_skalnik",
+      "name": "Viktor (Vity) Skalnik",
+      "surname": "Skalnik",
+      "relation": "Svetlana’s Brother (Validated)",
+      "branch": "vladykina",
+      "dates": "Validated by Inna & records",
+      "birthplace": "Birobidzhan, USSR",
+      "residence": "",
+      "status": "PROVEN",
+      "fatherId": "vladimir_skalnik",
+      "motherId": "sima_skalnik",
+      "spouseIds": ["yutaka_ishijima"],
+      "story": "Son of Vladimir and Sima Skalnik; brother of Svetlana Miller (née Skalnik) and Daria (Dora) Urina (née Skalnik). Originally from Birobidzhan; studied Japanese at Far Eastern University in Vladivostok and worked as a shipboard fireman on the Nakhodka–Yokohama route to practice Japanese. Prominent literary translator from Japanese into Russian (Edogawa Ranpo, Seishi Yokomizo, etc.). Married Yutaka Ishijima (from Tokyo).",
+      "sources": [
+        "User-provided family details (Inna)",
+        "Perspectum (May 17, 2024)",
+        "FantLab bibliography"
+      ],
+      "notes": "Double-confirmed by Inna and public records. In May 2024 interview, Veniamin notes Jewish Skalnik relatives in Ukraine were killed in 1941 in Romanovskoye village near Zhytomyr.",
+      "docs": [
+        {
+          "title": "Perspectum (May 17, 2024) — Veniamin Skalnik Interview",
+          "type": "Newspaper Interview",
+          "status": "Direct Link",
+          "url": "https://perspectum.info/veniamin-skalnik/",
+          "note": "Full interview detailing Viktor (“Vity”), Yutaka Ishijima, Veniamin, Ken, and 1941 Zhytomyr history."
+        },
+        {
+          "title": "FantLab — Viktor Vladimirovich Skalnik Translations",
+          "type": "Archival Bibliography",
+          "status": "Direct Link",
+          "url": "https://fantlab.ru/translator4931",
+          "note": "Confirms patronymic Vladimirovich and Japanese-to-Russian literary translations."
+        },
+        {
+          "title": "Pushkin Theater — Veniamin Skalnik Bio",
+          "type": "Biography",
+          "status": "Direct Link",
+          "url": "https://teatrpushkin.ru/en/persona/detail/skalnik-veniamin/",
+          "note": "Official theater bio confirming Veniamin’s birth date Jan 1, 1970."
+        }
+      ]
+    },
+    "daria_urina": {
+      "id": "daria_urina",
+      "name": "Daria (Dora) Urina",
+      "surname": "Urina",
+      "relation": "Svetlana’s Sister",
+      "branch": "vladykina",
+      "dates": "1990 Jewish School Director",
+      "birthplace": "Birobidzhan, USSR",
+      "residence": "",
+      "status": "PROVEN",
+      "fatherId": "vladimir_skalnik",
+      "motherId": "sima_skalnik",
+      "spouseIds": [],
+      "story": "Sister of Svetlana Miller (née Skalnik) and Viktor (Vity) Skalnik; daughter of Vladimir and Sima Skalnik. On September 19, 1990, Birobidzhan’s Jewish Sunday School opened under her leadership with 160 children enrolled. Credited among the founders of Birobidzhan’s Jewish cultural revival, and featured in a 2018 Sefer Center academic paper on her correspondence regarding Birobidzhan emigrants in Israel.",
+      "sources": [
+        "User-provided family details",
+        "Birobidzhanskaya Zvezda (Jul 21, 2021)",
+        "Sefer Center (2018)"
+      ],
+      "notes": "Verified by user.",
+      "docs": [
+        {
+          "title": "Birobidzhanskaya Zvezda (Jul 21, 2021) — 1990 Jewish Sunday School",
+          "type": "Newspaper Article",
+          "status": "Direct Link",
+          "url": "https://www.gazetaeao.ru/pust-tyotya-sonya-poet-tam-pesni/",
+          "note": "Confirms Jewish Sunday School opened Sep 19, 1990 under Daria Urina (160 children)."
+        },
+        {
+          "title": "Birobidzhaner Shtern (Jul 25, 2012) — «Пока не поздно»",
+          "type": "Newspaper Article",
+          "status": "Direct Link",
+          "url": "https://www.gazetaeao.ru/poka-ne-pozdno/",
+          "note": "Lists Daria Urina among leaders of the Jewish cultural revival in Birobidzhan."
+        },
+        {
+          "title": "Sefer Center (2018) — Dora (Daria) Urina Correspondence (PDF)",
+          "type": "Conference Program (PDF)",
+          "status": "Direct Link",
+          "url": "https://sefercenter.org/rus/education/international_conferences/2018_%D0%98%D1%82%D0%BE%D0%B3%D0%BE%D0%B2%D0%B0%D1%8F_%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B0.pdf",
+          "note": "Maria Shishigina paper on Emmanuil Shtern & Dora (Daria) Urina correspondence on Birobidzhan immigrants in Israel."
+        }
+      ]
+    },
+    "tamara_vladykina": {
+      "id": "tamara_vladykina",
+      "name": "Tamara",
+      "surname": "Vladykina",
+      "relation": "Valeriy Vladykin’s Sister",
+      "branch": "vladykina",
+      "dates": "Dates pending",
+      "birthplace": "USSR / Russian Federation",
+      "residence": "",
+      "status": "PROVEN",
+      "fatherId": "leonid_vladykin",
+      "motherId": "evgeniya_vladykina",
+      "spouseIds": [],
+      "story": "Sister of Valeriy Vladykin, Alla, and Ellena. Daughter of Leonid Vladykin and Evgeniya Vladykina (Dobchur, Irkutsk Oblast). Mother of Sergey and Ivan.",
+      "sources": [
+        "User-provided family details"
+      ],
+      "notes": "Add birth year and surname if different.",
+      "docs": []
+    },
+    "alla_vladykina": {
+      "id": "alla_vladykina",
+      "name": "Alla",
+      "surname": "Vladykina",
+      "relation": "Valeriy Vladykin’s Sister",
+      "branch": "vladykina",
+      "dates": "Dates pending",
+      "birthplace": "USSR / Russian Federation",
+      "residence": "",
+      "status": "PROVEN",
+      "fatherId": "leonid_vladykin",
+      "motherId": "evgeniya_vladykina",
+      "spouseIds": [],
+      "story": "Sister of Valeriy Vladykin, Tamara, and Ellena. Daughter of Leonid Vladykin and Evgeniya Vladykina (Dobchur, Irkutsk Oblast).",
+      "sources": [
+        "User-provided family details"
+      ],
+      "notes": "Add birth year and children if available.",
+      "docs": []
+    },
+    "ellena_vladykina": {
+      "id": "ellena_vladykina",
+      "name": "Ellena",
+      "surname": "Vladykina",
+      "relation": "Valeriy Vladykin’s Sister",
+      "branch": "vladykina",
+      "dates": "Dates pending",
+      "birthplace": "USSR / Russian Federation",
+      "residence": "",
+      "status": "PROVEN",
+      "fatherId": "leonid_vladykin",
+      "motherId": "evgeniya_vladykina",
+      "spouseIds": [],
+      "story": "Sister of Valeriy Vladykin, Tamara, and Alla. Daughter of Leonid Vladykin and Evgeniya Vladykina (Dobchur, Irkutsk Oblast).",
+      "sources": [
+        "User-provided family details"
+      ],
+      "notes": "Add birth year and children if available.",
+      "docs": []
+    },
+    "batya_ambar": {
+      "id": "batya_ambar",
+      "name": "Batya Amber",
+      "surname": "Amber",
+      "relation": "David Amber’s Wife (Aunt by Marriage)",
+      "branch": "ambar",
+      "dates": "Dates pending",
+      "birthplace": "Israel (pending)",
+      "residence": "",
+      "status": "PROVEN",
+      "fatherId": null,
+      "motherId": null,
+      "spouseIds": ["david_ambar"],
+      "story": "Married to David Amber. Mother of Kobi and Moran.",
+      "sources": [
+        "User-provided family details"
+      ],
+      "notes": "Add maiden name and birth year when known.",
+      "docs": []
+    },
+    "kobi_ambar": {
+      "id": "kobi_ambar",
+      "name": "Kobi Amber",
+      "surname": "Amber",
+      "relation": "David & Batya’s Child (Cousin)",
+      "branch": "ambar",
+      "dates": "Dates pending",
+      "birthplace": "Israel (pending)",
+      "residence": "",
+      "status": "PROVEN",
+      "fatherId": "david_ambar",
+      "motherId": "batya_ambar",
+      "spouseIds": [],
+      "story": "Child of David Amber and Batya. Sibling of Moran; half-sibling of Jonathan Tintinger. Grandchild of Yacov and Sultana Amber.",
+      "sources": [
+        "User-provided family details"
+      ],
+      "notes": "Add birth year and city when known.",
+      "docs": []
+    },
+    "moran_ambar": {
+      "id": "moran_ambar",
+      "name": "Moran Amber",
+      "surname": "Amber",
+      "relation": "David & Batya’s Child (Cousin)",
+      "branch": "ambar",
+      "dates": "Dates pending",
+      "birthplace": "Israel (pending)",
+      "residence": "",
+      "status": "PROVEN",
+      "fatherId": "david_ambar",
+      "motherId": "batya_ambar",
+      "spouseIds": [],
+      "story": "Child of David Amber and Batya. Sibling of Kobi; half-sibling of Jonathan Tintinger. Grandchild of Yacov and Sultana Amber.",
+      "sources": [
+        "User-provided family details"
+      ],
+      "notes": "Add birth year and city when known.",
+      "docs": []
+    },
+    "yakov_yaki_ambar": {
+      "id": "yakov_yaki_ambar",
+      "name": "Yakov (Yaki) Ambar",
+      "surname": "Ambar",
+      "relation": "Ovadya’s Son (Cousin)",
+      "branch": "ambar",
+      "dates": "Dates pending",
+      "birthplace": "Israel (pending)",
+      "residence": "",
+      "status": "PROVEN",
+      "fatherId": "ovadya_amber",
+      "motherId": null,
+      "spouseIds": [],
+      "story": "Son of Ovadya Amber; brother of Roy Ambar and Idan Ambar. Grandson of Yacov Amber and Sultana Amber.",
+      "sources": [
+        "User-provided family details"
+      ],
+      "notes": "User-provided family detail. Add birth year, mother’s name, and city when known.",
+      "docs": []
+    },
+    "roy_ambar": {
+      "id": "roy_ambar",
+      "name": "Roy Ambar",
+      "surname": "Ambar",
+      "relation": "Ovadya’s Child (Cousin)",
+      "branch": "ambar",
+      "dates": "Dates pending",
+      "birthplace": "Israel (pending)",
+      "residence": "",
+      "status": "PROVEN",
+      "fatherId": "ovadya_amber",
+      "motherId": null,
+      "spouseIds": [],
+      "story": "Child of Ovadya Amber; sibling of Yakov (Yaki) Ambar and Idan Ambar. Grandchild of Yacov Amber and Sultana Amber.",
+      "sources": [
+        "User-provided family details"
+      ],
+      "notes": "User-provided family detail. Add birth year, mother’s name, and city when known.",
+      "docs": []
+    },
+    "idan_ambar": {
+      "id": "idan_ambar",
+      "name": "Idan Ambar",
+      "surname": "Ambar",
+      "relation": "Ovadya’s Child (Cousin)",
+      "branch": "ambar",
+      "dates": "Dates pending",
+      "birthplace": "Israel (pending)",
+      "residence": "",
+      "status": "PROVEN",
+      "fatherId": "ovadya_amber",
+      "motherId": null,
+      "spouseIds": [],
+      "story": "Child of Ovadya Amber; sibling of Yakov (Yaki) Ambar and Roy Ambar. Grandchild of Yacov Amber and Sultana Amber.",
+      "sources": [
+        "User-provided family details"
+      ],
+      "notes": "User-provided family detail. Add birth year, mother’s name, and city when known.",
+      "docs": []
+    },
+    "jonathan_tintinger": {
+      "id": "jonathan_tintinger",
+      "name": "Jonathan Tintinger",
+      "surname": "Tintinger",
+      "relation": "David Amber’s Half-Son",
+      "branch": "ambar",
+      "dates": "Living (Dubai, UAE)",
+      "birthplace": "South Africa (education)",
+      "residence": "Dubai, UAE",
+      "status": "PROVEN",
+      "fatherId": "david_ambar",
+      "motherId": null,
+      "childNote": "Half-son · Dubai, UAE",
+      "spouseIds": [],
+      "story": "Half-son of David Amber and half-brother of Kobi and Moran. Associate Director – Technical and Head of Technical Solar & BESS at AMEA Power in Dubai, UAE (since March 2025; at AMEA Power since 2021). Holds a BSc in Electrical Engineering from the University of the Witwatersrand, with earlier engineering roles at Scatec Solar, Mott MacDonald, Eskom Holdings, TWP Projects, and ATI Systems.",
+      "sources": [
+        "User-confirmed match",
+        "The Org (AMEA Power)",
+        "ESI Africa"
+      ],
+      "notes": "User-confirmed match.",
+      "docs": [
+        {
+          "title": "The Org — Jonathan Tintinger (AMEA Power)",
+          "type": "Executive Profile",
+          "status": "Direct Link",
+          "url": "https://theorg.com/org/amea-power/person/jonathan-tintinger",
+          "note": "Associate Director – Technical | Head of Technical Solar and BESS at AMEA Power, Dubai, United Arab Emirates."
+        },
+        {
+          "title": "ESI Africa (Nov 7, 2023) — Solar PV and Better Tech",
+          "type": "Industry Article",
+          "status": "Direct Link",
+          "url": "https://www.esi-africa.com/renewable-energy/solar/solar-pv-and-better-tech-driving-down-energy-costs-expert/",
+          "note": "Quotes Jonathan Tintinger as Senior Technical Solar Manager, AMEA Power."
+        },
+        {
+          "title": "ESI Africa (Oct 17, 2023) — Utility-Scale Solar Webinar",
+          "type": "Webinar Listing",
+          "status": "Direct Link",
+          "url": "https://www.esi-africa.com/resources/webinars/webinar-lessons-in-reducing-ci-and-utility-scale-solar-lcoe-and-om-costs/",
+          "note": "Featured speaker on C&I and utility-scale solar LCOE and O&M costs."
+        }
+      ]
+    },
+    "eyal_zimmermann": {
+      "id": "eyal_zimmermann",
+      "name": "Eyal Zimmermann",
+      "surname": "Zimmermann",
+      "relation": "Vered & Assaf’s Child (Nephew)",
+      "branch": "tsedaka",
+      "dates": "Living (London, UK)",
+      "birthplace": "London, United Kingdom",
+      "residence": "London, United Kingdom",
+      "status": "PROVEN",
+      "fatherId": "assaf_zimmermann",
+      "motherId": "vered_tsedaka",
+      "spouseIds": [],
+      "story": "Child of Vered Tsedaka and Assaf Zimmermann. Born and lives in London, United Kingdom.",
+      "sources": [
+        "User-provided family details"
+      ],
+      "notes": "Add birth year when known.",
+      "docs": []
+    },
+    "maor_zimmermann": {
+      "id": "maor_zimmermann",
+      "name": "Maor Zimmermann",
+      "surname": "Zimmermann",
+      "relation": "Vered & Assaf’s Child (Nephew)",
+      "branch": "tsedaka",
+      "dates": "Living (London, UK)",
+      "birthplace": "London, United Kingdom",
+      "residence": "London, United Kingdom",
+      "status": "PROVEN",
+      "fatherId": "assaf_zimmermann",
+      "motherId": "vered_tsedaka",
+      "spouseIds": [],
+      "story": "Child of Vered Tsedaka and Assaf Zimmermann. Born and lives in London, United Kingdom.",
+      "sources": [
+        "User-provided family details"
+      ],
+      "notes": "Add birth year when known.",
+      "docs": []
+    },
+    "noami_zimmermann": {
+      "id": "noami_zimmermann",
+      "name": "Noami Zimmermann",
+      "surname": "Zimmermann",
+      "relation": "Vered & Assaf’s Child (Niece)",
+      "branch": "tsedaka",
+      "dates": "Living (London, UK)",
+      "birthplace": "London, United Kingdom",
+      "residence": "London, United Kingdom",
+      "status": "PROVEN",
+      "fatherId": "assaf_zimmermann",
+      "motherId": "vered_tsedaka",
+      "spouseIds": [],
+      "story": "Child of Vered Tsedaka and Assaf Zimmermann. Born and lives in London, United Kingdom.",
+      "sources": [
+        "User-provided family details"
+      ],
+      "notes": "Add birth year when known.",
+      "docs": []
+    },
+    "yutaka_ishijima": {
+      "id": "yutaka_ishijima",
+      "name": "Yutaka Ishijima",
+      "surname": "Ishijima",
+      "relation": "Viktor Skalnik’s Wife",
+      "branch": "vladykina",
+      "dates": "Japan / USSR",
+      "birthplace": "Japan",
+      "residence": "",
+      "status": "PROVEN",
+      "fatherId": null,
+      "motherId": null,
+      "spouseIds": ["viktor_skalnik"],
+      "story": "Wife of Japanese-to-Russian translator Viktor (Vity) Skalnik. Daughter of Pastor Saburo Ishijima (石島三郎, 1904–1975). Mother of Veniamin and Ken. Verified in Russian press and Japanese translation records (no public photo found online).",
+      "sources": [
+        "Perspectum (May 17, 2024)",
+        "Kichijoji Church History"
+      ],
+      "notes": "No verified public photograph found online.",
+      "docs": [
+        {
+          "title": "Kichijoji Church History — Pastor Saburo Ishijima",
+          "type": "Church Archive",
+          "status": "Direct Link",
+          "url": "https://www.kichijojichurch.jp/enkaku/enkaku.html",
+          "note": "Historical record for father Pastor Saburo Ishijima (石島三郎, 1904–1975)."
+        }
+      ]
+    },
+    "veniamin_skalnik": {
+      "id": "veniamin_skalnik",
+      "name": "Veniamin Skalnik",
+      "surname": "Skalnik",
+      "relation": "Viktor & Yutaka’s Son",
+      "branch": "vladykina",
+      "dates": "b. Jan 1, 1970",
+      "birthplace": "USSR",
+      "residence": "Moscow, Russia",
+      "status": "PROVEN",
+      "fatherId": "viktor_skalnik",
+      "motherId": "yutaka_ishijima",
+      "spouseIds": [],
+      "story": "Moscow theater director. Son of Viktor (Vity) Skalnik and Yutaka Ishijima (石島ゆたか). Brother of Ken.",
+      "sources": [
+        "Pushkin Theater",
+        "Perspectum (2024)"
+      ],
+      "notes": "Confirmed in published theater biography and 2024 interview.",
+      "docs": [
+        {
+          "title": "Pushkin Theater — Veniamin Skalnik",
+          "type": "Biography",
+          "status": "Direct Link",
+          "url": "https://teatrpushkin.ru/en/persona/detail/skalnik-veniamin/",
+          "note": "Official theater biography page."
+        },
+        {
+          "title": "Perspectum (2024) — Veniamin Skalnik Interview",
+          "type": "Interview",
+          "status": "Direct Link",
+          "url": "https://perspectum.info/veniamin-skalnik/",
+          "note": "2024 published interview."
+        }
+      ]
+    },
+    "ken_skalnik": {
+      "id": "ken_skalnik",
+      "name": "Ken",
+      "surname": "Skalnik",
+      "relation": "Viktor & Yutaka’s Son",
+      "branch": "vladykina",
+      "dates": "Living (Japan)",
+      "birthplace": "Pending",
+      "residence": "Japan",
+      "status": "PROVEN",
+      "fatherId": "viktor_skalnik",
+      "motherId": "yutaka_ishijima",
+      "spouseIds": [],
+      "story": "Son of Viktor (Vity) Skalnik and Yutaka Ishijima. Brother of Veniamin Skalnik.",
+      "sources": [
+        "Perspectum (May 17, 2024)"
+      ],
+      "notes": "Add full name and birth year if available.",
+      "docs": []
+    },
+    "vitaliy_urin": {
+      "id": "vitaliy_urin",
+      "name": "Vitaliy Urin",
+      "surname": "Urin",
+      "relation": "Daria (Dora) Urina’s Son",
+      "branch": "vladykina",
+      "dates": "Living (Be’er Sheva, Israel)",
+      "birthplace": "Birobidzhan, USSR (probable)",
+      "residence": "Be’er Sheva, Israel",
+      "status": "PROVEN",
+      "fatherId": null,
+      "motherId": "daria_urina",
+      "spouseIds": [],
+      "story": "Son of Daria (Dora) Urina. Lives in Be’er Sheva, Israel.",
+      "sources": [
+        "User-provided family details"
+      ],
+      "notes": "Verified by user.",
+      "docs": []
+    },
+    "yuri_urin": {
+      "id": "yuri_urin",
+      "name": "Yuri Urin",
+      "surname": "Urin",
+      "relation": "Daria (Dora) Urina’s Son",
+      "branch": "vladykina",
+      "dates": "Living (Be’er Sheva, Israel)",
+      "birthplace": "Birobidzhan, USSR (probable)",
+      "residence": "Be’er Sheva, Israel",
+      "status": "PROVEN",
+      "fatherId": null,
+      "motherId": "daria_urina",
+      "spouseIds": [],
+      "story": "Son of Daria (Dora) Urina. Lives in Be’er Sheva, Israel. Brother of Vitaliy Urin.",
+      "sources": [
+        "User-provided family details"
+      ],
+      "notes": "No public pages confirmed online for Yuri Urin in Be’er Sheva.",
+      "docs": []
+    },
+    "sergey_vladykin": {
+      "id": "sergey_vladykin",
+      "name": "Sergey",
+      "surname": "Vladykin",
+      "relation": "Tamara’s Son",
+      "branch": "vladykina",
+      "dates": "Dates pending",
+      "birthplace": "USSR / Russian Federation",
+      "residence": "",
+      "status": "PROVEN",
+      "fatherId": null,
+      "motherId": "tamara_vladykina",
+      "spouseIds": [],
+      "story": "Son of Tamara (Valeriy Vladykin’s sister). Brother of Ivan.",
+      "sources": [
+        "User-provided family details"
+      ],
+      "notes": "Add birth year and surname when known.",
+      "docs": []
+    },
+    "ivan_vladykin": {
+      "id": "ivan_vladykin",
+      "name": "Ivan",
+      "surname": "Vladykin",
+      "relation": "Tamara’s Son",
+      "branch": "vladykina",
+      "dates": "Dates pending",
+      "birthplace": "USSR / Russian Federation",
+      "residence": "",
+      "status": "PROVEN",
+      "fatherId": null,
+      "motherId": "tamara_vladykina",
+      "spouseIds": [],
+      "story": "Son of Tamara (Valeriy Vladykin’s sister). Brother of Sergey.",
+      "sources": [
+        "User-provided family details"
+      ],
+      "notes": "Add birth year and surname when known.",
+      "docs": []
+    },
+    "boris_miller_jr": {
+      "id": "boris_miller_jr",
+      "name": "Boris Miller",
+      "surname": "Miller",
+      "relation": "Dr. Alexander Miller’s Son",
+      "branch": "vladykina",
+      "dates": "Dates pending",
+      "birthplace": "Khabarovsk, Russia (probable)",
+      "residence": "",
+      "status": "PROVEN",
+      "fatherId": "alexander_miller",
+      "motherId": null,
+      "spouseIds": [],
+      "story": "Son of Alexander Miller, named in honor of his great-grandfather Boris (Buzi) Miller.",
+      "sources": [
+        "Birobidzhaner Shtern (Apr 16, 2013 feature)"
+      ],
+      "notes": "Mentioned in the Apr 16, 2013 Birobidzhaner Shtern feature.",
+      "docs": []
+    },
+    "julia_miller": {
+      "id": "julia_miller",
+      "name": "Julia Miller",
+      "surname": "Miller",
+      "relation": "Dr. Alexander Miller’s Daughter",
+      "branch": "vladykina",
+      "dates": "Dates pending",
+      "birthplace": "Khabarovsk, Russia (probable)",
+      "residence": "",
+      "status": "PROVEN",
+      "fatherId": "alexander_miller",
+      "motherId": null,
+      "spouseIds": [],
+      "story": "Daughter of Alexander Miller; noted in the 2013 Birobidzhaner Shtern feature for vowing to keep the Miller surname.",
+      "sources": [
+        "User-provided family details",
+        "Birobidzhaner Shtern (Apr 16, 2013 feature)"
+      ],
+      "notes": "First name confirmed by family (user update).",
+      "docs": []
+    },
+    "mark_miller": {
+      "id": "mark_miller",
+      "name": "Mark Miller",
+      "surname": "Miller",
+      "relation": "Dr. Alexander Miller’s Son",
+      "branch": "vladykina",
+      "dates": "Dates pending",
+      "birthplace": "Khabarovsk, Russia (probable)",
+      "residence": "",
+      "status": "PROVEN",
+      "fatherId": "alexander_miller",
+      "motherId": null,
+      "spouseIds": [],
+      "story": "Son of Alexander Miller.",
+      "sources": [
+        "User-provided family details"
+      ],
+      "notes": "Confirmed by family (user update). Add birth year when known.",
+      "docs": []
+    },
+    "roman_miller": {
+      "id": "roman_miller",
+      "name": "Roman Miller",
+      "surname": "Miller",
+      "relation": "Dr. Alexander Miller’s Son",
+      "branch": "vladykina",
+      "dates": "Dates pending",
+      "birthplace": "Khabarovsk, Russia (probable)",
+      "residence": "",
+      "status": "PROVEN",
+      "fatherId": "alexander_miller",
+      "motherId": null,
+      "spouseIds": [],
+      "story": "Son of Alexander Miller.",
+      "sources": [
+        "User-provided family details"
+      ],
+      "notes": "Confirmed by family (user update). Add birth year when known.",
+      "docs": []
+    },
+    "daoud_samra": {
+      "id": "daoud_samra",
+      "name": "Daoud (David) Samra",
+      "surname": "Samra",
+      "relation": "Sultana’s Uncle (Great-Great-Uncle)",
+      "branch": "ambar",
+      "dates": "Dec 8, 1877 – Jul 25, 1960",
+      "birthplace": "Baghdad, Ottoman Empire (Iraq)",
+      "residence": "Baghdad, Iraq",
+      "status": "PROVEN",
+      "fatherId": null,
+      "motherId": null,
+      "spouseIds": [],
+      "relatedLinks": [
+        {
+          "personId": "sultana_amber",
+          "label": "Niece"
+        },
+        {
+          "personId": "eliyahu_samra",
+          "label": "Sibling (probable)"
+        }
+      ],
+      "story": "Prominent Iraqi Jewish jurist, educator, and Vice President of the Iraqi Supreme Court (Court of Cassation) until retiring in 1946. Confirmed by Eliyahu Amber as the uncle of Sultana Amber. Educated at the Alliance School in Baghdad and studied law in Istanbul (returned 1905). Helped draft Iraq’s first constitution (1925) and its first amendment, taught law in Baghdad from 1919 to 1951, hosted a famed scientific and cultural salon at his Baghdad home, and received the Order of al-Rafidain (4th class, civil) from King Faisal I in 1932. Published memoirs in Baghdad in 1953. Died July 25, 1960 in Baghdad and received a mass public funeral through the city’s main streets.",
+      "sources": [
+        "User-provided family details (Eli Ambar)",
+        "Hebrew Wikipedia: דאוד סמרה",
+        "Wikidata Q12211412"
+      ],
+      "notes": "Arabic: داود سمرة. Wikipedia infobox lists 1878 while lead text cites Dec 8, 1877 (per HaTzofeh obituary, Jul 26, 1960).",
+      "docs": [
+        {
+          "title": "Hebrew Wikipedia: דאוד סמרה (Judge Daoud Samra)",
+          "type": "Encyclopedia",
+          "status": "Direct Link",
+          "url": "https://he.wikipedia.org/wiki/%D7%93%D7%90%D7%95%D7%93_%D7%A1%D7%9E%D7%A8%D7%94",
+          "note": "Biographical article on Judge Daoud Samra (1877–1960)."
+        },
+        {
+          "title": "Wikidata: David / Daoud Samra (Q12211412)",
+          "type": "Record",
+          "status": "Direct Link",
+          "url": "https://www.wikidata.org/wiki/Q12211412",
+          "note": "Structured authority record for Judge Daoud Samra."
+        },
+        {
+          "title": "Supreme Judicial Council of Iraq: Court of Cassation History",
+          "type": "Archive",
+          "status": "Direct Link",
+          "url": "https://www.sjc.iq/view-en.78218/",
+          "note": "Official history of Iraq’s Court of Cassation."
+        }
+      ]
+    },
+    "farid_samra": {
+      "id": "farid_samra",
+      "name": "Farid Samra",
+      "surname": "Samra",
+      "relation": "Son of Judge Daoud Samra (First Cousin of Sultana)",
+      "branch": "ambar",
+      "dates": "b. Jun 14, 1910",
+      "birthplace": "Baghdad, Iraq",
+      "residence": "Baghdad, Iraq",
+      "status": "PROVEN",
+      "dataOrigin": "Public Source",
+      "fatherId": "daoud_samra",
+      "motherId": null,
+      "spouseIds": [],
+      "relatedLinks": [
+        {
+          "personId": "sultana_amber",
+          "label": "First Cousin"
+        }
+      ],
+      "story": "Son of Judge Daoud (David) Samra. Iraqi Jewish engineer and politician who served as a member of the Iraqi Chamber of Deputies (parliament) in the 1940s and headed the administrative committee of the Jewish community in Iraq during the 1950s.",
+      "sources": [
+        "Hebrew Wikipedia: פריד סמרה"
+      ],
+      "notes": "Listed in both the דאוד סמרה and פריד סמרה Hebrew Wikipedia articles.",
+      "docs": [
+        {
+          "title": "Hebrew Wikipedia: פריד סמרה (Farid Samra)",
+          "type": "Encyclopedia",
+          "status": "Direct Link",
+          "url": "https://he.wikipedia.org/wiki/%D7%A4%D7%A8%D7%99%D7%93_%D7%A1%D7%9E%D7%A8%D7%94",
+          "note": "Biographical article on engineer and Iraqi parliamentarian Farid Samra (b. 1910)."
+        }
+      ]
+    }
+  },
+  "artifacts": [
+    {
+      "id": "art-jg-sephardic",
+      "title": "JewishGen Sephardic Database",
+      "branch": "tsedaka",
+      "era": "c. 1500–present",
+      "type": "Master Index",
+      "records": "~170,000 records",
+      "language": "Hebrew, Ladino, Ottoman Turkish, French, Arabic",
+      "url": "https://www.jewishgen.org/databases/sephardic/",
+      "summary": "Comprehensive gateway covering Sephardic vital records, censuses, and name lists across Europe, North Africa, the Middle East, and the Americas.",
+      "keyFacts": [
+        "Spans close to 500 years of diaspora records.",
+        "Supports phonetic matching (critical for Tsedaka / Sedaka / Sedacca / Tzedaka variants).",
+        "Includes Ottoman, Turkish, and Baghdadi sub-collections."
+      ],
+      "nextStep": "Run a phonetic search for \"Tsedaka\" and \"Ambar\" separately, narrowing by country only if results exceed 200 entries."
+    },
+    {
+      "id": "art-jg-turkey",
+      "title": "JewishGen Turkey Database",
+      "branch": "tsedaka",
+      "era": "1454–2007",
+      "type": "Regional Archive",
+      "records": "Multiple vital & census collections",
+      "language": "Ottoman Turkish, Modern Turkish, Hebrew, French",
+      "url": "https://www.jewishgen.org/databases/Turkey/",
+      "summary": "Central index for Jewish communities of the Ottoman Empire and the Turkish Republic, including burials (14,297 records), Chief Rabbis, and community notebooks.",
+      "keyFacts": [
+        "Includes JewishGen Online Worldwide Burial Registry (JOWBR) for Turkey: 14,297 records.",
+        "Links directly to Istanbul, Izmir, and Anatolian community indexes.",
+        "Strongest starting hub for Avraham Tsedaka’s paternal line once a city is known."
+      ],
+      "nextStep": "Ask Avraham which Turkish city his family resided in before searching city-specific notebooks."
+    },
+    {
+      "id": "art-izmir-census",
+      "title": "1247 AH Ottoman Census Register — Izmir",
+      "branch": "tsedaka",
+      "era": "1831–1832",
+      "type": "Census / Revision List",
+      "records": "1,043 male records",
+      "language": "Ottoman Turkish (translated/transcribed)",
+      "url": "https://www.jewishgen.org/databases/Turkey/",
+      "summary": "The surname-bearing third copy of the 1831–1832 Ottoman male census register (reaya defteri) for Izmir, discovered in the Ottoman Archives in 2022.",
+      "keyFacts": [
+        "Fragmentary (roughly one-third of original register).",
+        "Contains more than 230 unique surnames recorded in Ottoman Turkish.",
+        "Recorded males only for military and taxation administration."
+      ],
+      "nextStep": "Check whether any paternal line branches originated in Izmir (Smyrna)."
+    },
+    {
+      "id": "art-izmir-marriages",
+      "title": "Izmir Community Marriage Notebooks",
+      "branch": "tsedaka",
+      "era": "1820–1933",
+      "type": "Marriage / Vital Records",
+      "records": "11,308 records",
+      "language": "Hebrew (Sephardic Solitreo script → Latin)",
+      "url": "https://www.jewishgen.org/databases/Turkey/",
+      "summary": "Transcriptions of marriage notebooks held at the Central Archives for the History of the Jewish People in Jerusalem (TR/Izmir 257, 672–683).",
+      "keyFacts": [
+        "Originally handwritten in Sephardic Solitreo script.",
+        "Transcribed into Latin characters by Prof. Dov Cohen.",
+        "Covers more than a century of marriages."
+      ],
+      "nextStep": "Once paternal grandparents’ names are recorded, match groom/bride pairs here."
+    },
+    {
+      "id": "art-turkey-ketubot",
+      "title": "Turkey Ketubot Index (National Library of Israel)",
+      "branch": "tsedaka",
+      "era": "1600–1955",
+      "type": "Marriage Contracts",
+      "records": "84 ketubot (340 persons)",
+      "language": "Hebrew & Aramaic",
+      "url": "https://www.jewishgen.org/databases/Turkey/",
+      "summary": "Direct index to digitized ketubot mostly from Istanbul (24) and Izmir (45), with direct viewing URLs at the National Library of Israel.",
+      "keyFacts": [
+        "Spans 355 years of Turkish Sephardic marriage contracts.",
+        "Indexes witnesses, parents, brides, and grooms (~340 named individuals)."
+      ],
+      "nextStep": "Inspect surviving ketubot images for heraldic/border traditions and father’s Hebrew names."
+    },
+    {
+      "id": "art-galante",
+      "title": "Histoire des Juifs de Turquie (Galante, 1940)",
+      "branch": "tsedaka",
+      "era": "Published 1940",
+      "type": "Historical Name Index",
+      "records": "Istanbul, Izmir & 104 Anatolian towns",
+      "language": "French",
+      "url": "https://www.jewishgen.org/databases/Turkey/",
+      "summary": "Annotated index to the first four volumes of Abraham Galante’s foundational history of Turkish Jewry, published in Istanbul (Isis, 1940).",
+      "keyFacts": [
+        "Covers major urban centers plus 104 smaller Anatolian communities.",
+        "Made available by genealogist Mathilde Tagger."
+      ],
+      "nextStep": "Search for Tsedaka / Sedaka mentions across Istanbul, Izmir, and Anatolian towns."
+    },
+    {
+      "id": "art-baghdad-surnames",
+      "title": "Consolidated Baghdadi Jewish Surnames Index",
+      "branch": "ambar",
+      "era": "1874–2001",
+      "type": "Surname Index",
+      "records": "732 surnames",
+      "language": "Arabic & Hebrew",
+      "url": "https://avotaynuonline.com/2020/08/baghdadi-consolidated-jewish-surnames-index-1874-2001/",
+      "summary": "Systematic index compiled by Jacob Rosen-Koenigsbuch explicitly documenting the maternal surname Ambar (alongside Anbar, Ambarji, and Anbarji).",
+      "keyFacts": [
+        "Lists: Ambar, Ambarji, Anbar, Anbarji.",
+        "Drawn from 1892 & 1899 Ottoman military exemption lists, 1951 Iraqi denationalization register, Iraqi Jewish Archive, and Sassoon’s History of the Jews in Baghdad."
+      ],
+      "nextStep": "Cross-check Ira’s grandparents against both \"Ambar\" and \"Anbar\" spellings."
+    },
+    {
+      "id": "art-baghdad-burials",
+      "title": "Baghdad Burial Ledger (1949–2001)",
+      "branch": "ambar",
+      "era": "1949–2001",
+      "type": "Burial Ledger",
+      "records": "1,856 burials",
+      "language": "Arabic",
+      "url": "https://www.jewishgen.org/databases/Iraq/",
+      "summary": "Handwritten 75-page Arabic burial ledger of Baghdadi Jews deposited in the Israel State Archive after 2003, transcribed by Jacob Rosen-Koenigsbuch.",
+      "keyFacts": [
+        "Arranged by given name, father’s name, grandfather’s name, and/or surname.",
+        "Records secular date of death and grave number.",
+        "Graves were relocated to a new site in the 1970s."
+      ],
+      "nextStep": "Search for Ambar / Anbar entries once maternal great-grandparents’ first names are known."
+    },
+    {
+      "id": "art-etsi-14",
+      "title": "ETSI Issue n°14, Vol. 4 — Sep. 2001 (\"El Tiempo\" of Istanbul)",
+      "branch": "tsedaka",
+      "era": "Published Sep 2001",
+      "type": "Genealogy Journal Lead",
+      "records": "Contains Tsedaka(31/4/14)",
+      "language": "French (English summaries)",
+      "url": "https://www.sephardic.world/archives",
+      "summary": "Harry Stein’s Sephardim.com Namelist on JewishGen indexes the exact entry Tsedaka(31/4/14). Code (31) designates ETSI, Volume 4, Issue 14 (September 2001), which features Claude Missistrano’s marriages and engagements announcements from the Istanbul Ladino newspaper \"El Tiempo.\"",
+      "keyFacts": [
+        "Exact index entry: Tsedaka(31/4/14) in JewishGen’s Sephardim.com Namelist (22,524 records).",
+        "Issue n°14 also contains short articles on Tangier Toledanos and Zante (1890s), with Istanbul’s \"El Tiempo\" as the primary Turkish lead.",
+        "Holdings are available through Jewish genealogical society libraries and major reference libraries."
+      ],
+      "nextStep": "Request a scan of ETSI Vol. 4, Issue 14 (Sep 2001) to read the exact Tsedaka citation from \"El Tiempo\" of Istanbul."
+    },
+    {
+      "id": "art-ija",
+      "title": "Iraqi Jewish Archive (IJA)",
+      "branch": "ambar",
+      "era": "19th–20th century",
+      "type": "Digital Community Archive",
+      "records": "Community & personal records",
+      "language": "Hebrew, Arabic, Judeo-Arabic, English",
+      "url": "https://ijarchive.org/",
+      "summary": "Digitized collection of historic Iraqi Jewish community books, school records, and administrative papers used as one of the underlying sources for the Consolidated Baghdadi Jewish Surnames Index.",
+      "keyFacts": [
+        "Cross-referenced with the 1892/1899 Baghdad Ottoman military exemption registers and 1951 denationalization register.",
+        "Relevant to both Ambar / Anbar and Ambarji / Anbarji surname spellings."
+      ],
+      "nextStep": "Search the archive for Ambar / Anbar once the family’s Iraqi city and Nana’s formal given name are confirmed."
+    },
+    {
+      "id": "art-myheritage-il",
+      "title": "MyHeritage — Israel, Immigration Lists (1919–1974)",
+      "branch": "modern",
+      "era": "1919–1974",
+      "type": "Immigration Ledgers",
+      "records": "1,785,590 records (free)",
+      "language": "Hebrew (searchable in English)",
+      "url": "https://www.myheritage.com/research/collection/israel-immigration-lists/colid-11018",
+      "summary": "Free English-searchable index of scanned Jewish Agency / Israel State Archives immigration ledgers. Lists traveling family members, origin country, exact arrival date, ship/flight, and destination transit camp.",
+      "keyFacts": [
+        "Free to search directly on MyHeritage (requires clearing an Imperva security check in your browser).",
+        "For Turkey (1949): search David, Hava/Fanny, Matilda/Mazal (b. 1937, age ~12), and Suzana (b. 1939, age ~10) under Tsedaka and Sedaka; look for Beit Lid. (Exclude Avraham/Nisim — born in Israel, Dec 17, 1949.)",
+        "For Iraq (1950–1951): search Yacov, Sultana, Eliyahu, Zamir, and Ornat (Suad) under Amber / Ambar / Anbar; look for Ashkelon / Migdal."
+      ],
+      "nextStep": "Open the collection link in your browser to inspect the 1949 Turkish and 1950–1951 Iraqi ledger scans directly."
+    }
+  ],
+  "timeline": [
+    {
+      "id": "tl-1492",
+      "year": "1492",
+      "era": "1492-1799",
+      "branch": "tsedaka",
+      "kind": "context",
+      "title": "Alhambra Decree & Ottoman Reception",
+      "place": "Granada, Spain → Istanbul & Izmir, Turkey",
+      "description": "On March 31, 1492, the Catholic Monarchs issued the Alhambra Decree requiring departure from Spain by July 31, 1492. Sultan Bayezid II welcomed displaced Sephardic families into the Ottoman Empire, establishing the historical backdrop of Avraham Tsedaka’s paternal line.",
+      "source": "Historical Context · Alhambra Decree / JewishGen Turkey"
+    },
+    {
+      "id": "tl-1600-ketubot",
+      "year": "1600–1955",
+      "era": "1492-1799",
+      "branch": "tsedaka",
+      "kind": "context",
+      "title": "Turkish Ketubot Archival Span",
+      "place": "Istanbul & Izmir, Turkey",
+      "description": "Digitized marriage contracts held by the National Library of Israel document 340 named individuals across Istanbul, Izmir, and smaller Anatolian towns over three and a half centuries.",
+      "source": "Archive Window · JewishGen Turkey Database"
+    },
+    {
+      "id": "tl-1831-izmir",
+      "year": "1831–1832",
+      "era": "1800-1949",
+      "branch": "tsedaka",
+      "kind": "context",
+      "title": "Ottoman Male Census Register (Izmir)",
+      "place": "Izmir, Turkey",
+      "description": "The 1247 AH reaya defteri for Izmir preserved 1,043 male records and more than 230 unique surnames in Ottoman Turkish—one of the earliest surviving surname-bearing lists.",
+      "source": "Archive Window · JewishGen Turkey Database"
+    },
+    {
+      "id": "tl-1874-baghdad",
+      "year": "1874–2001",
+      "era": "1800-1949",
+      "branch": "ambar",
+      "kind": "context",
+      "title": "Ambar / Anbar Recorded in Baghdadi Index",
+      "place": "Baghdad, Iraq",
+      "description": "The Consolidated Baghdadi Jewish Surnames Index records \"Ambar\" alongside \"Anbar\", \"Ambarji\", and \"Anbarji\" across Ottoman military exemption registers (1892, 1899), the 1951 denationalization register, and burial ledgers.",
+      "source": "Archive Window · Avotaynu Online / JewishGen Iraq"
+    },
+    {
+      "id": "tl-1949-burials",
+      "year": "1949–2001",
+      "era": "1800-1949",
+      "branch": "ambar",
+      "kind": "context",
+      "title": "Baghdad Community Burial Ledger",
+      "place": "Baghdad, Iraq",
+      "description": "A 75-page Arabic burial ledger records 1,856 burials by given name, father’s name, grandfather’s name, and surname; deposited at the Israel State Archive after 2003.",
+      "source": "Archive Window · JewishGen Iraq Database"
+    },
+    {
+      "id": "tl-1949-demir-hisar",
+      "year": "Aug 1949",
+      "era": "1800-1949",
+      "branch": "tsedaka",
+      "kind": "family",
+      "title": "Probable Arrival: Demir Hisar → Sha’ar HaAliyah → Beit Lid",
+      "place": "Turkey → Sha’ar HaAliyah & Beit Lid, Israel",
+      "description": "During the 26,000-person 1949 Turkish aliyah wave, MyHeritage record 11018-508248 (1949, Page 204) lists דוד צדקה (b. 1917; parents אברהם & מזל-טוב) arriving Aug 31, 1949 aboard the Demir Hisar with חיה (b. 1911), מזל-טוב (b. 1937 — exact match for Matilda/Mazal), and סולטנה (b. 1931). User records confirm the family settled in Ma’abarat Beit Lid (Shvut Am).",
+      "source": "MyHeritage (11018-508248) · User-Provided Family Record"
+    },
+    {
+      "id": "tl-1950-ezra-nehemiah",
+      "year": "1950–1959",
+      "era": "1950-present",
+      "branch": "ambar",
+      "kind": "family",
+      "title": "Operation Ezra & Nehemiah → Ashkelon Ma’abara (Dec 1950 Flight)",
+      "place": "Baghdad (via Nicosia, Cyprus) → Lod Airport → Ashkelon, Israel",
+      "description": "Eli (Eliyahu) confirms the family flew from Baghdad to Lod in December 1950 aboard a “Constellation” aircraft during Operation Ezra and Nehemiah (~120,000 Iraqi Jews airlifted across ~900 flights, 1950–1952). Disguised Near East Air Transport (NEAT) / El Al charters typically routed through Nicosia, Cyprus in 1950 before landing at Lod. Rules out the unconfirmed July 10, 1951 MyHeritage airplane lead (7 months later). Family settled in the Ashkelon (Migdal) ma’abarot (Camps A–C, founded Aug 1950).",
+      "source": "Eli (Eliyahu) Confirmation · El Al Heritage · JDC Archives JER.394"
+    },
+    {
+      "id": "tl-1949-avraham",
+      "year": "Dec 1949",
+      "era": "1800-1949",
+      "branch": "tsedaka",
+      "kind": "family",
+      "title": "Avraham (Nisim) Tsedaka Born in Israel",
+      "place": "Israel (Beit Lid / Haifa area)",
+      "description": "Born in December 17, 1949, roughly 3–4 months after the probable August 31, 1949 Demir Hisar arrival of David and Hava/Chaya Tsedaka—explaining his absence from that passenger manifest.",
+      "source": "User-Provided Family Record"
+    },
+    {
+      "id": "tl-1984-david",
+      "year": "1984",
+      "era": "1950-present",
+      "branch": "modern",
+      "kind": "family",
+      "title": "David Tsedaka Born in Haifa",
+      "place": "Haifa, Israel",
+      "description": "Born in March 1984 to Avraham Tsedaka and Ira Ambar, marking the convergence of the paternal Turkish/Spanish line and the maternal Iraqi line.",
+      "source": "User-Provided Family Record"
+    },
+    {
+      "id": "tl-1952-nira",
+      "year": "1952",
+      "era": "1950-present",
+      "branch": "ambar",
+      "kind": "family",
+      "title": "Nira (Ira) Amber Born",
+      "place": "Israel",
+      "description": "Born June 9, 1952 in Israel (also known as Nira and Ira). Daughter of Yacov and Sultana Amber of Hai (Al-Hayy), Iraq. Mother of Vered Tsedaka and David Tsedaka.",
+      "source": "User-Provided Family Record"
+    },
+    {
+      "id": "tl-1913-boris-miller",
+      "year": "1913–1988",
+      "era": "1800-1949",
+      "branch": "vladykina",
+      "kind": "family",
+      "title": "Boris (Buzi) Miller",
+      "place": "Kopai, Ukraine → Birobidzhan, USSR",
+      "description": "Born April 21, 1913 (as Ber Meyler); moved to Birobidzhan in 1936. Editor-in-chief of Birobidzhaner Shtern (1941–1948). Arrested 1949, sentenced 1950 to 10 years, released & rehabilitated 1956. Died January 25, 1988. Honored with Miller Street and Boris Miller Square (2013).",
+      "source": "Birobidzhaner Shtern archives & 2013 interview"
+    },
+    {
+      "id": "tl-1959-valeriy",
+      "year": "1959",
+      "era": "1950-present",
+      "branch": "vladykina",
+      "kind": "family",
+      "title": "Valeriy Vladykin Born",
+      "place": "Russian Federation (city pending)",
+      "description": "Born August 18, 1959 (08/18/1959). Father of Inna (Inessa) Vladykina and Evgeniy Vladykin.",
+      "source": "User-Provided Family Record"
+    },
+    {
+      "id": "tl-1964-evelina",
+      "year": "1964",
+      "era": "1950-present",
+      "branch": "vladykina",
+      "kind": "family",
+      "title": "Evelina Vladykina Born",
+      "place": "Russian Federation (city pending)",
+      "description": "Born August 17, 1964 (08/17/1964). Mother of Inna (Inessa) Vladykina and Evgeniy Vladykin.",
+      "source": "User-Provided Family Record"
+    },
+    {
+      "id": "tl-1977-vered",
+      "year": "1977",
+      "era": "1950-present",
+      "branch": "modern",
+      "kind": "family",
+      "title": "Vered Tsedaka Born",
+      "place": "Israel",
+      "description": "Born June 7, 1977 in Israel to Avraham (Nisim) Tsedaka and Nira (Ira) Amber. Sister of David Tsedaka. Married to Assaf Zimmermann (born in Israel); their children Eyal, Maor, and Noami were all born and live in London, United Kingdom.",
+      "source": "User-Provided Family Record"
+    },
+    {
+      "id": "tl-1986-inna",
+      "year": "1986",
+      "era": "1950-present",
+      "branch": "modern",
+      "kind": "family",
+      "title": "Inna (Inessa) Vladykina Born",
+      "place": "Russian Federation",
+      "description": "Born April 15, 1986 in the Russian Federation (also spelled Vladykin). Wife of David Tsedaka and mother of Elon Mark Tsedaka.",
+      "source": "User-Provided Family Record"
+    },
+    {
+      "id": "tl-1996-evgeniy",
+      "year": "1996",
+      "era": "1950-present",
+      "branch": "vladykina",
+      "kind": "family",
+      "title": "Evgeniy Vladykin Born",
+      "place": "Russian Federation (city pending)",
+      "description": "Born December 10, 1996 (12/10/1996). Brother of Inna (Inessa) Vladykina; son of Valeriy Vladykin and Evelina Vladykina.",
+      "source": "User-Provided Family Record"
+    },
+    {
+      "id": "tl-2022-elon",
+      "year": "2022",
+      "era": "1950-present",
+      "branch": "modern",
+      "kind": "family",
+      "title": "Elon Mark Tsedaka Born",
+      "place": "United States",
+      "description": "Born June 20, 2022 in the United States to David Tsedaka and Inna (Inessa Vladykina / Vladykin), uniting the Tsedaka, Amber, and Vladykina lines.",
+      "source": "User-Provided Family Record"
+    },
+    {
+      "id": "tl-present-home",
+      "year": "Present",
+      "era": "1950-present",
+      "branch": "modern",
+      "kind": "family",
+      "title": "Current Home in the United States",
+      "place": "Odessa, Florida, United States",
+      "description": "David Tsedaka, Inessa (Inna) Vladykina, and Elon Mark Tsedaka live in the United States (Odessa, Florida), maintaining the multi-line family archive.",
+      "source": "User-Provided Family Record"
+    }
+  ],
+  "places": [
+    {
+      "id": "granada",
+      "name": "Granada, Spain",
+      "coords": [-3.6028, 37.1829],
+      "latLabel": "37.1829° N, 3.6028° W",
+      "branch": "tsedaka",
+      "era": "1492-1799",
+      "years": "Pre-1492",
+      "role": "Historical Origin (Paternal Context)",
+      "summary": "Site of the Alhambra Decree (March 31, 1492) requiring departure from Spain by July 31, 1492. Marks the Iberian starting point of the Sephardic migration described in Avraham Tsedaka’s family history.",
+      "recordsCount": "Context marker",
+      "people": [
+        "Tsedaka paternal heritage (pre-record)"
+      ]
+    },
+    {
+      "id": "istanbul",
+      "name": "Istanbul, Turkey",
+      "coords": [28.9652, 41.0098],
+      "latLabel": "41.0098° N, 28.9652° E",
+      "branch": "tsedaka",
+      "era": "1492-1799",
+      "years": "1492–20th c.",
+      "role": "Ottoman Capital & Sephardic Hub",
+      "summary": "Major center of Ottoman Sephardic life after Sultan Bayezid II welcomed exiles from Spain. Documented in Abraham Galante’s 1940 history and the Turkey Ketubot Index (24 Istanbul contracts).",
+      "recordsCount": "24 ketubot + Galante index",
+      "people": [
+        "Tsedaka paternal heritage (city unconfirmed)"
+      ]
+    },
+    {
+      "id": "izmir",
+      "name": "Izmir, Turkey",
+      "coords": [27.16, 38.41],
+      "latLabel": "38.4100° N, 27.1600° E",
+      "branch": "tsedaka",
+      "era": "1800-1949",
+      "years": "1600–1933",
+      "role": "Aegean Port & Archival Center",
+      "summary": "Home to the 1831–1832 Ottoman male census register (1,043 entries), 1820–1933 Solitreo marriage notebooks (11,308 entries), and 45 indexed ketubot.",
+      "recordsCount": "12,396+ indexed records",
+      "people": [
+        "Tsedaka paternal heritage (city unconfirmed)"
+      ]
+    },
+    {
+      "id": "baghdad",
+      "name": "Baghdad, Iraq",
+      "coords": [44.40088, 33.34058],
+      "latLabel": "33.3406° N, 44.4009° E",
+      "branch": "ambar",
+      "era": "1800-1949",
+      "years": "1874–2001",
+      "role": "Iraqi Archival Center",
+      "summary": "The Consolidated Baghdadi Jewish Surnames Index (1874–2001) explicitly documents Ambar (and variants Anbar, Ambarji, Anbarji).",
+      "recordsCount": "1,856 burials + 732 surnames",
+      "people": [
+        "Iraqi archival hub (Amber index)"
+      ]
+    },
+    {
+      "id": "hai",
+      "name": "Hai (Al-Hayy), Iraq",
+      "coords": [46.042, 32.1684],
+      "latLabel": "32.1684° N, 46.0420° E",
+      "branch": "ambar",
+      "era": "1800-1949",
+      "years": "Pre-1950s",
+      "role": "Confirmed Maternal Origin",
+      "summary": "Town along the Gharraf waterway south of Al-Kut in Wasit Governorate, indexed as Kut-al-Hayy in Sir Martin Gilbert’s Routledge Atlas of Jewish History (p. 147). Home city of Yacov and Sultana Amber.",
+      "recordsCount": "Confirmed family origin",
+      "people": [
+        "Yacov Amber",
+        "Sultana Amber"
+      ]
+    },
+    {
+      "id": "beit-lid",
+      "name": "Beit Lid (Shvut Am), Israel",
+      "coords": [34.9279, 32.3335],
+      "latLabel": "32.3335° N, 34.9279° E",
+      "branch": "tsedaka",
+      "era": "1800-1949",
+      "years": "1949–1967",
+      "role": "Paternal Transit Camp (Ma’abara)",
+      "summary": "Built on a former British Army base north of Pardesia (~2 km², sub-camps A–F). Held ~12,000 immigrants in July 1949 and ~14,000 by September 1949. Arrival camp for David and Hava (Fanny) Tsedaka from Turkey.",
+      "recordsCount": "1949 arrival camp",
+      "people": [
+        "David Tsedaka (1949)",
+        "Hava (Fanny) Tsedaka (1949)"
+      ],
+      "isIsraelCluster": true
+    },
+    {
+      "id": "ashkelon",
+      "name": "Ashkelon (Migdal), Israel",
+      "coords": [34.5715, 31.6693],
+      "latLabel": "31.6693° N, 34.5715° E",
+      "branch": "ambar",
+      "era": "1950-present",
+      "years": "1950–1959",
+      "role": "Maternal Transit Camp (Ma’abara)",
+      "summary": "Three ma’abarot (A, B, and C) opened starting Aug 1950 inside and beside Migdal (Ashkelon), housing Iraqi Jewish and other immigrant families until Aug 1959.",
+      "recordsCount": "Confirmed ma’abara settlement",
+      "people": [
+        "Yacov Amber",
+        "Sultana Amber",
+        "Eliyahu, Zamir, Ornat (Suad), Ovadya & Ira"
+      ],
+      "isIsraelCluster": true
+    },
+    {
+      "id": "haifa",
+      "name": "Haifa, Israel",
+      "coords": [34.9885, 32.81841],
+      "latLabel": "32.8184° N, 34.9885° E",
+      "branch": "modern",
+      "era": "1950-present",
+      "years": "Mid-20th c. – 1984",
+      "role": "Worksite, Convergence & Birthplace",
+      "summary": "Grandfather David Tsedaka worked at a chemical plant in Haifa. Birthplace of David Tsedaka in March 1984, uniting the paternal Tsedaka/Sedaka line and maternal Amber line.",
+      "recordsCount": "Confirmed birthplace & worksite",
+      "people": [
+        "David Tsedaka (b. Mar 1984)",
+        "Avraham (Nisim) Tsedaka (b. Dec 17, 1949)",
+        "Nira (Ira) Amber (b. Jun 9, 1952)",
+        "David Tsedaka (Sr., Shell → Paz pesticide plant)"
+      ],
+      "isIsraelCluster": true
+    },
+    {
+      "id": "dobchur",
+      "name": "Dobchur (Добчур), Irkutsk Oblast",
+      "coords": [101.1488, 55.3411],
+      "latLabel": "55.3411° N, 101.1488° E",
+      "branch": "vladykina",
+      "era": "1950-present",
+      "years": "Residence",
+      "role": "Vladykin Village (Bratsky District, Siberia)",
+      "summary": "Rural village (posyolok) in Bratsky District, Irkutsk Oblast, Eastern Siberia, Russia (pop. 1,069 in 2010 census; historically part of Tanguysky District, 9 km SE of Tanguy). Home of Leonid and Evgeniya Vladykin.",
+      "recordsCount": "User-provided residence",
+      "people": [
+        "Leonid Vladykin",
+        "Evgeniya Vladykina"
+      ]
+    },
+    {
+      "id": "birobidzhan",
+      "name": "Birobidzhan, Russian Federation",
+      "coords": [132.9239, 48.7928],
+      "latLabel": "48.7928° N, 132.9239° E",
+      "branch": "vladykina",
+      "era": "1950-present",
+      "years": "1936–present",
+      "role": "Miller Literary & Family Hub (Far East)",
+      "summary": "Capital of the Jewish Autonomous Oblast in Russia’s Far East, where Boris Izrailevich Miller (Buzi Miller, 1913–1988) lived after graduating in 1936. Editor-in-chief of Birobidzhaner Shtern (1941–1948); honored with Miller Street (ulitsa Millera) and Boris Miller Square (2013).",
+      "recordsCount": "2013 interview + centenary booklet",
+      "people": [
+        "Boris (Buzi) Miller (1913–1988)",
+        "Anna Abramovna Miller",
+        "Mark Borisovich Miller",
+        "Evelina Vladykina (née Miller)"
+      ]
+    },
+    {
+      "id": "beersheva",
+      "name": "Be’er Sheva, Israel",
+      "coords": [34.7913, 31.2518],
+      "latLabel": "31.2518° N, 34.7913° E",
+      "branch": "vladykina",
+      "era": "1950-present",
+      "years": "Present",
+      "role": "Urin / Ourin Branch (Israel)",
+      "summary": "Home of Vitaliy and Yuri Urin (Ourin)—sons of Daria (Dora) Urina (née Skalnik), sister of Svetlana Miller (née Skalnik).",
+      "recordsCount": "User-provided + public name match",
+      "people": [
+        "Vitaliy Urin (Ourin) — verified",
+        "Yuri Urin (Ourin)",
+        "Daria (Dora) Urina (née Skalnik)"
+      ],
+      "isIsraelCluster": true
+    },
+    {
+      "id": "hodhasharon",
+      "name": "Hod HaSharon, Israel",
+      "coords": [34.8932, 32.1593],
+      "latLabel": "32.1593° N, 34.8932° E",
+      "branch": "ambar",
+      "era": "1950-present",
+      "years": "Present",
+      "role": "Amber Electrical Engineering Base",
+      "summary": "Base of David Amber’s certified electrical inspection firm (אמבר הנדסת חשמל בע\"מ, company no. 516043791).",
+      "recordsCount": "Confirmed business website & Easy directory",
+      "people": [
+        "David Amber (Nira (Ira)’s brother)"
+      ],
+      "isIsraelCluster": true
+    },
+    {
+      "id": "london",
+      "name": "London, United Kingdom",
+      "coords": [-0.1276, 51.5072],
+      "latLabel": "51.5072° N, 0.1276° W",
+      "branch": "modern",
+      "era": "1950-present",
+      "years": "Present",
+      "role": "Zimmermann Children (Born & Living)",
+      "summary": "Birthplace and current home of Eyal, Maor, and Noami—children of Vered Tsedaka and Assaf Zimmermann (both born in Israel).",
+      "recordsCount": "User-provided family details",
+      "people": [
+        "Eyal (b. & lives in London)",
+        "Maor (b. & lives in London)",
+        "Noami (b. & lives in London)",
+        "Vered Tsedaka (b. Israel)",
+        "Assaf Zimmermann (b. Israel)"
+      ]
+    },
+    {
+      "id": "odessa",
+      "name": "Odessa, Florida",
+      "coords": [-82.5677, 28.1833],
+      "latLabel": "28.1833° N, 82.5677° W",
+      "branch": "modern",
+      "era": "1950-present",
+      "years": "Present",
+      "role": "Current Home",
+      "summary": "Current residence of David Tsedaka in Pasco County, Florida.",
+      "recordsCount": "Current residence",
+      "people": [
+        "David Tsedaka"
+      ]
+    }
+  ],
+  "migrationArcs": [
+    { "from": "granada", "to": "istanbul", "branch": "tsedaka", "era": "1492-1799" },
+    { "from": "granada", "to": "izmir", "branch": "tsedaka", "era": "1492-1799" },
+    { "from": "istanbul", "to": "beit-lid", "branch": "tsedaka", "era": "1800-1949" },
+    { "from": "izmir", "to": "beit-lid", "branch": "tsedaka", "era": "1800-1949" },
+    { "from": "beit-lid", "to": "haifa", "branch": "tsedaka", "era": "1950-present" },
+    { "from": "hai", "to": "ashkelon", "branch": "ambar", "era": "1950-present" },
+    { "from": "ashkelon", "to": "haifa", "branch": "ambar", "era": "1950-present" },
+    { "from": "haifa", "to": "odessa", "branch": "modern", "era": "1950-present" }
+  ],
+  "summary": {
+    "eyebrow": "Archival Monograph · Draft I",
+    "title": "From Iberia, Mesopotamia, and Siberia to Israel and Florida",
+    "subtitle": "Compiled strictly from user-provided family oral history and public historical archives. Every unproven link remains open until backed by a primary record.",
+    "sections": [
+      {
+        "id": "sum-overview",
+        "navLabel": "I. Convergence in Haifa",
+        "heading": "I. Convergence in Haifa",
+        "branch": "modern",
+        "paragraphs": [
+          "Two distinct Mediterranean and Middle Eastern trajectories converge in the birth of **David Tsedaka** in **Haifa, Israel** in March 1984. On the paternal side stands **Avraham (Nisim) Tsedaka**—son of **David** and **Hava (Fanny) Tsedaka/Sedaka** (whose mother was **Sultana Tsedaka**), with sisters **Matilda (Mazal, b. 1937)** and **Suzana → Shoshana (b. 1939)**. On the maternal side stands **Nira / Ira Amber (Ambar)** (born June 9, 1952 in Israel)—daughter of **Yacov** and **Sultana Amber (Ambar)** of **Hai (Al-Hayy), Iraq**, with siblings **Eliyahu**, **Zamir**, **Ornat (Suad)**, and **Ovadya** (possibly born in Iraq). David also has a sister, **Vered Tsedaka** (born June 7, 1977 in Israel), married to **Assaf Zimmermann** (also born in Israel); their three children—**Eyal**, **Maor**, and **Noami**—were all born and live in **London, United Kingdom**. Today, David, his wife **Inna (Inessa Vladykina / Vladykin, b. Apr 15, 1986, Russian Federation)**, and their son **Elon Mark Tsedaka (b. Jun 20, 2022, United States)** live in the **United States** (Odessa, Florida). On Inna’s Vladykin / Vladykina line, her parents are **Valeriy Vladykin** (born August 18, 1959) and **Evelina Vladykina (née Miller)** (born August 17, 1964), and her brother is **Evgeniy Vladykin** (born December 10, 1996). Mapped from your Birobidzhan research, Evelina is the daughter of **Mark Borisovich Miller** (*z\"l*) and granddaughter of Soviet Yiddish writer and journalist **Boris Izrailevich Miller (Buzi Miller, 1913–1988)** and **Anna Abramovna Miller**; Evelina’s mother is **Svetlana Miller (née Skalnik)**, daughter of **Vladimir** and **Sima Skalnik** (buried in Birobidzhan). Svetlana’s brother **Viktor (“Vity”) Vladimirovich Skalnik**—validated by Inna and public records—was a Japanese-to-Russian literary translator from Birobidzhan (father of Moscow theater director **Veniamin Skalnik**, b. 1970, and **Ken**). Svetlana’s sister **Daria (Dora) Urina (née Skalnik)** directed Birobidzhan’s Jewish Sunday School (opened September 19, 1990; 160 students) and appears in a 2018 Sefer Center study on Birobidzhan emigrants in Israel; her sons **Vitaliy** and **Yuri Urin (Ourin)** live in **Be’er Sheva, Israel**. Use the **David | Inna | Elon (Both)** switcher on the Tree tab to expand ancestors from every direction."
+        ]
+      },
+      {
+        "id": "sum-tsedaka",
+        "navLabel": "II. The Tsedaka Line",
+        "heading": "II. The Tsedaka Line (Spain → Ottoman Turkey)",
+        "branch": "tsedaka",
+        "paragraphs": [
+          "The surname *Tsedaka* (meaning “charity” or “righteousness” in Hebrew; variants include *Sedaka*, *Sedacca*, and *Tzedaka*) is documented in Sephardic communities across the Mediterranean.[1] Family history places the paternal ancestors in Turkey following the expulsion from Spain.",
+          "Historically, the Catholic Monarchs issued the **Alhambra Decree** on March 31, 1492, setting a July 31, 1492 deadline to depart Spain.[2] Sultan **Bayezid II** of the Ottoman Empire welcomed displaced Sephardic families into major port and administrative centers including Istanbul and Izmir.[2] The exact city, neighborhood, and generation connecting Avraham and his father David Tsedaka to those communities remain open pending a Turkish city name. Notably, JewishGen’s *Sephardim.com Namelist* indexes **Tsedaka(31/4/14)**, pointing to *ETSI* Vol. 4, Issue 14 (September 2001), which includes marriage and engagement announcements from the Istanbul Ladino newspaper *El Tiempo*.[5]",
+          "In **1949**—when Turkey recognized Israel and 26,000 Turkish Jews emigrated—**David** and **Hava (Fanny) Tsedaka/Sedaka** arrived at **Ma’abarat Beit Lid (Shvut Am)** before settling in the Haifa area, where David worked at the **Shell Palestine → Paz** pesticide chemical plant (*Paz Chemicals / Pazchem*; Shell withdrew in 1957 and its Israeli operations became **Paz** by 1960). Their daughters **Matilda (Mazal, b. 1937, age ~12 in 1949)** and **Suzana (b. 1939, age ~10 in 1949; renamed Shoshana in Israel)** traveled as children during the 1949 wave."
+        ],
+        "callout": {
+          "label": "Verified Route Context & Leads",
+          "text": "*Demir Hisar* route confirmation in *HaTzofeh* (Aug 1, 1949, [NLI](https://www.nli.org.il/he/newspapers/?a=d&d=hzh19490801-01.2.52&l=he)) shows the ship actively carried Turkish immigrants to Haifa in summer 1949 (338 passengers at end of July). **? To Validate:** Abraham Galante’s *Histoire des Juifs de Turquie* (1940, Vol. IV, p. 21, via [SephardicGen](https://www.sephardicgen.com/databases/turkeygalanteSrchFrm.html)) lists a general *Sedaka* family in **Çeşme** (Izmir Province, Turkey), 19th–early 20th c. (no given names, spouses, or parents recorded). Unverified leads: Neil (Nissim) Sedaka’s Ottoman/Dardanelles grandparents (Nissim Sedaka, b. 1884 & Mary Jaffe, b. 1891), Alain Farhi’s *farhi.org* card pairing Shoshana Sedaka with Shmuel Recanati (b. 1920)."
+        }
+      },
+      {
+        "id": "sum-ambar",
+        "navLabel": "III. The Ambar Line",
+        "heading": "III. The Ambar Line (Iraq)",
+        "branch": "ambar",
+        "paragraphs": [
+          "On the maternal side, **Ambar** (from Persian/Arabic *anbār* / *ambar*, meaning “granary” or “storehouse”; Ottoman occupational suffix *-ji* in *Ambarji* / *Anbarji* indicates a storehouse keeper) appears in the *Consolidated Baghdadi Jewish Surnames Index (1874–2001)*, compiled from Ottoman military exemption registers (1892 and 1899), the 1951 Iraqi denationalization register, the [Iraqi Jewish Archive](https://ijarchive.org/), and the Baghdad burial ledger.[3]",
+          "**Yacov** (son of **Ezra** and **Rachel Ambar** — *עזרא ורחל אמבר*, confirmed by Eli Ambar) and **Sultana Amber (Ambar, née Samra / *סמרה*)** (daughter of **Eliyahu** and **Julia Samra** — *אליהו וג׳וליה סמרה*, confirmed by Eli Ambar) came from **Hai (Al-Hayy / Kut-al-Hayy)** in Wasit Governorate, Iraq (indexed in Sir Martin Gilbert’s *Routledge Atlas of Jewish History*, p. 147), flew from **Baghdad to Lod in December 1950** aboard a *Constellation* aircraft during **Operation Ezra and Nehemiah** (confirmed by Eli/Eliyahu; most 1950 NEAT/El Al charters routed via Nicosia, Cyprus—ruling out the unconfirmed July 10, 1951 MyHeritage lead), and settled in the **Ashkelon (Migdal) ma’abarot** (Camps A–C, 1950–1959). The surname **Samra** (*סמרה / סמרא*, from Arabic *samrā*, meaning dark-complexioned/brunette) is verified in the *Consolidated Baghdadi Jewish Surnames Index (1874–2001)* alongside *Ambar*. Per Eli Ambar, Sultana’s uncle was the prominent Iraqi Jewish jurist **Judge Daoud (David) Samra** ([Wikipedia](https://he.wikipedia.org/wiki/%D7%93%D7%90%D7%95%D7%93_%D7%A1%D7%9E%D7%A8%D7%94), 1877–1960), Vice President of Iraq’s Supreme Court / Court of Cassation, contributor to Iraq’s 1925 constitution, and father of Iraqi parliamentarian [Farid Samra](https://he.wikipedia.org/wiki/%D7%A4%D7%A8%D7%99%D7%93_%D7%A1%D7%9E%D7%A8%D7%94) (b. 1910). Their known children are **Nira / Ira**, **Eliyahu**, **Zamir**, **Ornat (Suad)**, **Ovadya** (possibly born in Iraq; children: Yakov / Yaki, Roy, Idan Ambar), and **David Amber** (certified electrical inspector, Hod HaSharon — *אמבר הנדסת חשמל בע\"מ*; m. Batya; children: Kobi, Moran; half-son: Jonathan Tintinger — solar/electrical engineer, Dubai, UAE). (Note: cleanly separate from **Sultana Tsedaka**, Hava/Fanny’s mother on the Turkish side.)"
+        ],
+        "callout": {
+          "label": "Unconfirmed Leads",
+          "text": "Published mentions of an *Ambarji* in the Iraqi Immigrant Association (*Leaving Zion*, Ch. 4), Egyptian-Iraqi narrator Sami Anbar (JIMENA), Farha Ambar (1831 Baghdad Sasson tree on Geni), and a 2012 Israeli court litigant named יעקב אמבר remain unverified and are not connected to your tree."
+        }
+      }
+    ],
+    "researchQuestionsHeading": "IV. Three Questions to Unlock the Next Generation",
+    "researchQuestions": [
+      {
+        "label": "For Avraham (Tsedaka line)",
+        "text": "Which city in Turkey did your parents or grandparents come from (e.g., Istanbul, Izmir, Bursa, Edirne), and what were their full names and approximate birth years?"
+      },
+      {
+        "label": "For Nira / Ira (Ambar line)",
+        "text": "Did the Ambar family live in Baghdad, Basra, or another town in Iraq—and what year did they arrive in Israel?"
+      },
+      {
+        "label": "For both sides",
+        "text": "Are there any surviving *ketubot* (marriage contracts), Ottoman or Iraqi identity cards, Israeli immigration certificates, or family gravestones with parents’ Hebrew names (*ben / bat*)?"
+      }
+    ],
+    "footnotesHeading": "V. Footnotes & Primary Indexes",
+    "footnotes": [
+      {
+        "num": 1,
+        "text": "Posen Library, *Jewish Names and Jewish Identity* (Tsedaka meaning “charity” in Sephardic communities)."
+      },
+      {
+        "num": 2,
+        "text": "Alhambra Decree (issued March 31, 1492; deadline July 31, 1492) & Sultan Bayezid II reception in the Ottoman Empire; [JewishGen Turkey Database](https://www.jewishgen.org/databases/Turkey/)."
+      },
+      {
+        "num": 3,
+        "text": "Avotaynu Online, [Consolidated Baghdadi Jewish Surnames Index (1874–2001)](https://avotaynuonline.com/2020/08/baghdadi-consolidated-jewish-surnames-index-1874-2001/); [JewishGen Iraq Database](https://www.jewishgen.org/databases/Iraq/)."
+      },
+      {
+        "num": 4,
+        "text": "Operation Ezra and Nehemiah (1950–1952), historical background on emigration from Baghdad to Israel."
+      },
+      {
+        "num": 5,
+        "text": "JewishGen, [Sephardim.com Namelist](https://jewishgen.org/databases/sephardic/SephardimComNames.html) (*Tsedaka(31/4/14)*); Sephardic Genealogical Society, [ETSI Issue n°14, Vol. 4 (Sep 2001)](https://www.sephardic.world/archives)."
+      }
+    ]
+  }
+}

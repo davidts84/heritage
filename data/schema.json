@@ -1,0 +1,210 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Our Family Archive JSON Database",
+  "description": "Normalized, extensible genealogy database for Our Family Archive.",
+  "type": "object",
+  "required": ["schemaVersion", "meta", "people", "artifacts", "timeline", "places", "migrationArcs"],
+  "properties": {
+    "schemaVersion": { "type": "string" },
+    "meta": {
+      "type": "object",
+      "required": ["title", "roots", "branches"],
+      "properties": {
+        "title": { "type": "string" },
+        "monogram": { "type": "string" },
+        "subtitle": { "type": "string" },
+        "residenceNote": { "type": "string" },
+        "readOnly": { "type": "boolean" },
+        "roots": {
+          "type": "object",
+          "additionalProperties": { "type": "string" }
+        },
+        "branches": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "object",
+            "required": ["label", "color"],
+            "properties": {
+              "label": { "type": "string" },
+              "legend": { "type": "string" },
+              "color": { "type": "string" }
+            }
+          }
+        },
+        "immediateFamilyStrip": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["personId", "label", "summary", "branch"],
+            "properties": {
+              "personId": { "type": "string" },
+              "label": { "type": "string" },
+              "summary": { "type": "string" },
+              "branch": { "type": "string" },
+              "rootSwitch": { "type": "string" }
+            }
+          }
+        }
+      }
+    },
+    "snapshots": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": ["title", "content"],
+        "properties": {
+          "title": { "type": "string" },
+          "content": { "type": "string" }
+        }
+      }
+    },
+    "people": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": ["id", "name", "branch", "status"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9_]+$" },
+          "name": { "type": "string" },
+          "surname": { "type": "string" },
+          "relation": { "type": "string" },
+          "branch": { "type": "string", "enum": ["tsedaka", "ambar", "vladykina", "modern"] },
+          "dates": { "type": "string" },
+          "birthplace": { "type": "string" },
+          "residence": { "type": "string" },
+          "status": { "type": "string", "enum": ["PROVEN", "PROBABLE", "HYPOTHESIS"] },
+          "dataOrigin": { "type": "string" },
+          "fatherId": { "type": ["string", "null"] },
+          "motherId": { "type": ["string", "null"] },
+          "spouseIds": {
+            "type": "array",
+            "items": { "type": "string" }
+          },
+          "childNote": { "type": "string" },
+          "relatedLinks": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["personId", "label"],
+              "properties": {
+                "personId": { "type": "string" },
+                "label": { "type": "string" }
+              }
+            }
+          },
+          "story": { "type": "string" },
+          "notes": { "type": "string" },
+          "sources": {
+            "type": "array",
+            "items": { "type": "string" }
+          },
+          "docs": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["title", "type", "status"],
+              "properties": {
+                "title": { "type": "string" },
+                "type": { "type": "string" },
+                "status": { "type": "string" },
+                "url": { "type": "string" },
+                "note": { "type": "string" },
+                "snapshotId": { "type": "string" }
+              }
+            }
+          }
+        }
+      }
+    },
+    "artifacts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "title", "branch", "era", "type", "summary"],
+        "properties": {
+          "id": { "type": "string" },
+          "title": { "type": "string" },
+          "branch": { "type": "string" },
+          "era": { "type": "string" },
+          "type": { "type": "string" },
+          "records": { "type": "string" },
+          "language": { "type": "string" },
+          "url": { "type": "string" },
+          "summary": { "type": "string" },
+          "keyFacts": { "type": "array", "items": { "type": "string" } },
+          "nextStep": { "type": "string" }
+        }
+      }
+    },
+    "timeline": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "year", "era", "branch", "kind", "title", "description"],
+        "properties": {
+          "id": { "type": "string" },
+          "year": { "type": "string" },
+          "era": { "type": "string" },
+          "branch": { "type": "string" },
+          "kind": { "type": "string", "enum": ["family", "context"] },
+          "title": { "type": "string" },
+          "place": { "type": "string" },
+          "description": { "type": "string" },
+          "source": { "type": "string" }
+        }
+      }
+    },
+    "places": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "coords", "branch", "era"],
+        "properties": {
+          "id": { "type": "string" },
+          "name": { "type": "string" },
+          "coords": {
+            "type": "array",
+            "minItems": 2,
+            "maxItems": 2,
+            "items": { "type": "number" }
+          },
+          "latLabel": { "type": "string" },
+          "branch": { "type": "string" },
+          "era": { "type": "string" },
+          "years": { "type": "string" },
+          "role": { "type": "string" },
+          "summary": { "type": "string" },
+          "recordsCount": { "type": "string" },
+          "people": { "type": "array", "items": { "type": "string" } },
+          "isIsraelCluster": { "type": "boolean" }
+        }
+      }
+    },
+    "migrationArcs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["from", "to", "branch", "era"],
+        "properties": {
+          "from": { "type": "string" },
+          "to": { "type": "string" },
+          "branch": { "type": "string" },
+          "era": { "type": "string" }
+        }
+      }
+    },
+    "summary": {
+      "type": "object",
+      "properties": {
+        "eyebrow": { "type": "string" },
+        "title": { "type": "string" },
+        "subtitle": { "type": "string" },
+        "sections": { "type": "array" },
+        "researchQuestionsHeading": { "type": "string" },
+        "researchQuestions": { "type": "array" },
+        "footnotesHeading": { "type": "string" },
+        "footnotes": { "type": "array" }
+      }
+    }
+  }
+}

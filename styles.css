@@ -1,0 +1,156 @@
+:root {
+  --paper: #E9E2D4;
+  --paper-card: #FFFDF8;
+  --paper-deep: #DFD5C3;
+  --ink: #1F1C18;
+  --ink-muted: #5C5449;
+  --border: #CBBFA9;
+  --tsedaka: #B46F38;
+  --tsedaka-soft: #F6E4D1;
+  --ambar: #3F7359;
+  --ambar-soft: #DAEBE1;
+  --modern: #3B668C;
+  --modern-soft: #DCE8F4;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background:
+    radial-gradient(920px 560px at 88% 0%, rgba(217, 167, 96, 0.10), transparent 64%),
+    radial-gradient(840px 540px at 8% 92%, rgba(63, 130, 102, 0.08), transparent 64%),
+    linear-gradient(160deg, #F5F7FA 0%, #EEF2F6 50%, #F4F1EA 100%);
+  background-attachment: fixed;
+  color: var(--ink);
+  font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-serif-archival {
+  font-family: Georgia, 'Times New Roman', Cambria, serif;
+}
+
+.archival-paper-grain {
+  background:
+    radial-gradient(920px 560px at 88% 0%, rgba(217, 167, 96, 0.10), transparent 64%),
+    radial-gradient(840px 540px at 8% 92%, rgba(63, 130, 102, 0.08), transparent 64%),
+    linear-gradient(160deg, #F5F7FA 0%, #EEF2F6 50%, #F4F1EA 100%);
+}
+
+.heritage-top-ribbon {
+  height: 4px;
+  background: linear-gradient(90deg, #C89246 0%, #3F8C6E 50%, #4E82B4 100%);
+}
+
+.tree-canvas-bg {
+  background:
+    radial-gradient(760px 420px at 15% 15%, rgba(217, 167, 96, 0.06), transparent 65%),
+    radial-gradient(760px 420px at 85% 82%, rgba(78, 130, 180, 0.06), transparent 65%),
+    linear-gradient(180deg, #FCFDFF 0%, #F4F6F9 100%);
+}
+
+.tree-toolbar-bg {
+  background: #F6F8FB;
+  border-bottom-color: #DCE3EC !important;
+}
+
+.pill-shadow {
+  box-shadow: 0 6px 20px rgba(30, 41, 59, 0.08), 0 1px 2px rgba(30, 41, 59, 0.04);
+}
+
+.card-shadow {
+  box-shadow: 0 12px 34px rgba(30, 41, 59, 0.07), 0 1px 3px rgba(30, 41, 59, 0.04);
+}
+
+#treeStats {
+  color: #5C6B7C !important;
+}
+
+#fullFamilyTree .text-center > span,
+#fullFamilyTree .text-\[10px\].uppercase {
+  color: #5C6B7C;
+}
+
+#fullFamilyTree .border-\[\#E6DCCA\] {
+  border-color: #CBD5E1;
+}
+
+#fullFamilyTree > div.text-center {
+  color: #475569;
+}
+
+#fullFamilyTree .rounded-full.bg-\[\#FAF6EE\] {
+  background-color: rgba(255, 255, 255, 0.94) !important;
+  border-color: #D4DCE6 !important;
+  color: #334155 !important;
+}
+
+#fullFamilyTree .rounded-full.bg-\[\#FAF6EE\] button:hover {
+  color: #9A6420 !important;
+}
+
+#fullFamilyContainer .border-t.border-\[\#E6DCCA\] {
+  border-color: #DCE3EC !important;
+  color: #5C6B7C !important;
+}
+
+#view-artifacts > div > div > h2,
+#view-timeline > div > div > h2,
+#view-places > div > div > h2 {
+  color: #1E293B !important;
+}
+
+#view-artifacts > div > div > p,
+#view-timeline > div > div > p,
+#view-places > div > div > p {
+  color: #5C6B7C !important;
+}
+
+#fullFamilyTree .bg-\[\#D9CEBA\],
+#fullFamilyTree .bg-\[\#C9BFA9\] {
+  background-color: #B4C0CE !important;
+}
+
+.hatched-slot {
+  fill: url(#hatchPattern);
+}
+
+.fan-node {
+  cursor: pointer;
+  transition: opacity 0.18s ease, filter 0.18s ease;
+}
+
+.fan-node:hover {
+  filter: brightness(0.96);
+}
+
+.tab-active {
+  background: linear-gradient(135deg, #ECC98C 0%, #D9A760 100%);
+  color: #1E242B !important;
+  font-weight: 600;
+}
+
+.custom-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.custom-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.custom-scroll::-webkit-scrollbar-thumb {
+  background: #C9BFA9;
+  border-radius: 999px;
+}
+
+.route-arc {
+  stroke-dasharray: 5 5;
+  animation: dashFlow 26s linear infinite;
+}
+
+@keyframes dashFlow {
+  to {
+    stroke-dashoffset: -200;
+  }
+}
