@@ -698,25 +698,31 @@
       "branch": "vladykina",
       "dates": "Deceased (z\"l)",
       "birthplace": "Birobidzhan, USSR (probable)",
-      "residence": "Birobidzhan",
+      "residence": "Birobidzhan, USSR → Israel (mid-1990s)",
       "status": "PROVEN",
       "fatherId": "boris_miller",
       "motherId": "anna_miller",
       "spouseIds": ["svetlana_miller"],
-      "story": "Eldest son of Boris (Buzi) Miller and Anna Abramovna. Father of Evelina and Alexander Miller. Worked for many years as a director of various factories and agencies, and wrote memoirs after retiring. Remembered as \"Mark Miller, z\\\"l\" in the acknowledgments to Broken Heart / Broken Wholeness for his crucial help with Birobidzhan archival records. Much of the public record of Boris Miller’s labor-camp years and 1956 rehabilitation came from Mark and his mother.",
+      "story": "Mark Borisovich Miller (affectionately known as *Marik*) was the eldest son of prominent Soviet Yiddish writer, poet, and *Birobidzhaner Shtern* editor-in-chief Boris Izrailevich (Buzi) Miller (1913–1988) and Anna Abramovna Miller, with younger siblings Sofya (a Russian language and literature teacher) and Izrail (a poet who lived in Moscow). He married Svetlana Skalnik—daughter of Vladimir and Sima Skalnik (both buried in Birobidzhan)—and together they raised two children: Evelina Vladykina (née Miller, b. 1964; cultural studies scholar of Siberian and Far Eastern Jewish history) and Dr. Alexander Markovich Miller (surgeon and Chief Urologist of Khabarovsk Krai).\n\nGrowing up in Birobidzhan during the postwar Stalinist crackdown on Soviet Yiddish culture, Mark lived through his family’s hardest ordeal. In 1949, his father was arrested by the Khabarovsk MGB under fabricated charges of “bourgeois nationalism” (Investigation Case No. 68) and sentenced in 1950 to ten years in Gulag labor camps. Alongside his mother Anna Abramovna, Mark carried the weight of those years—bringing prison parcels (*peredachi*) during his father’s detention and enduring the stigma placed on families of political prisoners—until Boris was released and fully rehabilitated in 1956.\n\nIn Birobidzhan, Mark built a long career serving as a director of various factories and public agencies, as recounted by his son Alexander in the April 16, 2013 *Birobidzhaner Shtern* centenary interview (*«Фамилия как гордость»*). After retiring, he dedicated time to writing memoirs preserving his family’s experiences and the everyday history of Birobidzhan’s Jewish cultural community.\n\nIn the mid-1990s, shortly before immigrating to Israel, Mark gained access to the former KGB archives in Khabarovsk and photocopied roughly 100 pages from the six bulky volumes of Investigation Case No. 68 detailing the 1949–1950 interrogations of his father and fellow Birobidzhan Yiddish writers. He shared those rescued primary documents—along with his and his mother’s recollections of Boris Miller’s camp years and rehabilitation—with historians. Scholar Ber (Boris) Kotlerman drew directly on Mark’s photocopied interrogation records in *Broken Heart / Broken Wholeness: The Post-Holocaust Plea for Jewish Reconstruction of the Soviet Yiddish Writer Der Nister* (Academic Studies Press, 2017), honoring “Mark Miller, *z\\\"l*” in the acknowledgments for saving historical sources that might otherwise have remained inaccessible.",
       "sources": [
-        "Birobidzhaner Shtern (2013 interview)",
-        "Broken Heart / Broken Wholeness acknowledgments"
+        "Birobidzhaner Shtern (Apr 16, 2013 interview with Dr. Alexander Markovich Miller)",
+        "Ber Kotlerman, Broken Heart / Broken Wholeness (Academic Studies Press, 2017) — acknowledgments & Khabarovsk MGB Case No. 68 records"
       ],
-      "notes": "Siblings: Sofya (Russian language & literature teacher) and Izrail (poet, lived in Moscow as of 2013). Son: Alexander Miller. Daughter: Evelina. In-laws: Vladimir and Sima Skalnik.",
+      "notes": "Nickname: Marik (Марик). Siblings: Sofya (Russian language & literature teacher) and Izrail (poet, lived in Moscow as of 2013). Children: Evelina Vladykina (née Miller) and Dr. Alexander Miller. In-laws: Vladimir and Sima Skalnik. Next research steps: confirm Mark’s exact birth year, death year, city of residence in Israel, and whether copies of his retirement memoirs or his ~100 photocopied Khabarovsk archive pages remain in the family.",
       "docs": [
         {
           "title": "Birobidzhaner Shtern (Apr 16, 2013) — «Жизнь на полном ходу»",
           "type": "Newspaper Interview",
           "status": "Direct Link",
           "url": "https://www.gazetaeao.ru/zhizn-na-polnom-hodu/",
-          "note": "Documents Mark Borisovich Miller (eldest son of Boris & Anna Miller) and his role preserving Birobidzhan family memories.",
+          "note": "Centenary feature and interview «Фамилия как гордость» with Mark’s son Alexander Miller documenting Mark’s career as factory/agency director, his retirement memoirs, and the family’s preservation of Boris Miller’s story.",
           "snapshotId": "miller_2013"
+        },
+        {
+          "title": "Ber Kotlerman — Broken Heart / Broken Wholeness (2017): Khabarovsk MGB Case No. 68",
+          "type": "Academic Citation",
+          "status": "Archival Reference",
+          "note": "Credits Mark Miller (z\"l) for gaining access to the former KGB archives in Khabarovsk in the mid-1990s (shortly before immigrating to Israel) and photocopying ~100 pages of 1949–1950 interrogation files from Investigation Case No. 68 concerning his father Buzi Miller and Birobidzhan Yiddish writers."
         }
       ]
     },

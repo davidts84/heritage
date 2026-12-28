@@ -1067,10 +1067,14 @@ function openPersonDrawer(personId, tab = 'story') {
 
   let tabBody = '';
   if (tab === 'story') {
+    const storyParas = String(p.story || 'No narrative recorded yet.')
+      .split(/\n{2,}/)
+      .map(para => `<p class="font-serif-archival text-[15px] leading-relaxed text-[#231F1B]">${renderRichText(para.trim(), branch)}</p>`)
+      .join('');
     tabBody = `
       <div class="space-y-4">
         ${subTreeHtml}
-        <p class="font-serif-archival text-[15px] leading-relaxed text-[#231F1B]">${esc(p.story || 'No narrative recorded yet.')}</p>
+        <div class="space-y-3">${storyParas}</div>
         <div class="grid grid-cols-2 gap-3 text-xs">
           <div class="bg-[#FAF6EE] border border-[#E6DCCA] rounded-xl p-3">
             <span class="block text-[#665E54] uppercase tracking-wider text-[10px] mb-1">Birthplace</span>
