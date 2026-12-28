@@ -686,8 +686,8 @@ function fitFfZoom() {
   const ch = Math.max(320, container.clientHeight);
   const tw = tree.offsetWidth || 2080;
   const th = tree.offsetHeight || 760;
-  const padX = 24;
-  const padTop = 44;
+  const padX = 20;
+  const padTop = 16;
   const padBottom = 16;
   const ratio = Math.min((cw - padX * 2) / tw, (ch - padTop - padBottom) / th, 1.15);
   ffZoom = Math.max(0.35, Math.round(ratio * 100) / 100);
@@ -2220,7 +2220,7 @@ function initWithDb(data) {
     btn.classList.toggle('text-[#665E54]', !active);
   });
   setTreeMode('full');
-  fitFfZoom();
+  requestAnimationFrame(fitFfZoom);
   if (window.lucide) lucide.createIcons();
 }
 
