@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <!-- Deep archival obsidian-navy background so gold pops on both light and dark browser tabs -->
+    <radialGradient id="bgGrad" cx="35%" cy="28%" r="75%">
+      <stop offset="0%" stop-color="#222C42" />
+      <stop offset="65%" stop-color="#141B2B" />
+      <stop offset="100%" stop-color="#0B0F1A" />
+    </radialGradient>
+
+    <!-- Brushed heirloom gold gradient for outer ring and H -->
+    <linearGradient id="goldGrad" x1="15%" y1="8%" x2="85%" y2="92%">
+      <stop offset="0%" stop-color="#FCE7B2" />
+      <stop offset="32%" stop-color="#E5B665" />
+      <stop offset="68%" stop-color="#C68B3A" />
+      <stop offset="100%" stop-color="#966120" />
+    </linearGradient>
+
+    <!-- Subtle top-edge metallic sheen -->
+    <linearGradient id="goldHighlight" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFF5D6" stop-opacity="0.95" />
+      <stop offset="50%" stop-color="#E5B665" stop-opacity="0.4" />
+      <stop offset="100%" stop-color="#8C591A" stop-opacity="0.8" />
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded archival medallion base -->
+  <circle cx="32" cy="32" r="30.5" fill="url(#bgGrad)" stroke="url(#goldGrad)" stroke-width="2.6" />
+  <!-- Delicate inner hairline seal ring -->
+  <circle cx="32" cy="32" r="26" fill="none" stroke="url(#goldHighlight)" stroke-width="0.9" opacity="0.65" />
+
+  <!-- Custom geometric serif H (font-independent, crisp down to 16x16) -->
+  <g fill="url(#goldGrad)">
+    <!-- Left vertical stem -->
+    <rect x="18.5" y="16.5" width="6.8" height="31" rx="0.8" />
+    <!-- Right vertical stem -->
+    <rect x="38.7" y="16.5" width="6.8" height="31" rx="0.8" />
+    <!-- Center crossbar -->
+    <rect x="24.5" y="29.4" width="15" height="5.2" />
+
+    <!-- Sculpted classic serifs -->
+    <!-- Top-left serif -->
+    <path d="M15.2 16.2 h13.4 v2.6 c-2.2 0.2 -3.3 0.9 -3.3 2.4 h-6.8 c0 -1.5 -1.1 -2.2 -3.3 -2.4 z" />
+    <!-- Top-right serif -->
+    <path d="M35.4 16.2 h13.4 v2.6 c-2.2 0.2 -3.3 0.9 -3.3 2.4 h-6.8 c0 -1.5 -1.1 -2.2 -3.3 -2.4 z" />
+    <!-- Bottom-left serif -->
+    <path d="M15.2 47.8 h13.4 v-2.6 c-2.2 -0.2 -3.3 -0.9 -3.3 -2.4 h-6.8 c0 1.5 -1.1 2.2 -3.3 2.4 z" />
+    <!-- Bottom-right serif -->
+    <path d="M35.4 47.8 h13.4 v-2.6 c-2.2 -0.2 -3.3 -0.9 -3.3 -2.4 h-6.8 c0 1.5 -1.1 2.2 -3.3 2.4 z" />
+  </g>
+
+  <!-- Tiny diamond heritage accent centered on the crossbar -->
+  <polygon points="32,29.9 34.1,32 32,34.1 29.9,32" fill="#FFF4D1" opacity="0.85" />
+</svg>
