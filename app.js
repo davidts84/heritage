@@ -407,10 +407,33 @@ function renderFullFamily() {
 
   const idOf = (map, k) => (map[k] ? map[k].id : null);
 
-  // Build Zimmermann children strip dynamically
+  // Build Zimmermann children cards dynamically (rendered parallel to Elon in Next Generation)
   const veredKids = getChildrenOfCouple('assaf_zimmermann', 'vered_tsedaka');
-  const veredKidsHtml = veredKids.length
-    ? `<div class="text-[10.5px] text-[#665E54] bg-[#FAF6EE] border border-[#E2CFB9] rounded-full px-3 py-0.5 inline-block">Children (London, UK): ${veredKids.map(k => personInlineLink(k.id, k.name.split(' ')[0])).join(' · ')}</div>`
+  const veredKidTag = k => {
+    const rel = k.relation || '';
+    if (/niece/i.test(rel)) return 'Niece · Vered & Assaf';
+    if (/nephew/i.test(rel)) return 'Nephew · Vered & Assaf';
+    return rel || 'Vered & Assaf’s Child';
+  };
+  const vkWidth = veredKids.length ? veredKids.length * 205 + Math.max(0, veredKids.length - 1) * 8 : 0;
+  const vkGap = veredKids.length ? Math.max(24, Math.round(460 - vkWidth / 2 - 102.5)) : 0;
+  const vkRightSpacer = veredKids.length
+    ? Math.max(0, Math.round((346.5 + vkWidth / 2) * 2 - vkWidth - vkGap - 205))
+    : 0;
+  const veredKidsGroupHtml = veredKids.length
+    ? `
+      <div class="flex flex-col items-center shrink-0">
+        ${veredKids.length > 1 ? `
+          <div class="w-px h-2 bg-[#B87D4B]/45"></div>
+          <div class="relative flex items-start gap-2 w-full">
+            <div class="absolute top-0 left-[102.5px] right-[102.5px] h-px bg-[#B87D4B]/45"></div>
+            ${veredKids.map(() => `<div class="w-[205px] flex justify-center"><div class="w-px h-2.5 bg-[#B87D4B]/45"></div></div>`).join('')}
+          </div>
+        ` : `<div class="w-px h-[18px] bg-[#B87D4B]/45"></div>`}
+        <div class="flex items-start justify-center gap-2">
+          ${veredKids.map(k => personCardHtml(k.id, veredKidTag(k), 'tsedaka')).join('')}
+        </div>
+      </div>`
     : '';
 
   // Also include Ezra/Rachel Ambar and Eliyahu/Julia Samra (plus Judge Daoud Samra) in Great-Grandparents!
@@ -542,33 +565,42 @@ function renderFullFamily() {
     <div class="text-center">
       <div class="text-[10px] uppercase tracking-[0.14em] text-[#8B8175] font-semibold mb-2">Your Generation · Israel, UK, Russia &amp; USA</div>
       <div class="flex items-start justify-center gap-2">
-        <div class="flex flex-col items-center space-y-2">
-          <div class="flex items-center gap-1.5">
-            ${personCardHtml('assaf_zimmermann', 'Vered’s Husband', 'tsedaka')}
-            <span class="text-[#B87D4B] font-semibold text-xs" title="Married">♥</span>
-            ${personCardHtml('vered_tsedaka', 'David’s Sister', 'tsedaka')}
-          </div>
-          ${veredKidsHtml}
+        <div class="w-[432px] flex items-center justify-center gap-1.5">
+          ${personCardHtml('assaf_zimmermann', 'Vered’s Husband', 'tsedaka')}
+          <span class="text-[#B87D4B] font-semibold text-xs" title="Married">♥</span>
+          ${personCardHtml('vered_tsedaka', 'David’s Sister', 'tsedaka')}
         </div>
         <span class="w-3 h-px bg-[#D9CEBA] mt-[38px]"></span>
-        ${personCardHtml(dRoot, 'Self · Root', 'modern')}
-        <span class="text-[#B87D4B] font-semibold text-sm px-0.5 mt-[30px]" title="Married">♥</span>
-        ${personCardHtml(iRoot, 'Wife · Root', 'vladykina')}
+        <div class="w-[432px] flex items-center justify-center gap-1.5">
+          ${personCardHtml(dRoot, 'Self · Root', 'modern')}
+          <span class="text-[#B87D4B] font-semibold text-xs" title="Married">♥</span>
+          ${personCardHtml(iRoot, 'Wife · Root', 'vladykina')}
+        </div>
         <span class="w-3 h-px bg-[#D9CEBA] mt-[38px]"></span>
         ${personCardHtml('evgeniy_vladykin', 'Inna’s Brother', 'vladykina')}
       </div>
     </div>
 
-    <!-- Connector down to Elon -->
-    <div class="flex items-center justify-center -my-3 pointer-events-none">
-      <div class="w-px h-6 bg-[#231F1B]/45"></div>
+    <!-- Vertical connectors down to Next Generation -->
+    <div class="flex items-center justify-center gap-2 -my-3 pointer-events-none">
+      <div class="w-[432px] flex justify-center">${veredKids.length ? '<div class="w-px h-5 bg-[#B87D4B]/50"></div>' : ''}</div>
+      <div class="w-3"></div>
+      <div class="w-[432px] flex justify-center"><div class="w-px h-5 bg-[#231F1B]/45"></div></div>
+      <div class="w-3"></div>
+      <div class="w-[205px]"></div>
     </div>
 
-    <!-- Gen +2: Son (Elon) -->
+    <!-- Gen +2: Next Generation (Vered & Assaf’s children parallel to Elon) -->
     <div class="text-center">
-      <div class="text-[10px] uppercase tracking-[0.14em] text-[#8B8175] font-semibold mb-2">Next Generation</div>
-      <div class="flex items-center justify-center">
-        ${personCardHtml(eRoot, 'Son · Unites Both Lines', 'modern')}
+      <div class="text-[10px] uppercase tracking-[0.14em] text-[#8B8175] font-semibold mb-1.5">Next Generation · UK &amp; USA</div>
+      <div class="flex items-start justify-center">
+        ${veredKidsGroupHtml}
+        ${veredKids.length ? `<div style="width:${vkGap}px" class="shrink-0"></div>` : ''}
+        <div class="flex flex-col items-center shrink-0">
+          <div class="w-px h-[18px] bg-[#231F1B]/45"></div>
+          ${personCardHtml(eRoot, 'Son · Unites Both Lines', 'modern')}
+        </div>
+        ${veredKids.length ? `<div style="width:${vkRightSpacer}px" class="shrink-0"></div>` : ''}
       </div>
     </div>
   `;

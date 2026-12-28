@@ -139,7 +139,7 @@
       "fatherId": "david_tsedaka_sr",
       "motherId": "hava_tsedaka",
       "spouseIds": ["nira_amber"],
-      "story": "Born in Israel on December 17, 1949—shortly after his parents, David Tsedaka and Hava (Fanny) Tsedaka, immigrated from Turkey during the 1949 aliyah wave, making him the first Israeli-born child in the family after his older sisters Matilda (Mazal, b. 1937) and Suzana/Shoshana (b. 1939). Known as **Avi** (full Hebrew name Avraham Nisim Tsedaka).\n\nAn **electrical engineer**, he graduated from the **Technion – Israel Institute of Technology** Faculty of Electrical Engineering in **1978** (*מחזור נ' תשל\"ח*, 50th graduating class; pictured bottom-right as *א. צדקה*) and worked for **Rafael** (Rafael Advanced Defense Systems) in northern Israel. Settled in Haifa with his wife, **Nira (Ira) Amber**; father of Vered Zimmermann (née Tsedaka) and David Tsedaka.",
+      "story": "Born in Israel on December 17, 1949—shortly after his parents, David Tsedaka and Hava (Fanny) Tsedaka, immigrated from Turkey during the 1949 aliyah wave, making him the first Israeli-born child in the family after his older sisters Matilda (Mazal, b. 1937) and Suzana/Shoshana (b. 1939). Known as **Avi** (full Hebrew name Avraham Nisim Tsedaka).\n\nAn **electrical engineer**, he graduated from the **Technion – Israel Institute of Technology** Faculty of Electrical Engineering in **1978** (*מחזור נ' תשל\"ח*, 50th graduating class; pictured bottom-right as *א. צדקה*) and worked for **Rafael** (Rafael Advanced Defense Systems) in northern Israel. Married **Nira (Ira) Amber**; they lived first in **Nesher** before settling in **Haifa, Israel**. Father of Vered Zimmermann (née Tsedaka) and David Tsedaka.",
       "sources": [
         "User-provided family details",
         "Technion Faculty of Electrical Engineering — Class of 1978 (מחזור נ' תשל\"ח) Graduation Photo"
@@ -163,23 +163,23 @@
     },
     "nira_amber": {
       "id": "nira_amber",
-      "name": "Nira (Ira) Amber",
-      "surname": "Amber",
+      "name": "Nira (Ira) Tsedaka",
+      "surname": "Tsedaka",
       "relation": "Mother",
       "branch": "ambar",
       "dates": "b. Jun 9, 1952",
-      "birthplace": "Israel (Hai, Iraq heritage)",
-      "residence": "",
+      "birthplace": "Ashkelon, Israel",
+      "residence": "Haifa, Israel",
       "status": "PROVEN",
       "fatherId": "yacov_amber",
       "motherId": "sultana_amber",
       "spouseIds": ["avraham_tsedaka"],
-      "story": "Born in Israel on June 9, 1952. Daughter of Yacov Amber and Sultana Amber, whose family came from Hai, Iraq and settled in Ashkelon, Israel. Married to Avraham (Nisim) Tsedaka; mother of David Tsedaka and Vered Tsedaka.",
+      "story": "Born **Nira (Ira) Amber** on June 9, 1952 in **Ashkelon, Israel**—roughly eighteen months after her parents, Yacov Amber and Sultana Amber (née Samra) of Hai (Al-Hayy), Iraq, arrived via the December 1950 Operation Ezra and Nehemiah airlift and settled in the Ashkelon (Migdal) ma’abara. Raised in Ashkelon alongside her siblings Eliyahu, Zamir, Ornat (Suad), Ovadya, and David Amber.\n\nAfter marrying **Avraham (Avi / Nisim) Tsedaka**, she moved first to **Nesher** and later settled in **Haifa, Israel**. Mother of Vered Zimmermann (née Tsedaka) and David Tsedaka.",
       "sources": [
         "User-provided family details",
         "Consolidated Baghdadi Jewish Surnames Index (1874–2001)"
       ],
-      "notes": "Siblings: Eliyahu, Zamir, Ornat (Suad), Ovadya, David Amber (certified electrical inspector, Hod HaSharon — אמבר הנדסת חשמל בע\"מ; m. Batya; kids: Kobi, Moran; half-son: Jonathan Tintinger). Add birth year and year the family arrived in Ashkelon.",
+      "notes": "Born & raised in Ashkelon, Israel; married Avraham Tsedaka, lived first in Nesher, then Haifa. Siblings: Eliyahu, Zamir, Ornat (Suad), Ovadya, David Amber (certified electrical inspector, Hod HaSharon — אמבר הנדסת חשמל בע\"מ; m. Batya; kids: Kobi, Moran; half-son: Jonathan Tintinger).",
       "docs": [
         {
           "title": "Maternal Family Details (Hai, Iraq → Ashkelon)",
@@ -2495,9 +2495,9 @@
       "era": "1950-present",
       "branch": "ambar",
       "kind": "family",
-      "title": "Nira (Ira) Amber Born",
-      "place": "Israel",
-      "description": "Born June 9, 1952 in Israel (also known as Nira and Ira). Daughter of Yacov and Sultana Amber of Hai (Al-Hayy), Iraq. Mother of Vered Tsedaka and David Tsedaka.",
+      "title": "Nira (Ira) Tsedaka (née Amber) Born in Ashkelon",
+      "place": "Ashkelon → Nesher → Haifa, Israel",
+      "description": "Born June 9, 1952 in Ashkelon, Israel (also known as Nira and Ira) to Yacov and Sultana Amber of Hai (Al-Hayy), Iraq. Raised in Ashkelon; married Avraham (Avi / Nisim) Tsedaka, moved first to Nesher and later to Haifa. Mother of Vered Zimmermann (née Tsedaka) and David Tsedaka.",
       "source": "User-Provided Family Record"
     },
     {
