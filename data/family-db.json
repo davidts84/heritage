@@ -15,23 +15,38 @@
     "branches": {
       "tsedaka": {
         "label": "Tsedaka",
-        "legend": "Tsedaka (Spain → Turkey → Israel)",
-        "color": "#B87D4B"
+        "legend": "Tsedaka / Sedaka (Spain → Turkey → Israel → USA)",
+        "color": "#B87333"
       },
       "ambar": {
         "label": "Ambar",
         "legend": "Amber / Ambar (Hai, Iraq → Israel)",
-        "color": "#5E7F6E"
+        "color": "#3B7F5A"
+      },
+      "samra": {
+        "label": "Samra",
+        "legend": "Samra (Iraq → Israel)",
+        "color": "#B5485C"
+      },
+      "zimmermann": {
+        "label": "Zimmermann",
+        "legend": "Zimmermann (Israel → London, UK)",
+        "color": "#1E7E85"
       },
       "vladykina": {
-        "label": "Vladykin / Miller",
-        "legend": "Vladykin / Miller / Skalnik (Russia)",
-        "color": "#5C7FA1"
+        "label": "Vladykin",
+        "legend": "Vladykin / Vladykina (Siberia → Khabarovsk)",
+        "color": "#3A6EA5"
       },
-      "modern": {
-        "label": "Combined / Modern",
-        "legend": "Combined / Modern (Tsedaka–Ambar & Next Generation)",
-        "color": "#231F1B"
+      "miller": {
+        "label": "Miller",
+        "legend": "Miller (Ukraine → Birobidzhan → Khabarovsk)",
+        "color": "#734D96"
+      },
+      "skalnik": {
+        "label": "Skalnik",
+        "legend": "Skalnik (USSR / Russian Federation)",
+        "color": "#7A772A"
       }
     },
     "immediateFamilyStrip": [
@@ -39,21 +54,21 @@
         "personId": "inna_vladykina",
         "label": "Inna (Inessa Vladykina / Vladykin)",
         "summary": "Wife · b. Apr 15, 1986 · Russian Federation",
-        "branch": "vladykina",
+        "branch": "tsedaka",
         "rootSwitch": "inna"
       },
       {
         "personId": "elon_tsedaka",
         "label": "Elon Mark Tsedaka",
         "summary": "Son · b. Jun 20, 2022 · United States",
-        "branch": "modern",
+        "branch": "tsedaka",
         "rootSwitch": "elon"
       },
       {
         "personId": "vered_tsedaka",
         "label": "Vered Tsedaka",
         "summary": "Sister · b. Jun 7, 1977 · m. Assaf Zimmermann (Eyal, Maor, Noami)",
-        "branch": "modern"
+        "branch": "zimmermann"
       },
       {
         "personId": "evgeniy_vladykin",
@@ -87,14 +102,16 @@
       "name": "David Tsedaka",
       "surname": "Tsedaka",
       "relation": "Self",
-      "branch": "modern",
+      "branch": "tsedaka",
       "dates": "b. Mar 19, 1984",
       "birthplace": "Haifa, Israel",
       "residence": "Odessa, Florida, United States",
       "status": "PROVEN",
       "fatherId": "avraham_tsedaka",
       "motherId": "nira_amber",
-      "spouseIds": ["inna_vladykina"],
+      "spouseIds": [
+        "inna_vladykina"
+      ],
       "story": "Born March 19, 1984 in Haifa, Israel, to Avraham (Nisim) Tsedaka and Nira (Ira) Amber, and named after his paternal grandfather, **David Tsedaka** (born in Turkey, with Sephardic roots from Spain). Raised in Israel alongside his older sister, Vered Tsedaka.\n\nA real estate and technology entrepreneur, real estate investor, and IT and marketing professional, David spent 18 months living in Bangkok, Thailand—where he married Inna (née Vladykina) in January 2017—before relocating to the United States in February 2017. He lives with Inna and their son, Elon Mark Tsedaka, in Odessa, Florida.",
       "sources": [
         "User-provided family details",
@@ -138,7 +155,9 @@
       "status": "PROVEN",
       "fatherId": "david_tsedaka_sr",
       "motherId": "hava_tsedaka",
-      "spouseIds": ["nira_amber"],
+      "spouseIds": [
+        "nira_amber"
+      ],
       "story": "Born in Israel on December 17, 1949—shortly after his parents, David Tsedaka and Hava (Fanny) Tsedaka, immigrated from Turkey during the 1949 aliyah wave, making him the first Israeli-born child in the family after his older sisters Matilda (Mazal, b. 1937) and Suzana/Shoshana (b. 1939). Known as **Avi** (full Hebrew name Avraham Nisim Tsedaka).\n\nAn **electrical engineer**, he graduated from the **Technion – Israel Institute of Technology** Faculty of Electrical Engineering in **1978** (*מחזור נ' תשל\"ח*, 50th graduating class; pictured bottom-right as *א. צדקה*) and worked for **Rafael** (Rafael Advanced Defense Systems) in northern Israel. Married **Nira (Ira) Amber**; they lived first in **Nesher** before settling in **Haifa, Israel**. Father of Vered Zimmermann (née Tsedaka) and David Tsedaka.",
       "sources": [
         "User-provided family details",
@@ -166,14 +185,16 @@
       "name": "Nira (Ira) Tsedaka",
       "surname": "Tsedaka",
       "relation": "Mother",
-      "branch": "ambar",
+      "branch": "tsedaka",
       "dates": "b. Jun 9, 1952",
       "birthplace": "Ashkelon, Israel",
       "residence": "Haifa, Israel",
       "status": "PROVEN",
       "fatherId": "yacov_amber",
       "motherId": "sultana_amber",
-      "spouseIds": ["avraham_tsedaka"],
+      "spouseIds": [
+        "avraham_tsedaka"
+      ],
       "story": "Born **Nira (Ira) Amber** on June 9, 1952 in **Ashkelon, Israel**—roughly eighteen months after her parents, Yacov Amber and Sultana Amber (née Samra) of Hai (Al-Hayy), Iraq, arrived via the December 1950 Operation Ezra and Nehemiah airlift and settled in the Ashkelon (Migdal) ma’abara. Raised in Ashkelon alongside her siblings Eliyahu, Zamir, Ornat (Suad), Ovadya, and David Amber.\n\nAfter marrying **Avraham (Avi / Nisim) Tsedaka**, she moved first to **Nesher** and later settled in **Haifa, Israel**. Mother of Vered Zimmermann (née Tsedaka) and David Tsedaka.",
       "sources": [
         "User-provided family details",
@@ -223,7 +244,9 @@
       "status": "PROVEN",
       "fatherId": null,
       "motherId": null,
-      "spouseIds": ["hava_tsedaka"],
+      "spouseIds": [
+        "hava_tsedaka"
+      ],
       "story": "Born in Turkey; his grandparents came from Spain. Married to Hava (Fanny) Tsedaka. Probable 1949 immigration match (MyHeritage 11018-508248, Page 204): דוד צדקה (b. 1917), arrived August 31, 1949 on the Demir Hisar to Sha’ar HaAliyah with חיה (b. 1911), מזל-טוב (b. 1937), and סולטנה (b. 1931); parents listed as אברהם and מזל-טוב. Later worked in Haifa at the Shell Palestine pesticide plant, which became Paz (Paz Chemicals / Pazchem) after Shell withdrew from Israel in 1957.",
       "sources": [
         "User-provided family details",
@@ -311,7 +334,9 @@
       "status": "PROVEN",
       "fatherId": null,
       "motherId": "sultana_tsedaka",
-      "spouseIds": ["david_tsedaka_sr"],
+      "spouseIds": [
+        "david_tsedaka_sr"
+      ],
       "story": "Born in Turkey; her grandparents came from Spain. Daughter of Sultana Tsedaka and wife of David Tsedaka. Known by the Sephardic double name Hava / Fanny (Funny). Arrived in Israel in 1949 and settled at Ma’abarat Beit Lid (Shvut Am).",
       "sources": [
         "User-provided family details",
@@ -348,7 +373,9 @@
       "status": "PROVEN",
       "fatherId": "ezra_ambar",
       "motherId": "rachel_ambar",
-      "spouseIds": ["sultana_amber"],
+      "spouseIds": [
+        "sultana_amber"
+      ],
       "story": "Husband of Sultana Amber. Son of Ezra Ambar and Rachel Ambar, confirmed by Eliyahu Amber. From Hai (Al-Hayy) in Wasit Governorate, Iraq. Flew from Baghdad to Lod in December 1950 aboard a “Constellation” aircraft during Operation Ezra and Nehemiah (most 1950 charters operated via Nicosia, Cyprus) and settled in a ma’abara in Ashkelon (Migdal), Israel.",
       "sources": [
         "User-provided family details (Eli Ambar)",
@@ -399,7 +426,9 @@
       "status": "PROVEN",
       "fatherId": "eliyahu_samra",
       "motherId": "julia_samra",
-      "spouseIds": ["yacov_amber"],
+      "spouseIds": [
+        "yacov_amber"
+      ],
       "relatedLinks": [
         {
           "personId": "daoud_samra",
@@ -478,7 +507,9 @@
       "status": "PROVEN",
       "fatherId": null,
       "motherId": null,
-      "spouseIds": ["rachel_ambar"],
+      "spouseIds": [
+        "rachel_ambar"
+      ],
       "story": "Father of Yacov Amber and husband of Rachel Ambar, confirmed by Eliyahu Amber. The Ambar surname appears in the Consolidated Baghdadi Jewish Surnames Index (1874–2001).",
       "sources": [
         "User-provided family details (Eli Ambar)",
@@ -499,7 +530,9 @@
       "status": "PROVEN",
       "fatherId": null,
       "motherId": null,
-      "spouseIds": ["ezra_ambar"],
+      "spouseIds": [
+        "ezra_ambar"
+      ],
       "story": "Mother of Yacov Amber and wife of Ezra Ambar, confirmed by Eliyahu Amber.",
       "sources": [
         "User-provided family details (Eli Ambar)"
@@ -512,14 +545,16 @@
       "name": "Eliyahu Samra",
       "surname": "Samra",
       "relation": "Maternal Great-Grandfather",
-      "branch": "ambar",
+      "branch": "samra",
       "dates": "Dates pending",
       "birthplace": "Iraq (probable)",
       "residence": "",
       "status": "PROVEN",
       "fatherId": null,
       "motherId": null,
-      "spouseIds": ["julia_samra"],
+      "spouseIds": [
+        "julia_samra"
+      ],
       "relatedLinks": [
         {
           "personId": "daoud_samra",
@@ -539,14 +574,16 @@
       "name": "Julia Samra",
       "surname": "Samra",
       "relation": "Maternal Great-Grandmother",
-      "branch": "ambar",
+      "branch": "samra",
       "dates": "Dates pending",
       "birthplace": "Iraq (probable)",
       "residence": "",
       "status": "PROVEN",
       "fatherId": null,
       "motherId": null,
-      "spouseIds": ["eliyahu_samra"],
+      "spouseIds": [
+        "eliyahu_samra"
+      ],
       "story": "Mother of Sultana Amber and wife of Eliyahu Samra, confirmed by Eliyahu Amber.",
       "sources": [
         "User-provided family details (Eli Ambar)"
@@ -559,14 +596,16 @@
       "name": "Inna Tsedaka",
       "surname": "Tsedaka",
       "relation": "Wife",
-      "branch": "vladykina",
+      "branch": "tsedaka",
       "dates": "b. Apr 15, 1986",
       "birthplace": "Khabarovsk, Russian Federation",
       "residence": "Odessa, Florida, United States",
       "status": "PROVEN",
       "fatherId": "valeriy_vladykin",
       "motherId": "evelina_vladykina",
-      "spouseIds": ["david_tsedaka"],
+      "spouseIds": [
+        "david_tsedaka"
+      ],
       "story": "Born **Inessa Vladykina** on April 15, 1986 in Khabarovsk in Russia’s Far East, daughter of Valeriy Vladykin and Evelina Vladykina (née Miller) and older sister of Evgeniy Vladykin. She grew up in Khabarovsk before immigrating to Israel at age 15 (around 2001), settling in the **Krayot** area near Haifa.\n\nShe married David Tsedaka in **Bangkok, Thailand in January 2017**, and moved with him to the United States in February 2017. They live in Odessa, Florida with their son, Elon Mark Tsedaka (whose middle name honors her maternal grandfather, Mark Borisovich Miller).",
       "sources": [
         "User-provided family details"
@@ -593,7 +632,9 @@
       "status": "PROVEN",
       "fatherId": "leonid_vladykin",
       "motherId": "evgeniya_vladykina",
-      "spouseIds": ["evelina_vladykina"],
+      "spouseIds": [
+        "evelina_vladykina"
+      ],
       "story": "Born August 18, 1959. Son of Leonid Vladykin and Evgeniya Vladykina. Married to Evelina Vladykina; father of Inna (Inessa) Vladykina and Evgeniy Vladykin.",
       "sources": [
         "User-provided family details"
@@ -620,7 +661,9 @@
       "status": "PROVEN",
       "fatherId": "mark_miller_sr",
       "motherId": "svetlana_miller",
-      "spouseIds": ["valeriy_vladykin"],
+      "spouseIds": [
+        "valeriy_vladykin"
+      ],
       "story": "Born August 17, 1964. Married to Valeriy Vladykin; mother of Inna (Inessa) Vladykina and Evgeniy Vladykin. Daughter of Mark Borisovich Miller and granddaughter of Soviet Yiddish writer Boris (Buzi) Miller (1913–1988). Cultural studies scholar focusing on Jewish history in Siberia and the Far East who published research on her grandfather. Sister of Alexander Miller.",
       "sources": [
         "User-provided family details",
@@ -657,7 +700,9 @@
       "status": "PROVEN",
       "fatherId": null,
       "motherId": null,
-      "spouseIds": ["evgeniya_vladykina"],
+      "spouseIds": [
+        "evgeniya_vladykina"
+      ],
       "story": "Father of Valeriy Vladykin; husband of Evgeniya Vladykina. Lives in Dobchur (Добчур), a rural village (~1,069 residents in the 2010 census) in Bratsky District, Irkutsk Oblast, Eastern Siberia, Russia (historically part of Tanguysky District). Public searches found no confirmed indexed biography matching Leonid & Evgeniya Vladykin together.",
       "sources": [
         "User-provided family details"
@@ -684,7 +729,9 @@
       "status": "PROVEN",
       "fatherId": null,
       "motherId": null,
-      "spouseIds": ["leonid_vladykin"],
+      "spouseIds": [
+        "leonid_vladykin"
+      ],
       "story": "Mother of Valeriy Vladykin; wife of Leonid Vladykin. Lives in Dobchur (Добчур), Bratsky District, Irkutsk Oblast, Eastern Siberia, Russia (near Tanguy, ~1,069 residents in the 2010 census). Public searches found no confirmed match linking Evgeniya Vladykina to Leonid Vladykin online.",
       "sources": [
         "User-provided family details"
@@ -704,14 +751,16 @@
       "name": "Mark Borisovich Miller",
       "surname": "Miller",
       "relation": "Maternal Grandfather (Inna)",
-      "branch": "vladykina",
+      "branch": "miller",
       "dates": "Deceased (z\"l)",
       "birthplace": "Birobidzhan, USSR (probable)",
       "residence": "Birobidzhan, USSR → Israel (mid-1990s)",
       "status": "PROVEN",
       "fatherId": "boris_miller",
       "motherId": "anna_miller",
-      "spouseIds": ["svetlana_miller"],
+      "spouseIds": [
+        "svetlana_miller"
+      ],
       "story": "Mark Borisovich Miller (affectionately known as *Marik*) was the eldest son of prominent Soviet Yiddish writer, poet, and *Birobidzhaner Shtern* editor-in-chief Boris Izrailevich (Buzi) Miller (1913–1988) and Anna Abramovna Miller, with younger siblings Sofya (a Russian language and literature teacher) and Izrail (a poet who lived in Moscow). He married Svetlana Skalnik—daughter of Vladimir and Sima Skalnik (both buried in Birobidzhan)—and together they raised two children: Evelina Vladykina (née Miller, b. 1964; cultural studies scholar of Siberian and Far Eastern Jewish history) and Dr. Alexander Markovich Miller (surgeon and Chief Urologist of Khabarovsk Krai).\n\nGrowing up in Birobidzhan during the postwar Stalinist crackdown on Soviet Yiddish culture, Mark lived through his family’s hardest ordeal. In 1949, his father was arrested by the Khabarovsk MGB under fabricated charges of “bourgeois nationalism” (Investigation Case No. 68) and sentenced in 1950 to ten years in Gulag labor camps. Alongside his mother Anna Abramovna, Mark carried the weight of those years—bringing prison parcels (*peredachi*) during his father’s detention and enduring the stigma placed on families of political prisoners—until Boris was released and fully rehabilitated in 1956.\n\nIn Birobidzhan, Mark built a long career serving as a director of various factories and public agencies, as recounted by his son Alexander in the April 16, 2013 *Birobidzhaner Shtern* centenary interview (*«Фамилия как гордость»*). After retiring, he dedicated time to writing memoirs preserving his family’s experiences and the everyday history of Birobidzhan’s Jewish cultural community.\n\nIn the mid-1990s, shortly before immigrating to Israel, Mark gained access to the former KGB archives in Khabarovsk and photocopied roughly 100 pages from the six bulky volumes of Investigation Case No. 68 detailing the 1949–1950 interrogations of his father and fellow Birobidzhan Yiddish writers. He shared those rescued primary documents—along with his and his mother’s recollections of Boris Miller’s camp years and rehabilitation—with historians. Scholar Ber (Boris) Kotlerman drew directly on Mark’s photocopied interrogation records in *Broken Heart / Broken Wholeness: The Post-Holocaust Plea for Jewish Reconstruction of the Soviet Yiddish Writer Der Nister* (Academic Studies Press, 2017), honoring “Mark Miller, *z\\\"l*” in the acknowledgments for saving historical sources that might otherwise have remained inaccessible.",
       "sources": [
         "Birobidzhaner Shtern (Apr 16, 2013 interview with Dr. Alexander Markovich Miller)",
@@ -740,14 +789,16 @@
       "name": "Svetlana Miller",
       "surname": "Skalnik",
       "relation": "Maternal Grandmother (Inna)",
-      "branch": "vladykina",
+      "branch": "miller",
       "dates": "Dates pending",
       "birthplace": "USSR / Russian Federation",
       "residence": "",
       "status": "PROVEN",
       "fatherId": "vladimir_skalnik",
       "motherId": "sima_skalnik",
-      "spouseIds": ["mark_miller_sr"],
+      "spouseIds": [
+        "mark_miller_sr"
+      ],
       "story": "Wife of Mark Borisovich Miller and mother of Evelina Vladykina (née Miller) and Alexander Miller. First name provided by family; the April 16, 2013 Birobidzhaner Shtern interview identifies her parents as Vladimir and Sima Skalnik (both buried in Birobidzhan).",
       "sources": [
         "User-provided family details",
@@ -770,14 +821,16 @@
       "name": "Boris (Buzi) Miller",
       "surname": "Miller",
       "relation": "Maternal Great-Grandfather (Inna)",
-      "branch": "vladykina",
+      "branch": "miller",
       "dates": "Apr 21, 1913 – Jan 25, 1988",
       "birthplace": "Kopai (Kopaigorod), Podolia Gov., Ukraine",
       "residence": "Birobidzhan, USSR (ul. Torgovaya 13, later ul. Millera)",
       "status": "PROVEN",
       "fatherId": null,
       "motherId": null,
-      "spouseIds": ["anna_miller"],
+      "spouseIds": [
+        "anna_miller"
+      ],
       "story": "**Boris Izrailevich Miller**—born **Ber Srulevich Meyler** (*Бер Срулевич Мейлер*) and best known by his Yiddish literary pen name **Buzi Miller** (*בוזי מילער*; he also published under *D. Ritter*)—was one of the defining Soviet Yiddish writers, poets, playwrights, and journalists of the Jewish Autonomous Oblast. Born on April 21, 1913 in the shtetl of Kopai (Kopaigorod) in Podolia Governorate (modern Vinnytsia Oblast, Ukraine) into a large, poor Jewish family, he completed a seven-year Yiddish school in 1927 and moved to Kharkiv. There he worked as an apprentice and factory laborer while entering young Yiddish literary circles alongside writers such as Emmanuil Kazakevich and Hirsh Dobin, making his print debut in 1931 with his first story collection, *Shifts Take Over* (*«Смены заступают»*), followed by *Under the Rainbow* (*«Под радугой»*, 1934).\n\nIn 1932 he enrolled in the Yiddish literature department at the Kharkiv Pedagogical Institute before transferring to the Lenin Moscow State Pedagogical Institute (MGPI), graduating in 1936. Assigned by the People’s Commissariat of Education (*Narkompros*) to Birobidzhan in the Soviet Far East, he began his career there teaching Russian and Yiddish language and literature at Secondary School No. 2. By 1938 he had joined the editorial staff of the literary almanac *Forpost* (later serving as executive secretary), was admitted to the Union of Soviet Writers (1940), and from **1941 to 1948** served as **editor-in-chief of *Birobidzhaner Shtern*** (*«Биробиджанер штерн»*) while also heading regional Yiddish radio broadcasting.\n\nWriting primarily in Yiddish (with many works translated into Russian), Boris chronicled pioneer life, settlers, and cultural identity in Birobidzhan through novellas like *Birobidzhan* (1948) and stage plays for the local Jewish theater, including *He Is from Birobidzhan* (*«Он из Биробиджана»*), *Miracles Do Not Happen* (*«Чудес не бывает»*), *Breath of My Beloved* (*«Дыхание моей любимой»*), and *Thirty-Three Heroes* (*«33 богатыря»*). With his wife **Anna Abramovna Miller**, he raised three children in Birobidzhan: **Mark** (eldest son), **Sofya**, and **Izrail**.\n\nOn **July 4, 1949**, at the height of Stalin’s antisemitic campaign against “bourgeois nationalism” and “rootless cosmopolitanism” (the Birobidzhan Affair / Khabarovsk MGB **Investigation Case No. 68**), Boris was arrested alongside fellow Birobidzhan Yiddish writers Isroel Emiot, Lyuba Vasserman, Hersh Rabinkov, and Nokhem Fridman. Even scenes from his own play *He Is from Birobidzhan*—depicting young people singing Yiddish songs on trains—were cited against him. On **May 31, 1950**, a Special Council (*OSO*) of the USSR MGB sentenced him under Article 58-10 Part 2 of the RSFSR Criminal Code to **10 years in corrective labor camps**. He served over six years in Gulag camps in Irkutsk Oblast (Siblag), where he composed poignant camp poems including *“To My Son”* (*«Сыну»*, September 1954) and *“The Pine”* (*«Сосна»*). He was released in **December 1955** and **fully rehabilitated in September 1956**.\n\nReturning to Birobidzhan, Boris resumed a central role in Soviet Yiddish letters: he returned to *Birobidzhaner Shtern*, chaired the Birobidzhan writers’ group, and served for many years on the editorial board of Moscow’s flagship Yiddish literary journal ***Sovetish Heymland*** (*«Советиш геймланд»*). Through Moscow’s *Sovetsky Pisatel* publisher he issued major later works—including *Clarity* (*«Ясность»*), *At Full Speed* (*«На полном ходу»*), *Brothers / Native Land* (*«Земля родная»*, 1965), *To Each Generation Its Own* (*«Каждому поколению — своё»*, 1980), the poetry collection *The Clear Spring* (*«Светлый источник»*, 1984), and *While a Person Lives* (*«Пока жив человек»*, 1986). Awarded the **Order of the Badge of Honor** (*Орден «Знак Почёта»*) and named **Honored Cultural Worker of the RSFSR**, he passed away in Birobidzhan on **January 25, 1988**. His former street (*ulitsa Torgovaya*, where he lived at No. 13) was renamed **Miller Street** (*улица Миллера*) in his honor, with a memorial plaque on his house and **Boris Miller Square** dedicated during his 2013 centenary.",
       "sources": [
         "Birobidzhaner Shtern archives & Apr 16, 2013 centenary feature («Жизнь на полном ходу»)",
@@ -814,14 +867,16 @@
       "name": "Anna Abramovna Miller",
       "surname": "Miller",
       "relation": "Maternal Great-Grandmother (Inna)",
-      "branch": "vladykina",
+      "branch": "miller",
       "dates": "Dates pending",
       "birthplace": "USSR (city pending)",
       "residence": "Birobidzhan, USSR",
       "status": "PROVEN",
       "fatherId": null,
       "motherId": null,
-      "spouseIds": ["boris_miller"],
+      "spouseIds": [
+        "boris_miller"
+      ],
       "story": "Wife of Boris (Buzi) Miller and mother of Mark, Sofya, and Izrail. Along with her son Mark, she preserved and shared the family’s recollections of Boris Miller’s 1949–1956 labor-camp years and rehabilitation.",
       "sources": [
         "Birobidzhaner Shtern (2013 interview)"
@@ -843,14 +898,16 @@
       "name": "Vladimir Skalnik",
       "surname": "Skalnik",
       "relation": "Maternal Great-Grandfather (Inna)",
-      "branch": "vladykina",
+      "branch": "skalnik",
       "dates": "Dates pending",
       "birthplace": "USSR / Russian Federation",
       "residence": "",
       "status": "PROVEN",
       "fatherId": null,
       "motherId": null,
-      "spouseIds": ["sima_skalnik"],
+      "spouseIds": [
+        "sima_skalnik"
+      ],
       "story": "Father-in-law of Mark Borisovich Miller (father of Mark’s wife), named in the 2013 Birobidzhaner Shtern interview with his grandson Alexander Markovich Miller.",
       "sources": [
         "Birobidzhaner Shtern (2013 interview with Alexander Markovich Miller)"
@@ -914,14 +971,16 @@
       "name": "Sima Skalnik",
       "surname": "Skalnik",
       "relation": "Maternal Great-Grandmother (Inna)",
-      "branch": "vladykina",
+      "branch": "skalnik",
       "dates": "Dates pending",
       "birthplace": "USSR / Russian Federation",
       "residence": "",
       "status": "PROVEN",
       "fatherId": null,
       "motherId": null,
-      "spouseIds": ["vladimir_skalnik"],
+      "spouseIds": [
+        "vladimir_skalnik"
+      ],
       "story": "Mother-in-law of Mark Borisovich Miller (mother of Mark’s wife), named in the 2013 Birobidzhaner Shtern interview with her grandson Alexander Markovich Miller.",
       "sources": [
         "Birobidzhaner Shtern (2013 interview with Alexander Markovich Miller)"
@@ -985,7 +1044,7 @@
       "name": "Elon Mark Tsedaka",
       "surname": "Tsedaka",
       "relation": "Son",
-      "branch": "modern",
+      "branch": "tsedaka",
       "dates": "b. Jun 20, 2022",
       "birthplace": "Trinity, Florida, United States",
       "residence": "Odessa, Florida, United States",
@@ -1013,14 +1072,16 @@
       "name": "Vered Zimmermann (Tsedaka)",
       "surname": "Zimmermann",
       "relation": "David’s Sister",
-      "branch": "modern",
+      "branch": "zimmermann",
       "dates": "b. Jun 7, 1977",
       "birthplace": "Haifa, Israel",
       "residence": "London, United Kingdom",
       "status": "PROVEN",
       "fatherId": "avraham_tsedaka",
       "motherId": "nira_amber",
-      "spouseIds": ["assaf_zimmermann"],
+      "spouseIds": [
+        "assaf_zimmermann"
+      ],
       "story": "Born **Vered Tsedaka** on June 7, 1977 in Haifa, Israel, daughter of Avraham (Nisim) Tsedaka and Nira (Ira) Amber and older sister of David Tsedaka. She pursued graduate academic work in computer science and machine learning (M.Sc. / Ph.D. research) at the **Hebrew University of Jerusalem**, and also worked in international energy and finance conference and project management in London (including Euromoney Energy Events and IPA Energy & Water Economics).\n\nBased in London, United Kingdom, she founded **FinText** (operating out of Canary Wharf’s Level39 fintech hub), specializing in data-driven financial writing, content strategy, and natural language processing (NLP) for the UK and global financial services sector. Married to **Assaf Zimmermann**; mother of Eyal, Maor, and Noami (all born and living in London).",
       "sources": [
         "User-provided family details (confirmed)",
@@ -1043,14 +1104,16 @@
       "name": "Assaf Zimmermann",
       "surname": "Zimmermann",
       "relation": "Vered’s Husband",
-      "branch": "modern",
+      "branch": "zimmermann",
       "dates": "Dates pending",
       "birthplace": "Jerusalem, Israel (probable)",
       "residence": "London, United Kingdom",
       "status": "PROVEN",
       "fatherId": "yaakov_zimmermann",
       "motherId": "batya_zimmermann",
-      "spouseIds": ["vered_tsedaka"],
+      "spouseIds": [
+        "vered_tsedaka"
+      ],
       "story": "Husband of Vered Zimmermann (née Tsedaka). Son of Yaakov (Jacob) Zimmermann and Batya Zimmermann. Born in Israel (believed to be Jerusalem) and works in mathematics, programming, and banking. Lives in London, United Kingdom with Vered and their three children—Eyal, Maor, and Noami—who were all born and raised in London.",
       "sources": [
         "User-provided family details"
@@ -1063,14 +1126,16 @@
       "name": "Yaakov (Jacob) Zimmermann",
       "surname": "Zimmermann",
       "relation": "Assaf Zimmermann’s Father",
-      "branch": "modern",
+      "branch": "zimmermann",
       "dates": "Dates pending",
       "birthplace": "Israel (pending)",
       "residence": "Jerusalem, Israel",
       "status": "PROVEN",
       "fatherId": null,
       "motherId": null,
-      "spouseIds": ["batya_zimmermann"],
+      "spouseIds": [
+        "batya_zimmermann"
+      ],
       "story": "Father of Assaf Zimmermann and husband of Batya Zimmermann. Senior Lecturer (*מרצה בכיר*) at the **David Yellin Academic College of Education** (*המכללה האקדמית לחינוך ע\"ש דוד ילין*) in Beit HaKerem, Jerusalem.\n\nHe served for nine years as Head of the Special Education Track and the Department of Inclusive Education (*החוג לשילוב תלמידים עם צרכים מיוחדים בעל-יסודי*), focusing on special education, inclusive education, teacher training, and student mentorship, and authored introductions and theoretical frameworks for Israeli educational books on adolescents and learning disabilities.",
       "sources": [
         "User-provided family details (confirmed)",
@@ -1093,7 +1158,7 @@
       "name": "Batya Zimmermann",
       "surname": "Zimmermann",
       "relation": "Assaf Zimmermann’s Mother",
-      "branch": "modern",
+      "branch": "zimmermann",
       "dates": "Dates pending",
       "birthplace": "Israel (pending)",
       "residence": "Jerusalem, Israel",
@@ -1101,7 +1166,9 @@
       "dataOrigin": "User-Provided",
       "fatherId": null,
       "motherId": null,
-      "spouseIds": ["yaakov_zimmermann"],
+      "spouseIds": [
+        "yaakov_zimmermann"
+      ],
       "story": "Mother of Assaf Zimmermann and wife of Yaakov (Jacob) Zimmermann.",
       "sources": [
         "User-provided family details"
@@ -1328,7 +1395,9 @@
       "status": "PROVEN",
       "fatherId": "yacov_amber",
       "motherId": "sultana_amber",
-      "spouseIds": ["batya_ambar"],
+      "spouseIds": [
+        "batya_ambar"
+      ],
       "story": "Brother of Nira (Ira) Amber; son of Yacov Amber and Sultana Amber, who came from Hai, Iraq and settled in Ashkelon, Israel. Married to Batya Amber; father of Kobi and Moran, and half-son Jonathan Tintinger. Certified electrical inspector (types 2 & 3) and owner of Amber Electrical Engineering Ltd. (אמבר הנדסת חשמל בע\"מ, company no. 516043791) in Hod HaSharon, Israel, specializing in electrical inspections and infrared thermographic scans.",
       "sources": [
         "User-provided family details"
@@ -1356,7 +1425,7 @@
       "name": "Alexander Miller",
       "surname": "Miller",
       "relation": "Evelina’s Brother (Inna’s Uncle)",
-      "branch": "vladykina",
+      "branch": "miller",
       "dates": "Living (Khabarovsk)",
       "birthplace": "Birobidzhan, USSR",
       "residence": "Khabarovsk, Russia",
@@ -1384,7 +1453,7 @@
       "name": "Sofya Miller",
       "surname": "Miller",
       "relation": "Mark’s Sister (Boris’s Daughter)",
-      "branch": "vladykina",
+      "branch": "miller",
       "dates": "Dates pending",
       "birthplace": "Birobidzhan, USSR",
       "residence": "",
@@ -1413,7 +1482,7 @@
       "name": "Alexander Shomron",
       "surname": "Shomron",
       "relation": "Sofya Miller’s Son (Evelina’s First Cousin)",
-      "branch": "vladykina",
+      "branch": "miller",
       "dates": "Dates pending",
       "birthplace": "",
       "residence": "",
@@ -1434,7 +1503,7 @@
       "name": "Michael Shomron",
       "surname": "Shomron",
       "relation": "Sofya Miller’s Son (Evelina’s First Cousin)",
-      "branch": "vladykina",
+      "branch": "miller",
       "dates": "Dates pending",
       "birthplace": "",
       "residence": "",
@@ -1455,7 +1524,7 @@
       "name": "Izrail Miller",
       "surname": "Miller",
       "relation": "Mark’s Brother (Boris’s Son)",
-      "branch": "vladykina",
+      "branch": "miller",
       "dates": "Dates pending",
       "birthplace": "Birobidzhan, USSR",
       "residence": "Moscow (as of 2013)",
@@ -1483,14 +1552,16 @@
       "name": "Viktor (Vity) Skalnik",
       "surname": "Skalnik",
       "relation": "Svetlana’s Brother (Validated)",
-      "branch": "vladykina",
+      "branch": "skalnik",
       "dates": "Validated by Inna & records",
       "birthplace": "Birobidzhan, USSR",
       "residence": "",
       "status": "PROVEN",
       "fatherId": "vladimir_skalnik",
       "motherId": "sima_skalnik",
-      "spouseIds": ["yutaka_ishijima"],
+      "spouseIds": [
+        "yutaka_ishijima"
+      ],
       "story": "Son of Vladimir and Sima Skalnik; brother of Svetlana Miller (née Skalnik) and Daria (Dora) Urina (née Skalnik). Originally from Birobidzhan; studied Japanese at Far Eastern University in Vladivostok and worked as a shipboard fireman on the Nakhodka–Yokohama route to practice Japanese. Prominent literary translator from Japanese into Russian (Edogawa Ranpo, Seishi Yokomizo, etc.). Married Yutaka Ishijima (from Tokyo).",
       "sources": [
         "User-provided family details (Inna)",
@@ -1527,7 +1598,7 @@
       "name": "Daria (Dora) Urina",
       "surname": "Urina",
       "relation": "Svetlana’s Sister",
-      "branch": "vladykina",
+      "branch": "skalnik",
       "dates": "1990 Jewish School Director",
       "birthplace": "Birobidzhan, USSR",
       "residence": "",
@@ -1638,7 +1709,9 @@
       "status": "PROVEN",
       "fatherId": null,
       "motherId": null,
-      "spouseIds": ["david_ambar"],
+      "spouseIds": [
+        "david_ambar"
+      ],
       "story": "Married to David Amber. Mother of Kobi and Moran.",
       "sources": [
         "User-provided family details"
@@ -1796,7 +1869,7 @@
       "name": "Eyal Zimmermann",
       "surname": "Zimmermann",
       "relation": "Vered & Assaf’s Child (Nephew)",
-      "branch": "modern",
+      "branch": "zimmermann",
       "dates": "Living (London, UK)",
       "birthplace": "London, United Kingdom",
       "residence": "London, United Kingdom",
@@ -1816,7 +1889,7 @@
       "name": "Maor Zimmermann",
       "surname": "Zimmermann",
       "relation": "Vered & Assaf’s Child (Nephew)",
-      "branch": "modern",
+      "branch": "zimmermann",
       "dates": "Living (London, UK)",
       "birthplace": "London, United Kingdom",
       "residence": "London, United Kingdom",
@@ -1836,7 +1909,7 @@
       "name": "Noami Zimmermann",
       "surname": "Zimmermann",
       "relation": "Vered & Assaf’s Child (Niece)",
-      "branch": "modern",
+      "branch": "zimmermann",
       "dates": "Living (London, UK)",
       "birthplace": "London, United Kingdom",
       "residence": "London, United Kingdom",
@@ -1856,14 +1929,16 @@
       "name": "Yutaka Ishijima",
       "surname": "Ishijima",
       "relation": "Viktor Skalnik’s Wife",
-      "branch": "vladykina",
+      "branch": "skalnik",
       "dates": "Japan / USSR",
       "birthplace": "Japan",
       "residence": "",
       "status": "PROVEN",
       "fatherId": null,
       "motherId": null,
-      "spouseIds": ["viktor_skalnik"],
+      "spouseIds": [
+        "viktor_skalnik"
+      ],
       "story": "Wife of Japanese-to-Russian translator Viktor (Vity) Skalnik. Daughter of Pastor Saburo Ishijima (石島三郎, 1904–1975). Mother of Veniamin and Ken. Verified in Russian press and Japanese translation records (no public photo found online).",
       "sources": [
         "Perspectum (May 17, 2024)",
@@ -1885,7 +1960,7 @@
       "name": "Veniamin Skalnik",
       "surname": "Skalnik",
       "relation": "Viktor & Yutaka’s Son",
-      "branch": "vladykina",
+      "branch": "skalnik",
       "dates": "b. Jan 1, 1970",
       "birthplace": "USSR",
       "residence": "Moscow, Russia",
@@ -1921,7 +1996,7 @@
       "name": "Ken",
       "surname": "Skalnik",
       "relation": "Viktor & Yutaka’s Son",
-      "branch": "vladykina",
+      "branch": "skalnik",
       "dates": "Living (Japan)",
       "birthplace": "Pending",
       "residence": "Japan",
@@ -1941,7 +2016,7 @@
       "name": "Vitaliy Urin",
       "surname": "Urin",
       "relation": "Daria (Dora) Urina’s Son",
-      "branch": "vladykina",
+      "branch": "skalnik",
       "dates": "Living (Be’er Sheva, Israel)",
       "birthplace": "Birobidzhan, USSR (probable)",
       "residence": "Be’er Sheva, Israel",
@@ -1961,7 +2036,7 @@
       "name": "Yuri Urin",
       "surname": "Urin",
       "relation": "Daria (Dora) Urina’s Son",
-      "branch": "vladykina",
+      "branch": "skalnik",
       "dates": "Living (Be’er Sheva, Israel)",
       "birthplace": "Birobidzhan, USSR (probable)",
       "residence": "Be’er Sheva, Israel",
@@ -2021,7 +2096,7 @@
       "name": "Boris Miller",
       "surname": "Miller",
       "relation": "Dr. Alexander Miller’s Son",
-      "branch": "vladykina",
+      "branch": "miller",
       "dates": "Dates pending",
       "birthplace": "Khabarovsk, Russia (probable)",
       "residence": "",
@@ -2041,7 +2116,7 @@
       "name": "Julia Miller",
       "surname": "Miller",
       "relation": "Dr. Alexander Miller’s Daughter",
-      "branch": "vladykina",
+      "branch": "miller",
       "dates": "Dates pending",
       "birthplace": "Khabarovsk, Russia (probable)",
       "residence": "",
@@ -2062,7 +2137,7 @@
       "name": "Mark Miller",
       "surname": "Miller",
       "relation": "Dr. Alexander Miller’s Son",
-      "branch": "vladykina",
+      "branch": "miller",
       "dates": "Dates pending",
       "birthplace": "Khabarovsk, Russia (probable)",
       "residence": "",
@@ -2082,7 +2157,7 @@
       "name": "Roman Miller",
       "surname": "Miller",
       "relation": "Dr. Alexander Miller’s Son",
-      "branch": "vladykina",
+      "branch": "miller",
       "dates": "Dates pending",
       "birthplace": "Khabarovsk, Russia (probable)",
       "residence": "",
@@ -2102,7 +2177,7 @@
       "name": "Daoud (David) Samra",
       "surname": "Samra",
       "relation": "Sultana’s Uncle (Great-Great-Uncle)",
-      "branch": "ambar",
+      "branch": "samra",
       "dates": "Dec 8, 1877 – Jul 25, 1960",
       "birthplace": "Baghdad, Ottoman Empire (Iraq)",
       "residence": "Baghdad, Iraq",
@@ -2156,7 +2231,7 @@
       "name": "Farid Samra",
       "surname": "Samra",
       "relation": "Son of Judge Daoud Samra (First Cousin of Sultana)",
-      "branch": "ambar",
+      "branch": "samra",
       "dates": "b. Jun 14, 1910",
       "birthplace": "Baghdad, Iraq",
       "residence": "Baghdad, Iraq",
@@ -2593,7 +2668,10 @@
     {
       "id": "granada",
       "name": "Granada, Spain",
-      "coords": [-3.6028, 37.1829],
+      "coords": [
+        -3.6028,
+        37.1829
+      ],
       "latLabel": "37.1829° N, 3.6028° W",
       "branch": "tsedaka",
       "era": "1492-1799",
@@ -2608,7 +2686,10 @@
     {
       "id": "istanbul",
       "name": "Istanbul, Turkey",
-      "coords": [28.9652, 41.0098],
+      "coords": [
+        28.9652,
+        41.0098
+      ],
       "latLabel": "41.0098° N, 28.9652° E",
       "branch": "tsedaka",
       "era": "1492-1799",
@@ -2623,7 +2704,10 @@
     {
       "id": "izmir",
       "name": "Izmir, Turkey",
-      "coords": [27.16, 38.41],
+      "coords": [
+        27.16,
+        38.41
+      ],
       "latLabel": "38.4100° N, 27.1600° E",
       "branch": "tsedaka",
       "era": "1800-1949",
@@ -2638,7 +2722,10 @@
     {
       "id": "baghdad",
       "name": "Baghdad, Iraq",
-      "coords": [44.40088, 33.34058],
+      "coords": [
+        44.40088,
+        33.34058
+      ],
       "latLabel": "33.3406° N, 44.4009° E",
       "branch": "ambar",
       "era": "1800-1949",
@@ -2653,7 +2740,10 @@
     {
       "id": "hai",
       "name": "Hai (Al-Hayy), Iraq",
-      "coords": [46.042, 32.1684],
+      "coords": [
+        46.042,
+        32.1684
+      ],
       "latLabel": "32.1684° N, 46.0420° E",
       "branch": "ambar",
       "era": "1800-1949",
@@ -2669,7 +2759,10 @@
     {
       "id": "beit-lid",
       "name": "Beit Lid (Shvut Am), Israel",
-      "coords": [34.9279, 32.3335],
+      "coords": [
+        34.9279,
+        32.3335
+      ],
       "latLabel": "32.3335° N, 34.9279° E",
       "branch": "tsedaka",
       "era": "1800-1949",
@@ -2686,7 +2779,10 @@
     {
       "id": "ashkelon",
       "name": "Ashkelon (Migdal), Israel",
-      "coords": [34.5715, 31.6693],
+      "coords": [
+        34.5715,
+        31.6693
+      ],
       "latLabel": "31.6693° N, 34.5715° E",
       "branch": "ambar",
       "era": "1950-present",
@@ -2704,7 +2800,10 @@
     {
       "id": "haifa",
       "name": "Haifa, Israel",
-      "coords": [34.9885, 32.81841],
+      "coords": [
+        34.9885,
+        32.81841
+      ],
       "latLabel": "32.8184° N, 34.9885° E",
       "branch": "modern",
       "era": "1950-present",
@@ -2723,7 +2822,10 @@
     {
       "id": "dobchur",
       "name": "Dobchur (Добчур), Irkutsk Oblast",
-      "coords": [101.1488, 55.3411],
+      "coords": [
+        101.1488,
+        55.3411
+      ],
       "latLabel": "55.3411° N, 101.1488° E",
       "branch": "vladykina",
       "era": "1950-present",
@@ -2739,7 +2841,10 @@
     {
       "id": "birobidzhan",
       "name": "Birobidzhan, Russian Federation",
-      "coords": [132.9239, 48.7928],
+      "coords": [
+        132.9239,
+        48.7928
+      ],
       "latLabel": "48.7928° N, 132.9239° E",
       "branch": "vladykina",
       "era": "1950-present",
@@ -2757,7 +2862,10 @@
     {
       "id": "beersheva",
       "name": "Be’er Sheva, Israel",
-      "coords": [34.7913, 31.2518],
+      "coords": [
+        34.7913,
+        31.2518
+      ],
       "latLabel": "31.2518° N, 34.7913° E",
       "branch": "vladykina",
       "era": "1950-present",
@@ -2775,7 +2883,10 @@
     {
       "id": "hodhasharon",
       "name": "Hod HaSharon, Israel",
-      "coords": [34.8932, 32.1593],
+      "coords": [
+        34.8932,
+        32.1593
+      ],
       "latLabel": "32.1593° N, 34.8932° E",
       "branch": "ambar",
       "era": "1950-present",
@@ -2791,7 +2902,10 @@
     {
       "id": "london",
       "name": "London, United Kingdom",
-      "coords": [-0.1276, 51.5072],
+      "coords": [
+        -0.1276,
+        51.5072
+      ],
       "latLabel": "51.5072° N, 0.1276° W",
       "branch": "modern",
       "era": "1950-present",
@@ -2810,7 +2924,10 @@
     {
       "id": "odessa",
       "name": "Odessa, Florida",
-      "coords": [-82.5677, 28.1833],
+      "coords": [
+        -82.5677,
+        28.1833
+      ],
       "latLabel": "28.1833° N, 82.5677° W",
       "branch": "modern",
       "era": "1950-present",
@@ -2824,14 +2941,54 @@
     }
   ],
   "migrationArcs": [
-    { "from": "granada", "to": "istanbul", "branch": "tsedaka", "era": "1492-1799" },
-    { "from": "granada", "to": "izmir", "branch": "tsedaka", "era": "1492-1799" },
-    { "from": "istanbul", "to": "beit-lid", "branch": "tsedaka", "era": "1800-1949" },
-    { "from": "izmir", "to": "beit-lid", "branch": "tsedaka", "era": "1800-1949" },
-    { "from": "beit-lid", "to": "haifa", "branch": "tsedaka", "era": "1950-present" },
-    { "from": "hai", "to": "ashkelon", "branch": "ambar", "era": "1950-present" },
-    { "from": "ashkelon", "to": "haifa", "branch": "ambar", "era": "1950-present" },
-    { "from": "haifa", "to": "odessa", "branch": "modern", "era": "1950-present" }
+    {
+      "from": "granada",
+      "to": "istanbul",
+      "branch": "tsedaka",
+      "era": "1492-1799"
+    },
+    {
+      "from": "granada",
+      "to": "izmir",
+      "branch": "tsedaka",
+      "era": "1492-1799"
+    },
+    {
+      "from": "istanbul",
+      "to": "beit-lid",
+      "branch": "tsedaka",
+      "era": "1800-1949"
+    },
+    {
+      "from": "izmir",
+      "to": "beit-lid",
+      "branch": "tsedaka",
+      "era": "1800-1949"
+    },
+    {
+      "from": "beit-lid",
+      "to": "haifa",
+      "branch": "tsedaka",
+      "era": "1950-present"
+    },
+    {
+      "from": "hai",
+      "to": "ashkelon",
+      "branch": "ambar",
+      "era": "1950-present"
+    },
+    {
+      "from": "ashkelon",
+      "to": "haifa",
+      "branch": "ambar",
+      "era": "1950-present"
+    },
+    {
+      "from": "haifa",
+      "to": "odessa",
+      "branch": "modern",
+      "era": "1950-present"
+    }
   ],
   "summary": {
     "eyebrow": "Archival Monograph · Draft I",

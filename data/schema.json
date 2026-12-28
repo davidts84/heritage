@@ -68,7 +68,7 @@
           "name": { "type": "string" },
           "surname": { "type": "string" },
           "relation": { "type": "string" },
-          "branch": { "type": "string", "enum": ["tsedaka", "ambar", "vladykina", "modern"] },
+          "branch": { "type": "string", "enum": ["tsedaka", "ambar", "samra", "zimmermann", "vladykina", "miller", "skalnik", "modern"] },
           "dates": { "type": "string" },
           "birthplace": { "type": "string" },
           "residence": { "type": "string" },

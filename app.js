@@ -178,20 +178,124 @@ function relationLabel(ahnen) {
   return `${side} ${gen - 2}× Great-${isMale ? 'Grandfather' : 'Grandmother'}`;
 }
 
+const BRANCH_ORDER = ['tsedaka', 'ambar', 'samra', 'zimmermann', 'vladykina', 'miller', 'skalnik'];
+
+const BRANCH_THEME = {
+  tsedaka: {
+    color: '#B87333',
+    pill: 'bg-[#FAF0E4] border-[#E0C3A1] text-[#7D4B1E] hover:bg-[#F3E1CC]',
+    pillRing: 'ring-2 ring-[#B87333] shadow-sm',
+    cardBg: 'bg-[#FAF0E4]',
+    cardBorder: 'border-[#E0C3A1] hover:border-[#B87333]',
+    dot: 'bg-[#B87333]',
+    tag: 'text-[#865022]',
+    cardRing: 'ring-2 ring-[#B87333]/75',
+    badge: 'bg-[#F1DFC9] text-[#6E421B] border-[#DFC19E]',
+    subCenter: 'bg-[#F1DFC9] border-[#C99A6B] text-[#4E2F16]',
+    fan: { fill: '#F1DFC9', stroke: '#B87333', text: '#4E2F16', sub: '#7D4B1E' }
+  },
+  ambar: {
+    color: '#3B7F5A',
+    pill: 'bg-[#E7F4EC] border-[#B2D6C1] text-[#24593C] hover:bg-[#D7EBDF]',
+    pillRing: 'ring-2 ring-[#3B7F5A] shadow-sm',
+    cardBg: 'bg-[#E7F4EC]',
+    cardBorder: 'border-[#B2D6C1] hover:border-[#3B7F5A]',
+    dot: 'bg-[#3B7F5A]',
+    tag: 'text-[#275D40]',
+    cardRing: 'ring-2 ring-[#3B7F5A]/75',
+    badge: 'bg-[#DAEBE1] text-[#245239] border-[#B5D6C3]',
+    subCenter: 'bg-[#DAEBE1] border-[#78AE8E] text-[#1E402E]',
+    fan: { fill: '#DAEBE1', stroke: '#3B7F5A', text: '#1E402E', sub: '#275D40' }
+  },
+  samra: {
+    color: '#B5485C',
+    pill: 'bg-[#FAECEF] border-[#E5BAC3] text-[#862E3E] hover:bg-[#F4DCE1]',
+    pillRing: 'ring-2 ring-[#B5485C] shadow-sm',
+    cardBg: 'bg-[#FAECEF]',
+    cardBorder: 'border-[#E5BAC3] hover:border-[#B5485C]',
+    dot: 'bg-[#B5485C]',
+    tag: 'text-[#862E3E]',
+    cardRing: 'ring-2 ring-[#B5485C]/75',
+    badge: 'bg-[#F4DBE0] text-[#7D2939] border-[#E3B7C0]',
+    subCenter: 'bg-[#F4DBE0] border-[#CF7C8C] text-[#5E1E2A]',
+    fan: { fill: '#F4DBE0', stroke: '#B5485C', text: '#5E1E2A', sub: '#862E3E' }
+  },
+  zimmermann: {
+    color: '#1E7E85',
+    pill: 'bg-[#E5F4F5] border-[#A7D6DA] text-[#155B61] hover:bg-[#D3EBED]',
+    pillRing: 'ring-2 ring-[#1E7E85] shadow-sm',
+    cardBg: 'bg-[#E5F4F5]',
+    cardBorder: 'border-[#A7D6DA] hover:border-[#1E7E85]',
+    dot: 'bg-[#1E7E85]',
+    tag: 'text-[#155B61]',
+    cardRing: 'ring-2 ring-[#1E7E85]/75',
+    badge: 'bg-[#D5ECEE] text-[#14555A] border-[#A6D4D8]',
+    subCenter: 'bg-[#D5ECEE] border-[#66AEB4] text-[#114448]',
+    fan: { fill: '#D5ECEE', stroke: '#1E7E85', text: '#114448', sub: '#155B61' }
+  },
+  vladykina: {
+    color: '#3A6EA5',
+    pill: 'bg-[#E8F1FA] border-[#B4CDE7] text-[#264F7B] hover:bg-[#D7E6F5]',
+    pillRing: 'ring-2 ring-[#3A6EA5] shadow-sm',
+    cardBg: 'bg-[#E8F1FA]',
+    cardBorder: 'border-[#B4CDE7] hover:border-[#3A6EA5]',
+    dot: 'bg-[#3A6EA5]',
+    tag: 'text-[#264F7B]',
+    cardRing: 'ring-2 ring-[#3A6EA5]/75',
+    badge: 'bg-[#DAE8F6] text-[#224970] border-[#B3CCE6]',
+    subCenter: 'bg-[#DAE8F6] border-[#78A0CA] text-[#1D3C5E]',
+    fan: { fill: '#DAE8F6', stroke: '#3A6EA5', text: '#1D3C5E', sub: '#264F7B' }
+  },
+  miller: {
+    color: '#734D96',
+    pill: 'bg-[#F2EDF8] border-[#CEBCE2] text-[#523370] hover:bg-[#E7DDF2]',
+    pillRing: 'ring-2 ring-[#734D96] shadow-sm',
+    cardBg: 'bg-[#F2EDF8]',
+    cardBorder: 'border-[#CEBCE2] hover:border-[#734D96]',
+    dot: 'bg-[#734D96]',
+    tag: 'text-[#523370]',
+    cardRing: 'ring-2 ring-[#734D96]/75',
+    badge: 'bg-[#E8DFF3] text-[#4E2F6B] border-[#CCB8E0]',
+    subCenter: 'bg-[#E8DFF3] border-[#A384C2] text-[#3D2454]',
+    fan: { fill: '#E8DFF3', stroke: '#734D96', text: '#3D2454', sub: '#523370' }
+  },
+  skalnik: {
+    color: '#7A772A',
+    pill: 'bg-[#F4F3E3] border-[#D4D1A1] text-[#57551A] hover:bg-[#EAE8CE]',
+    pillRing: 'ring-2 ring-[#7A772A] shadow-sm',
+    cardBg: 'bg-[#F4F3E3]',
+    cardBorder: 'border-[#D4D1A1] hover:border-[#7A772A]',
+    dot: 'bg-[#7A772A]',
+    tag: 'text-[#57551A]',
+    cardRing: 'ring-2 ring-[#7A772A]/75',
+    badge: 'bg-[#EAE8CE] text-[#525017] border-[#D2CF9E]',
+    subCenter: 'bg-[#EAE8CE] border-[#AEAA61] text-[#424012]',
+    fan: { fill: '#EAE8CE', stroke: '#7A772A', text: '#424012', sub: '#57551A' }
+  },
+  modern: {
+    color: '#231F1B',
+    pill: 'bg-[#F1F2F4] border-[#C9CDD5] text-[#231F1B] hover:bg-[#E5E7EB]',
+    pillRing: 'ring-2 ring-[#231F1B] shadow-sm',
+    cardBg: 'bg-[#F1F2F4]',
+    cardBorder: 'border-[#C2C7D0] hover:border-[#231F1B]',
+    dot: 'bg-[#231F1B]',
+    tag: 'text-[#231F1B]',
+    cardRing: 'ring-2 ring-[#231F1B]/60',
+    badge: 'bg-[#ECEEF1] text-[#231F1B] border-[#C4C9D2]',
+    subCenter: 'bg-[#ECEEF1] border-[#9AA2B0] text-[#1F242D]',
+    fan: { fill: '#EAECEF', stroke: '#334155', text: '#1E293B', sub: '#475569' }
+  }
+};
+
+function getBranchTheme(branch) {
+  return BRANCH_THEME[branch] || BRANCH_THEME.modern;
+}
+
 function branchColors(branch, isFilled) {
   if (!isFilled) {
-    return { fill: '#F2ECE0', stroke: '#CFC3AD', text: '#7A7063' };
+    return { fill: '#F2ECE0', stroke: '#CFC3AD', text: '#7A7063', sub: '#7A7063' };
   }
-  if (branch === 'tsedaka') {
-    return { fill: '#EFE1D2', stroke: '#B87D4B', text: '#4E2F16' };
-  }
-  if (branch === 'ambar') {
-    return { fill: '#DDE7E0', stroke: '#5E7F6E', text: '#243C30' };
-  }
-  if (branch === 'vladykina') {
-    return { fill: '#E3EBF3', stroke: '#5C7FA1', text: '#26394D' };
-  }
-  return { fill: '#EAECEF', stroke: '#334155', text: '#1E293B' };
+  return getBranchTheme(branch).fan;
 }
 
 function getDataOrigin(person, docsList) {
@@ -233,7 +337,7 @@ function renderChromeFromDb() {
 
   const legendEl = document.getElementById('fullFamilyLegend');
   if (legendEl && meta.branches) {
-    const items = ['tsedaka', 'ambar', 'vladykina', 'modern']
+    const items = BRANCH_ORDER
       .map(key => meta.branches[key])
       .filter(Boolean)
       .map(b => `<span class="inline-flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full" style="background:${esc(b.color)}"></span>${esc(b.legend || b.label)}</span>`);
@@ -295,23 +399,16 @@ function renderHeaderBranchPills() {
   const branches = (DB && DB.meta && DB.meta.branches) || {};
   if (!wrap) return;
 
-  const pillStyles = {
-    tsedaka: { base: 'bg-[#F8EFE0] border-[#E2C99F] text-[#7D4F18] hover:bg-[#F3E2C6]', ring: 'ring-2 ring-[#B87D4B] shadow-sm' },
-    ambar: { base: 'bg-[#E5F2EC] border-[#B8D7C8] text-[#245A43] hover:bg-[#D5EADF]', ring: 'ring-2 ring-[#5E7F6E] shadow-sm' },
-    vladykina: { base: 'bg-[#E6EFF7] border-[#BDD1E3] text-[#294E70] hover:bg-[#D6E5F3]', ring: 'ring-2 ring-[#5C7FA1] shadow-sm' },
-    modern: { base: 'bg-[#F1F2F4] border-[#C9CDD5] text-[#231F1B] hover:bg-[#E5E7EB]', ring: 'ring-2 ring-[#231F1B] shadow-sm' }
-  };
-
-  const keys = ['tsedaka', 'ambar', 'vladykina', 'modern'].filter(k => branches[k]);
+  const keys = BRANCH_ORDER.filter(k => branches[k]);
   wrap.innerHTML = keys.map(key => {
     const b = branches[key];
-    const st = pillStyles[key] || pillStyles.modern;
+    const th = getBranchTheme(key);
     const isActive = activeBranchFilter === key;
     const isDimmed = activeBranchFilter && !isActive;
     return `
-      <button type="button" data-branch-filter="${esc(key)}" title="${isActive ? 'Click to show all branches' : `Highlight ${esc(b.label)} branch`}"
-        class="branch-filter-pill inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full border transition cursor-pointer ${st.base} ${isActive ? st.ring : ''} ${isDimmed ? 'opacity-45 hover:opacity-85' : ''}">
-        <span class="w-2 h-2 rounded-full shrink-0" style="background:${esc(b.color)}"></span>
+      <button type="button" data-branch-filter="${esc(key)}" title="${isActive ? 'Click to show all family lines' : `Highlight ${esc(b.legend || b.label)}`}"
+        class="branch-filter-pill inline-flex items-center gap-1 px-2 py-0.5 rounded-full border text-[11px] font-medium transition cursor-pointer ${th.pill} ${isActive ? th.pillRing : ''} ${isDimmed ? 'opacity-40 hover:opacity-85' : ''}">
+        <span class="w-2 h-2 rounded-full shrink-0" style="background:${esc(b.color || th.color)}"></span>
         <span>${esc(b.label)}</span>
       </button>`;
   }).join('');
@@ -347,22 +444,16 @@ function personCardHtml(personId, roleOverride, branchOverride) {
       </div>`;
   }
   const branch = branchOverride || p.branch || 'modern';
-  const palette = branch === 'tsedaka'
-    ? { bg: 'bg-[#F8EFE5]', border: 'border-[#DFC9B1] hover:border-[#B87D4B]', dot: 'bg-[#B87D4B]', tag: 'text-[#8A562C]', ring: 'ring-2 ring-[#B87D4B]/70' }
-    : branch === 'ambar'
-      ? { bg: 'bg-[#ECF2EE]', border: 'border-[#C1D2C6] hover:border-[#5E7F6E]', dot: 'bg-[#5E7F6E]', tag: 'text-[#3C5B4B]', ring: 'ring-2 ring-[#5E7F6E]/70' }
-      : branch === 'vladykina'
-        ? { bg: 'bg-[#ECF1F7]', border: 'border-[#C3D3E2] hover:border-[#5C7FA1]', dot: 'bg-[#5C7FA1]', tag: 'text-[#2F4E6C]', ring: 'ring-2 ring-[#5C7FA1]/70' }
-        : { bg: 'bg-[#F1F2F4]', border: 'border-[#C2C7D0] hover:border-[#231F1B]', dot: 'bg-[#231F1B]', tag: 'text-[#231F1B]', ring: 'ring-2 ring-[#231F1B]/60' };
+  const th = getBranchTheme(branch);
   const filterCls = !activeBranchFilter
     ? ''
-    : (branch === activeBranchFilter ? `${palette.ring} shadow-md` : 'opacity-25 hover:opacity-75');
+    : (branch === activeBranchFilter ? `${th.cardRing} shadow-md` : 'opacity-25 hover:opacity-75');
   return `
     <button type="button" data-person-id="${esc(p.id)}"
-      class="ff-card text-left w-[205px] rounded-xl border ${palette.border} ${palette.bg} ${filterCls} px-3.5 py-2.5 shadow-sm hover:shadow transition cursor-pointer">
+      class="ff-card text-left w-[205px] rounded-xl border ${th.cardBorder} ${th.cardBg} ${filterCls} px-3.5 py-2.5 shadow-sm hover:shadow transition cursor-pointer">
       <div class="flex items-center gap-1.5 mb-1">
-        <span class="w-2 h-2 rounded-full ${palette.dot} shrink-0"></span>
-        <span class="text-[9.5px] uppercase tracking-[0.11em] font-semibold ${palette.tag} truncate">${esc(roleOverride || p.relation || '')}</span>
+        <span class="w-2 h-2 rounded-full ${th.dot} shrink-0"></span>
+        <span class="text-[9.5px] uppercase tracking-[0.11em] font-semibold ${th.tag} truncate">${esc(roleOverride || p.relation || '')}</span>
       </div>
       <div class="font-serif-archival text-[15px] font-semibold leading-snug text-[#231F1B] truncate">${esc(p.name)}</div>
       <div class="text-[11px] text-[#554E45] mt-0.5 truncate">${esc(p.dates || 'Dates pending')}</div>
@@ -424,12 +515,12 @@ function renderFullFamily() {
     ? `
       <div class="flex flex-col items-center shrink-0">
         ${veredKids.length > 1 ? `
-          <div class="w-px h-2 bg-[#231F1B]/40"></div>
+          <div class="w-px h-2 bg-[#1E7E85]/50"></div>
           <div class="relative flex items-start gap-2 w-full">
-            <div class="absolute top-0 left-[102.5px] right-[102.5px] h-px bg-[#231F1B]/40"></div>
-            ${veredKids.map(() => `<div class="w-[205px] flex justify-center"><div class="w-px h-2.5 bg-[#231F1B]/40"></div></div>`).join('')}
+            <div class="absolute top-0 left-[102.5px] right-[102.5px] h-px bg-[#1E7E85]/50"></div>
+            ${veredKids.map(() => `<div class="w-[205px] flex justify-center"><div class="w-px h-2.5 bg-[#1E7E85]/50"></div></div>`).join('')}
           </div>
-        ` : `<div class="w-px h-[18px] bg-[#231F1B]/40"></div>`}
+        ` : `<div class="w-px h-[18px] bg-[#1E7E85]/50"></div>`}
         <div class="flex items-start justify-center gap-2">
           ${veredKids.map(k => personCardHtml(k.id, veredKidTag(k))).join('')}
         </div>
@@ -447,36 +538,36 @@ function renderFullFamily() {
       <div class="text-[10px] uppercase tracking-[0.14em] text-[#8B8175] font-semibold mb-2">Great-Grandparents · Ottoman Turkey, Iraq &amp; Birobidzhan (USSR)</div>
       <div class="flex items-start justify-center gap-4">
         <div class="flex flex-col items-center space-y-2">
-          ${personCardHtml(idOf(dAhnen, 11), 'Hava’s Mother', 'tsedaka')}
+          ${personCardHtml(idOf(dAhnen, 11), 'Hava’s Mother')}
         </div>
         <div class="flex flex-col items-center space-y-2">
           <div class="flex items-center gap-2">
-            ${personCardHtml(idOf(dAhnen, 12), 'Yacov’s Father', 'ambar')}
-            <span class="text-[#5E7F6E] text-xs font-serif-archival">+</span>
-            ${personCardHtml(idOf(dAhnen, 13), 'Yacov’s Mother', 'ambar')}
+            ${personCardHtml(idOf(dAhnen, 12), 'Yacov’s Father')}
+            <span class="text-[#3B7F5A] text-xs font-serif-archival">+</span>
+            ${personCardHtml(idOf(dAhnen, 13), 'Yacov’s Mother')}
           </div>
         </div>
         <div class="flex flex-col items-center space-y-2">
           <div class="flex items-center gap-2">
-            ${personCardHtml(idOf(dAhnen, 14), 'Sultana’s Father', 'ambar')}
-            <span class="text-[#5E7F6E] text-xs font-serif-archival">+</span>
-            ${personCardHtml(idOf(dAhnen, 15), 'Sultana’s Mother', 'ambar')}
+            ${personCardHtml(idOf(dAhnen, 14), 'Sultana’s Father')}
+            <span class="text-[#B5485C] text-xs font-serif-archival">+</span>
+            ${personCardHtml(idOf(dAhnen, 15), 'Sultana’s Mother')}
           </div>
           ${samraExtra.length ? `<div class="text-[10px] text-[#665E54] bg-[#FAF6EE] border border-[#E6DCCA] rounded-full px-3 py-0.5 inline-block">${samraExtra.join(' · ')}</div>` : ''}
         </div>
         <div class="flex flex-col items-center space-y-2">
           <div class="flex items-center gap-2">
-            ${personCardHtml(idOf(iAhnen, 12), 'Evelina’s Paternal Grandfather', 'vladykina')}
-            <span class="text-[#5C7FA1] text-xs font-serif-archival">+</span>
-            ${personCardHtml(idOf(iAhnen, 13), 'Evelina’s Paternal Grandmother', 'vladykina')}
+            ${personCardHtml(idOf(iAhnen, 12), 'Evelina’s Paternal Grandfather')}
+            <span class="text-[#734D96] text-xs font-serif-archival">+</span>
+            ${personCardHtml(idOf(iAhnen, 13), 'Evelina’s Paternal Grandmother')}
           </div>
           ${otherChildrenPillHtml(idOf(iAhnen, 12), idOf(iAhnen, 13), [idOf(iAhnen, 6)])}
         </div>
         <div class="flex flex-col items-center space-y-2">
           <div class="flex items-center gap-2">
-            ${personCardHtml(idOf(iAhnen, 14), 'Mark’s Father-in-Law', 'vladykina')}
-            <span class="text-[#5C7FA1] text-xs font-serif-archival">+</span>
-            ${personCardHtml(idOf(iAhnen, 15), 'Mark’s Mother-in-Law', 'vladykina')}
+            ${personCardHtml(idOf(iAhnen, 14), 'Mark’s Father-in-Law')}
+            <span class="text-[#7A772A] text-xs font-serif-archival">+</span>
+            ${personCardHtml(idOf(iAhnen, 15), 'Mark’s Mother-in-Law')}
           </div>
           ${otherChildrenPillHtml(idOf(iAhnen, 14), idOf(iAhnen, 15), [idOf(iAhnen, 7)])}
         </div>
@@ -485,9 +576,9 @@ function renderFullFamily() {
 
     <!-- Subtle vertical connectors -->
     <div class="flex items-center justify-center gap-5 -my-3 pointer-events-none">
-      <div class="w-[432px] flex justify-center"><div class="w-px h-5 bg-[#B87D4B]/50"></div></div>
-      <div class="w-[432px] flex justify-center"><div class="w-px h-5 bg-[#5E7F6E]/50"></div></div>
-      <div class="w-[432px] flex justify-center"><div class="w-px h-5 bg-[#5C7FA1]/50"></div></div>
+      <div class="w-[432px] flex justify-center"><div class="w-px h-5 bg-[#B87333]/50"></div></div>
+      <div class="w-[432px] flex justify-center"><div class="w-px h-5 bg-[#3B7F5A]/50"></div></div>
+      <div class="w-[432px] flex justify-center"><div class="w-px h-5 bg-[#734D96]/50"></div></div>
     </div>
 
     <!-- Gen -1: Grandparents -->
@@ -496,33 +587,33 @@ function renderFullFamily() {
       <div class="flex items-start justify-center gap-5">
         <div class="space-y-2">
           <div class="flex items-center gap-2">
-            ${personCardHtml(idOf(dAhnen, 4), 'David’s Paternal Grandfather', 'tsedaka')}
-            <span class="text-[#B87D4B] text-xs font-serif-archival">+</span>
-            ${personCardHtml(idOf(dAhnen, 5), 'David’s Paternal Grandmother', 'tsedaka')}
+            ${personCardHtml(idOf(dAhnen, 4), 'David’s Paternal Grandfather')}
+            <span class="text-[#B87333] text-xs font-serif-archival">+</span>
+            ${personCardHtml(idOf(dAhnen, 5), 'David’s Paternal Grandmother')}
           </div>
           ${otherChildrenPillHtml(idOf(dAhnen, 4), idOf(dAhnen, 5), [idOf(dAhnen, 2)])}
         </div>
         <div class="space-y-2">
           <div class="flex items-center gap-2">
-            ${personCardHtml(idOf(dAhnen, 6), 'David’s Maternal Grandfather', 'ambar')}
-            <span class="text-[#5E7F6E] text-xs font-serif-archival">+</span>
-            ${personCardHtml(idOf(dAhnen, 7), 'David’s Maternal Grandmother', 'ambar')}
+            ${personCardHtml(idOf(dAhnen, 6), 'David’s Maternal Grandfather')}
+            <span class="text-[#3B7F5A] text-xs font-serif-archival">+</span>
+            ${personCardHtml(idOf(dAhnen, 7), 'David’s Maternal Grandmother')}
           </div>
           ${otherChildrenPillHtml(idOf(dAhnen, 6), idOf(dAhnen, 7), [idOf(dAhnen, 3)])}
         </div>
         <div class="space-y-2">
           <div class="flex items-center gap-2">
-            ${personCardHtml(idOf(iAhnen, 4), 'Valeriy’s Father', 'vladykina')}
-            <span class="text-[#5C7FA1] text-xs font-serif-archival">+</span>
-            ${personCardHtml(idOf(iAhnen, 5), 'Valeriy’s Mother', 'vladykina')}
+            ${personCardHtml(idOf(iAhnen, 4), 'Valeriy’s Father')}
+            <span class="text-[#3A6EA5] text-xs font-serif-archival">+</span>
+            ${personCardHtml(idOf(iAhnen, 5), 'Valeriy’s Mother')}
           </div>
           ${otherChildrenPillHtml(idOf(iAhnen, 4), idOf(iAhnen, 5), [idOf(iAhnen, 2)])}
         </div>
         <div class="space-y-2">
           <div class="flex items-center gap-2">
-            ${personCardHtml(idOf(iAhnen, 6), 'Evelina’s Father', 'vladykina')}
-            <span class="text-[#5C7FA1] text-xs font-serif-archival">+</span>
-            ${personCardHtml(idOf(iAhnen, 7), 'Evelina’s Mother', 'vladykina')}
+            ${personCardHtml(idOf(iAhnen, 6), 'Evelina’s Father')}
+            <span class="text-[#734D96] text-xs font-serif-archival">+</span>
+            ${personCardHtml(idOf(iAhnen, 7), 'Evelina’s Mother')}
           </div>
           ${otherChildrenPillHtml(idOf(iAhnen, 6), idOf(iAhnen, 7), [idOf(iAhnen, 3)], 'Also:')}
         </div>
@@ -531,9 +622,9 @@ function renderFullFamily() {
 
     <!-- Vertical connectors down to Parents -->
     <div class="flex items-center justify-center gap-5 -my-3 pointer-events-none">
-      <div class="w-[432px] flex justify-center"><div class="w-px h-5 bg-[#B87D4B]/50"></div></div>
-      <div class="w-[432px] flex justify-center"><div class="w-px h-5 bg-[#5E7F6E]/50"></div></div>
-      <div class="w-[432px] flex justify-center"><div class="w-px h-5 bg-[#5C7FA1]/50"></div></div>
+      <div class="w-[432px] flex justify-center"><div class="w-px h-5 bg-[#B87333]/50"></div></div>
+      <div class="w-[432px] flex justify-center"><div class="w-px h-5 bg-[#3B7F5A]/50"></div></div>
+      <div class="w-[432px] flex justify-center"><div class="w-px h-5 bg-[#3A6EA5]/50"></div></div>
     </div>
 
     <!-- Gen 0: Parents -->
@@ -541,24 +632,24 @@ function renderFullFamily() {
       <div class="text-[10px] uppercase tracking-[0.14em] text-[#8B8175] font-semibold mb-2">Parents · Israel &amp; Russian Federation</div>
       <div class="flex items-center justify-center gap-4">
         <div class="flex items-center gap-2">
-          ${personCardHtml(idOf(dAhnen, 2), 'David’s Father', 'tsedaka')}
-          <span class="text-[#665E54] text-xs font-serif-archival">+</span>
-          ${personCardHtml(idOf(dAhnen, 3), 'David’s Mother', 'ambar')}
+          ${personCardHtml(idOf(dAhnen, 2), 'David’s Father')}
+          <span class="text-[#B87333] text-xs font-serif-archival">+</span>
+          ${personCardHtml(idOf(dAhnen, 3), 'David’s Mother')}
         </div>
         <div class="w-[24px]"></div>
         <div class="flex items-center gap-2">
-          ${personCardHtml(idOf(iAhnen, 2), 'Inna’s Father', 'vladykina')}
-          <span class="text-[#5C7FA1] text-xs font-serif-archival">+</span>
-          ${personCardHtml(idOf(iAhnen, 3), 'Inna’s Mother', 'vladykina')}
+          ${personCardHtml(idOf(iAhnen, 2), 'Inna’s Father')}
+          <span class="text-[#3A6EA5] text-xs font-serif-archival">+</span>
+          ${personCardHtml(idOf(iAhnen, 3), 'Inna’s Mother')}
         </div>
       </div>
     </div>
 
     <!-- Vertical connectors down to Current Generation -->
     <div class="flex items-center justify-center gap-4 -my-3 pointer-events-none">
-      <div class="w-[432px] flex justify-center"><div class="w-px h-5 bg-[#231F1B]/35"></div></div>
+      <div class="w-[432px] flex justify-center"><div class="w-px h-5 bg-[#B87333]/50"></div></div>
       <div class="w-[24px]"></div>
-      <div class="w-[432px] flex justify-center"><div class="w-px h-5 bg-[#5C7FA1]/50"></div></div>
+      <div class="w-[432px] flex justify-center"><div class="w-px h-5 bg-[#3A6EA5]/50"></div></div>
     </div>
 
     <!-- Gen +1: Siblings, David & Inna -->
@@ -567,13 +658,13 @@ function renderFullFamily() {
       <div class="flex items-start justify-center gap-2">
         <div class="w-[432px] flex items-center justify-center gap-1.5">
           ${personCardHtml('assaf_zimmermann', 'Vered’s Husband')}
-          <span class="text-[#B87D4B] font-semibold text-xs" title="Married">♥</span>
+          <span class="text-[#1E7E85] font-semibold text-xs" title="Married">♥</span>
           ${personCardHtml('vered_tsedaka', 'David’s Sister')}
         </div>
         <span class="w-3 h-px bg-[#D9CEBA] mt-[38px]"></span>
         <div class="w-[432px] flex items-center justify-center gap-1.5">
           ${personCardHtml(dRoot, 'Self · Root')}
-          <span class="text-[#B87D4B] font-semibold text-xs" title="Married">♥</span>
+          <span class="text-[#B87333] font-semibold text-xs" title="Married">♥</span>
           ${personCardHtml(iRoot, 'Wife · Root')}
         </div>
         <span class="w-3 h-px bg-[#D9CEBA] mt-[38px]"></span>
@@ -583,9 +674,9 @@ function renderFullFamily() {
 
     <!-- Vertical connectors down to Next Generation -->
     <div class="flex items-center justify-center gap-2 -my-3 pointer-events-none">
-      <div class="w-[432px] flex justify-center">${veredKids.length ? '<div class="w-px h-5 bg-[#231F1B]/40"></div>' : ''}</div>
+      <div class="w-[432px] flex justify-center">${veredKids.length ? '<div class="w-px h-5 bg-[#1E7E85]/50"></div>' : ''}</div>
       <div class="w-3"></div>
-      <div class="w-[432px] flex justify-center"><div class="w-px h-5 bg-[#231F1B]/40"></div></div>
+      <div class="w-[432px] flex justify-center"><div class="w-px h-5 bg-[#B87333]/50"></div></div>
       <div class="w-3"></div>
       <div class="w-[205px]"></div>
     </div>
@@ -597,7 +688,7 @@ function renderFullFamily() {
         ${veredKidsGroupHtml}
         ${veredKids.length ? `<div style="width:${vkGap}px" class="shrink-0"></div>` : ''}
         <div class="flex flex-col items-center shrink-0">
-          <div class="w-px h-[18px] bg-[#231F1B]/40"></div>
+          <div class="w-px h-[18px] bg-[#B87333]/50"></div>
           ${personCardHtml(eRoot, 'Son · Unites Both Lines')}
         </div>
         ${veredKids.length ? `<div style="width:${vkRightSpacer}px" class="shrink-0"></div>` : ''}
@@ -893,7 +984,7 @@ function renderFanChart() {
           g.append('text')
             .attr('transform', `translate(${labelX}, ${labelY + 15}) rotate(${rotDeg})`)
             .attr('text-anchor', 'middle')
-            .attr('fill', branch === 'tsedaka' ? '#7D512D' : branch === 'ambar' ? '#3C5B4B' : '#2F4E6C')
+            .attr('fill', colors.sub || colors.text)
             .attr('font-size', 10)
             .text((person.birthplace || '').slice(0, 28));
         }
@@ -948,13 +1039,7 @@ function subNodeBtn(node) {
 
 function renderSubTreeBlock({ centerLabel, centerNote, branch, parents = [], spouses = [], children = [], siblings = [], related = [] }) {
   if (!parents.length && !spouses.length && !children.length && !siblings.length && !related.length) return '';
-  const centerTint = branch === 'tsedaka'
-    ? 'bg-[#EFE1D2] border-[#C9A682] text-[#4E2F16]'
-    : branch === 'ambar'
-      ? 'bg-[#DDE7E0] border-[#8CAE99] text-[#20382C]'
-      : branch === 'vladykina'
-        ? 'bg-[#E3EBF3] border-[#8CA6C0] text-[#1D2D3D]'
-        : 'bg-[#ECEEF1] border-[#9AA2B0] text-[#1F242D]';
+  const centerTint = getBranchTheme(branch).subCenter;
 
   const parentHtml = parents.length ? `
     <div class="flex flex-wrap items-center justify-center gap-1.5">
@@ -1053,13 +1138,7 @@ function openPersonDrawer(personId, tab = 'story') {
 
   const branch = p.branch || 'modern';
   const initials = p.name.split(' ').map(s => s[0]).join('').slice(0, 2).toUpperCase();
-  const badgeClass = branch === 'tsedaka'
-    ? 'bg-[#EFE1D2] text-[#6E4523] border-[#DFC9B1]'
-    : branch === 'ambar'
-      ? 'bg-[#DDE7E0] text-[#2F4E3E] border-[#C1D2C6]'
-      : branch === 'vladykina'
-        ? 'bg-[#E3EBF3] text-[#26394D] border-[#C3D3E2]'
-        : 'bg-[#ECEEF1] text-[#231F1B] border-[#C4C9D2]';
+  const badgeClass = getBranchTheme(branch).badge;
 
   const father = getPerson(p.fatherId);
   const mother = getPerson(p.motherId);
@@ -1408,13 +1487,7 @@ function renderTimeline() {
   const items = timelineFilter === 'all' ? all : all.filter(ev => ev.kind === 'family');
 
   document.getElementById('timelineContainer').innerHTML = items.map(ev => {
-    const badge = ev.branch === 'tsedaka'
-      ? 'bg-[#EFE1D2] text-[#6E4523] border-[#DFC9B1]'
-      : ev.branch === 'ambar'
-        ? 'bg-[#DDE7E0] text-[#2F4E3E] border-[#C1D2C6]'
-        : ev.branch === 'vladykina'
-          ? 'bg-[#E3EBF3] text-[#26394D] border-[#C3D3E2]'
-          : 'bg-[#ECEEF1] text-[#231F1B] border-[#C4C9D2]';
+    const badge = getBranchTheme(ev.branch).badge;
     return `
       <article class="grid grid-cols-1 sm:grid-cols-12 gap-3 sm:gap-5 items-start">
         <div class="sm:col-span-3 sm:text-right pt-1">
@@ -1497,7 +1570,7 @@ async function renderMap() {
     const fromP = places.find(p => p.id === arc.from);
     const toP = places.find(p => p.id === arc.to);
     if (!fromP || !toP) return;
-    const color = arc.branch === 'tsedaka' ? '#B46F38' : (arc.branch === 'ambar' ? '#3F7359' : '#3B668C');
+    const color = getBranchTheme(arc.branch).color;
     arcPaths.push(
       viewport.append('path')
         .datum({ type: 'LineString', coordinates: [fromP.coords, toP.coords] })
@@ -1514,7 +1587,7 @@ async function renderMap() {
   places.forEach(p => {
     const pt = projection(p.coords);
     if (!pt) return;
-    const color = p.branch === 'tsedaka' ? '#B46F38' : (p.branch === 'ambar' ? '#3F7359' : '#3B668C');
+    const color = getBranchTheme(p.branch).color;
     const active = p.id === selectedPlaceId;
     const faded = mapEraFilter !== 'all' && p.era !== mapEraFilter && p.id !== 'haifa';
 
@@ -1609,11 +1682,7 @@ function renderPlaceDetail(id) {
   const places = (DB && DB.places) || [];
   const p = places.find(x => x.id === id) || places[0];
   if (!p) return;
-  const badge = p.branch === 'tsedaka'
-    ? 'bg-[#EFE1D2] text-[#6E4523]'
-    : p.branch === 'ambar'
-      ? 'bg-[#DDE7E0] text-[#2F4E3E]'
-      : 'bg-[#DCE5EC] text-[#2D4759]';
+  const badge = getBranchTheme(p.branch).badge;
 
   document.getElementById('placeDetailPanel').innerHTML = `
     <div class="space-y-4">

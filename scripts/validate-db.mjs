@@ -21,7 +21,7 @@ try {
   process.exit(1);
 }
 
-const VALID_BRANCHES = new Set(['tsedaka', 'ambar', 'vladykina', 'modern']);
+const VALID_BRANCHES = new Set(['tsedaka', 'ambar', 'samra', 'zimmermann', 'vladykina', 'miller', 'skalnik', 'modern']);
 const VALID_STATUSES = new Set(['PROVEN', 'PROBABLE', 'HYPOTHESIS']);
 
 const people = db.people || {};
