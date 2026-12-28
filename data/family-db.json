@@ -1048,14 +1048,65 @@
       "birthplace": "Jerusalem, Israel (probable)",
       "residence": "London, United Kingdom",
       "status": "PROVEN",
-      "fatherId": null,
-      "motherId": null,
+      "fatherId": "yaakov_zimmermann",
+      "motherId": "batya_zimmermann",
       "spouseIds": ["vered_tsedaka"],
-      "story": "Husband of Vered Zimmermann (née Tsedaka). Born in Israel (believed to be Jerusalem) and works in mathematics, programming, and banking. Lives in London, United Kingdom with Vered and their three children—Eyal, Maor, and Noami—who were all born and raised in London.",
+      "story": "Husband of Vered Zimmermann (née Tsedaka). Son of Yaakov (Jacob) Zimmermann and Batya Zimmermann. Born in Israel (believed to be Jerusalem) and works in mathematics, programming, and banking. Lives in London, United Kingdom with Vered and their three children—Eyal, Maor, and Noami—who were all born and raised in London.",
       "sources": [
         "User-provided family details"
       ],
-      "notes": "Career: mathematics, programming, and banking. Unconfirmed public lead to verify: an 'Asaf Zimmerman' (degrees in math & CS) is a longtime recurring solver on IBM Research's Ponder This math/algorithm challenge (2020–2026). Add birth year and parents’ names if available.",
+      "notes": "Parents: Yaakov (Jacob) Zimmermann (Senior Lecturer, David Yellin Academic College of Education, Jerusalem) and Batya Zimmermann. Career: mathematics, programming, and banking. Unconfirmed public lead to verify: an 'Asaf Zimmerman' (degrees in math & CS) is a longtime recurring solver on IBM Research's Ponder This math/algorithm challenge (2020–2026). Add birth year when known.",
+      "docs": []
+    },
+    "yaakov_zimmermann": {
+      "id": "yaakov_zimmermann",
+      "name": "Yaakov (Jacob) Zimmermann",
+      "surname": "Zimmermann",
+      "relation": "Assaf Zimmermann’s Father",
+      "branch": "tsedaka",
+      "dates": "Dates pending",
+      "birthplace": "Israel (pending)",
+      "residence": "Jerusalem, Israel",
+      "status": "PROVEN",
+      "fatherId": null,
+      "motherId": null,
+      "spouseIds": ["batya_zimmermann"],
+      "story": "Father of Assaf Zimmermann and husband of Batya Zimmermann. Senior Lecturer (*מרצה בכיר*) at the **David Yellin Academic College of Education** (*המכללה האקדמית לחינוך ע\"ש דוד ילין*) in Beit HaKerem, Jerusalem.\n\nHe served for nine years as Head of the Special Education Track and the Department of Inclusive Education (*החוג לשילוב תלמידים עם צרכים מיוחדים בעל-יסודי*), focusing on special education, inclusive education, teacher training, and student mentorship, and authored introductions and theoretical frameworks for Israeli educational books on adolescents and learning disabilities.",
+      "sources": [
+        "User-provided family details (confirmed)",
+        "David Yellin Academic College of Education (dyellin.ac.il)",
+        "Center for Educational Technology (CET / cet.ac.il)"
+      ],
+      "notes": "Confirmed via https://www.dyellin.ac.il/node/5744. Add birth year and earlier Zimmermann family origins when known.",
+      "docs": [
+        {
+          "title": "David Yellin Academic College of Education — Yaakov Zimmermann Faculty Page",
+          "type": "Academic Profile",
+          "status": "Direct Link",
+          "url": "https://www.dyellin.ac.il/node/5744",
+          "note": "Official faculty listing at David Yellin Academic College of Education (Beit HaKerem, Jerusalem), Department for the Inclusion of Students with Special Needs in Secondary Education."
+        }
+      ]
+    },
+    "batya_zimmermann": {
+      "id": "batya_zimmermann",
+      "name": "Batya Zimmermann",
+      "surname": "Zimmermann",
+      "relation": "Assaf Zimmermann’s Mother",
+      "branch": "tsedaka",
+      "dates": "Dates pending",
+      "birthplace": "Israel (pending)",
+      "residence": "Jerusalem, Israel",
+      "status": "PROVEN",
+      "dataOrigin": "User-Provided",
+      "fatherId": null,
+      "motherId": null,
+      "spouseIds": ["yaakov_zimmermann"],
+      "story": "Mother of Assaf Zimmermann and wife of Yaakov (Jacob) Zimmermann.",
+      "sources": [
+        "User-provided family details"
+      ],
+      "notes": "Confirm maiden surname, birth year, and background.",
       "docs": []
     },
     "evgeniy_vladykin": {
