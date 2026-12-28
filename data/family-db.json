@@ -561,7 +561,7 @@
           "label": "Brother (probable)"
         }
       ],
-      "story": "Father of Sultana Amber and Avraham Samra, and husband of Julia Samra. Brother of Judge Daoud (David) Samra (1877–1960, Vice President of the Iraqi Supreme Court) if the uncle tie is paternal.",
+      "story": "Father of Sultana Amber, Avraham (Abraham) Samra, and Lulu Samra, and husband of Julia Samra. Brother of Judge Daoud (David) Samra (1877–1960, Vice President of the Iraqi Supreme Court) if the uncle tie is paternal.",
       "sources": [
         "User-provided family details (Eli Ambar)",
         "Consolidated Baghdadi Jewish Surnames Index (1874–2001)"
@@ -584,7 +584,7 @@
       "spouseIds": [
         "eliyahu_samra"
       ],
-      "story": "Mother of Sultana Amber and Avraham Samra, and wife of Eliyahu Samra.",
+      "story": "Mother of Sultana Amber, Avraham (Abraham) Samra, and Lulu Samra, and wife of Eliyahu Samra.",
       "sources": [
         "User-provided family details (Eli Ambar)"
       ],
@@ -2263,7 +2263,7 @@
     },
     "avraham_samra": {
       "id": "avraham_samra",
-      "name": "Avraham Samra",
+      "name": "Avraham (Abraham) Samra",
       "surname": "Samra",
       "relation": "Samra Line · Son of Eliyahu & Julia",
       "branch": "samra",
@@ -2277,7 +2277,7 @@
       "spouseIds": [
         "simcha_samra"
       ],
-      "story": "Son of Eliyahu Samra and Julia Samra, and brother of Sultana Amber (née Samra). Married Simcha Samra; father of Dr. Eliahu (Eli) Samra and Carmela Samra.",
+      "story": "Son of Eliyahu Samra and Julia Samra, and brother of Sultana Amber (née Samra) and Lulu Samra. Married Simcha Samra; father of Dr. Eliahu (Eli) Samra and Carmela Samra.",
       "sources": [
         "User-provided family details"
       ],
@@ -2475,6 +2475,27 @@
           "note": "Official New York State Bar attorney registry listing Shelly Samra (Brooklyn Law School, admitted 2012)."
         }
       ]
+    },
+    "lulu_samra": {
+      "id": "lulu_samra",
+      "name": "Lulu Samra",
+      "surname": "Samra",
+      "relation": "Samra Line · Son of Eliyahu & Julia",
+      "branch": "samra",
+      "dates": "Dates pending",
+      "birthplace": "Iraq (probable)",
+      "residence": "",
+      "status": "PROVEN",
+      "dataOrigin": "User-Provided",
+      "fatherId": "eliyahu_samra",
+      "motherId": "julia_samra",
+      "spouseIds": [],
+      "story": "Son of Eliyahu Samra and Julia Samra, and brother of Sultana Amber (née Samra) and Avraham (Abraham) Samra.",
+      "sources": [
+        "User-provided family details"
+      ],
+      "notes": "Confirm full formal given name (if Lulu was a nickname), birth/death dates, spouse, children, and residence.",
+      "docs": []
     }
   },
   "artifacts": [
