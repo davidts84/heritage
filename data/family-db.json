@@ -25,7 +25,7 @@
       },
       "samra": {
         "label": "Samra",
-        "legend": "Samra (Iraq → Israel)",
+        "legend": "Samra (Iraq → Israel → New York)",
         "color": "#B5485C"
       },
       "zimmermann": {
@@ -561,7 +561,7 @@
           "label": "Brother (probable)"
         }
       ],
-      "story": "Father of Sultana Amber and husband of Julia Samra, confirmed by Eliyahu Amber. Brother of Judge Daoud (David) Samra (1877–1960, Vice President of the Iraqi Supreme Court) if the uncle tie is paternal.",
+      "story": "Father of Sultana Amber and Avraham Samra, and husband of Julia Samra. Brother of Judge Daoud (David) Samra (1877–1960, Vice President of the Iraqi Supreme Court) if the uncle tie is paternal.",
       "sources": [
         "User-provided family details (Eli Ambar)",
         "Consolidated Baghdadi Jewish Surnames Index (1874–2001)"
@@ -584,7 +584,7 @@
       "spouseIds": [
         "eliyahu_samra"
       ],
-      "story": "Mother of Sultana Amber and wife of Eliyahu Samra, confirmed by Eliyahu Amber.",
+      "story": "Mother of Sultana Amber and Avraham Samra, and wife of Eliyahu Samra.",
       "sources": [
         "User-provided family details (Eli Ambar)"
       ],
@@ -2260,6 +2260,212 @@
           "note": "Biographical article on engineer and Iraqi parliamentarian Farid Samra (b. 1910)."
         }
       ]
+    },
+    "avraham_samra": {
+      "id": "avraham_samra",
+      "name": "Avraham Samra",
+      "surname": "Samra",
+      "relation": "Samra Line · Son of Eliyahu & Julia",
+      "branch": "samra",
+      "dates": "Dates pending",
+      "birthplace": "Iraq (probable)",
+      "residence": "Israel (pending)",
+      "status": "PROVEN",
+      "dataOrigin": "User-Provided",
+      "fatherId": "eliyahu_samra",
+      "motherId": "julia_samra",
+      "spouseIds": [
+        "simcha_samra"
+      ],
+      "story": "Son of Eliyahu Samra and Julia Samra, and brother of Sultana Amber (née Samra). Married Simcha Samra; father of Dr. Eliahu (Eli) Samra and Carmela Samra.",
+      "sources": [
+        "User-provided family details"
+      ],
+      "notes": "Confirm birth/death years, birthplace (Baghdad or Hai, Iraq), and residence history.",
+      "docs": []
+    },
+    "simcha_samra": {
+      "id": "simcha_samra",
+      "name": "Simcha Samra",
+      "surname": "Samra",
+      "relation": "Samra Line · Wife of Avraham Samra",
+      "branch": "samra",
+      "dates": "Dates pending",
+      "birthplace": "",
+      "residence": "",
+      "status": "PROVEN",
+      "dataOrigin": "User-Provided",
+      "fatherId": null,
+      "motherId": null,
+      "spouseIds": [
+        "avraham_samra"
+      ],
+      "story": "Wife of Avraham Samra and mother of Dr. Eliahu (Eli) Samra and Carmela Samra.",
+      "sources": [
+        "User-provided family details"
+      ],
+      "notes": "Confirm maiden surname, birth/death dates, and birthplace.",
+      "docs": []
+    },
+    "eli_samra": {
+      "id": "eli_samra",
+      "name": "Eliahu (Eli) Samra, MD",
+      "surname": "Samra",
+      "relation": "Samra Line · Son of Avraham & Simcha",
+      "branch": "samra",
+      "dates": "Dates pending",
+      "birthplace": "Israel (pending)",
+      "residence": "Brooklyn & Lawrence, New York, United States",
+      "status": "PROVEN",
+      "dataOrigin": "User-Provided + Public Source",
+      "fatherId": "avraham_samra",
+      "motherId": "simcha_samra",
+      "spouseIds": [
+        "yafa_samra"
+      ],
+      "story": "Son of Avraham and Simcha Samra (named after his paternal grandfather Eliyahu Samra) and brother of Carmela Samra. Married Yafa (Yaffa) Samra; father of Abraham (Abe), Liron, and Shelly.\n\nA prominent New York internal medicine physician and primary care doctor, he earned his medical degree (M.D.) from the Hebrew University–Hadassah Medical School in Jerusalem (Class of 1977) and has practiced internal medicine for decades in Brooklyn and Lawrence, New York.",
+      "sources": [
+        "User-provided family details",
+        "U.S. CMS NPPES National Provider Registry (NPI 1093785057)",
+        "WebMD & MediFind Physician Directories"
+      ],
+      "notes": "NPI 1093785057. Hadassah Medical School (Class of 1977). Internal Medicine practice in Brooklyn, NY and Lawrence, NY. Confirm birth date and exact birthplace.",
+      "docs": [
+        {
+          "title": "CMS NPPES Provider Registry — Dr. Eliahu Samra, MD (NPI 1093785057)",
+          "type": "Medical Registry",
+          "status": "Direct Link",
+          "url": "https://npiregistry.cms.hhs.gov/provider-view/1093785057",
+          "note": "Official U.S. Centers for Medicare & Medicaid Services provider record for Dr. Eliahu Samra, MD (Internal Medicine, New York)."
+        }
+      ]
+    },
+    "carmela_samra": {
+      "id": "carmela_samra",
+      "name": "Carmela Samra",
+      "surname": "Samra",
+      "relation": "Samra Line · Daughter of Avraham & Simcha",
+      "branch": "samra",
+      "dates": "Dates pending",
+      "birthplace": "",
+      "residence": "",
+      "status": "PROVEN",
+      "dataOrigin": "User-Provided",
+      "fatherId": "avraham_samra",
+      "motherId": "simcha_samra",
+      "spouseIds": [],
+      "story": "Daughter of Avraham and Simcha Samra, and sister of Dr. Eliahu (Eli) Samra.",
+      "sources": [
+        "User-provided family details"
+      ],
+      "notes": "Confirm married surname (if any), dates, residence, and children.",
+      "docs": []
+    },
+    "yafa_samra": {
+      "id": "yafa_samra",
+      "name": "Yafa (Yaffa) Samra",
+      "surname": "Samra",
+      "relation": "Samra Line · Wife of Eliahu (Eli) Samra",
+      "branch": "samra",
+      "dates": "Dates pending",
+      "birthplace": "",
+      "residence": "New York, United States",
+      "status": "PROVEN",
+      "dataOrigin": "User-Provided",
+      "fatherId": null,
+      "motherId": null,
+      "spouseIds": [
+        "eli_samra"
+      ],
+      "story": "Wife of Dr. Eliahu (Eli) Samra and mother of Abraham (Abe), Liron, and Shelly Samra.",
+      "sources": [
+        "User-provided family details"
+      ],
+      "notes": "Confirm maiden surname, birth date, and birthplace.",
+      "docs": []
+    },
+    "abraham_samra": {
+      "id": "abraham_samra",
+      "name": "Abraham (Abe) Samra, MD",
+      "surname": "Samra",
+      "relation": "Samra Line · Son of Eli & Yafa",
+      "branch": "samra",
+      "dates": "Living",
+      "birthplace": "New York, United States (probable)",
+      "residence": "Brooklyn, New York, United States",
+      "status": "PROVEN",
+      "dataOrigin": "User-Provided + Public Source",
+      "fatherId": "eli_samra",
+      "motherId": "yafa_samra",
+      "spouseIds": [],
+      "story": "Son of Dr. Eliahu (Eli) Samra and Yafa Samra (named after his paternal grandfather Avraham Samra), and brother of Liron and Shelly.\n\nFollowing in his father’s footsteps in medicine, he is a Brooklyn-based nephrologist and internal medicine specialist affiliated with NYU Langone Health (NYU Langone Hospital—Brooklyn and the NYU Langone Brooklyn Medical Arts Pavilion). He earned his M.D. from the American University of the Caribbean School of Medicine (2016), completed his Internal Medicine residency at Kingsbrook Jewish Medical Center (2020), and completed his Nephrology fellowship at NYU Langone Hospital (2022), focusing on chronic and end-stage kidney disease, diabetic nephropathy, glomerular disease, dialysis, and transplant care.",
+      "sources": [
+        "User-provided family details",
+        "U.S. CMS NPPES National Provider Registry (NPI 1740724376)",
+        "NYU Langone Health Physician Directory"
+      ],
+      "notes": "NPI 1740724376; NY Medical License #302557. Board-certified in Internal Medicine; Nephrology specialist at NYU Langone Health (Brooklyn, NY).",
+      "docs": [
+        {
+          "title": "CMS NPPES Provider Registry — Dr. Abraham Samra, MD (NPI 1740724376)",
+          "type": "Medical Registry",
+          "status": "Direct Link",
+          "url": "https://npiregistry.cms.hhs.gov/provider-view/1740724376",
+          "note": "Official U.S. CMS provider record for Dr. Abraham Samra, MD (Nephrology / Internal Medicine, Brooklyn, NY; NY License 302557)."
+        }
+      ]
+    },
+    "liron_samra": {
+      "id": "liron_samra",
+      "name": "Liron Samra, DDS",
+      "surname": "Samra",
+      "relation": "Samra Line · Daughter of Eli & Yafa",
+      "branch": "samra",
+      "dates": "Living",
+      "birthplace": "New York, United States (probable)",
+      "residence": "New York (Great Neck, NY)",
+      "status": "PROVEN",
+      "dataOrigin": "User-Provided + Public Source",
+      "fatherId": "eli_samra",
+      "motherId": "yafa_samra",
+      "spouseIds": [],
+      "story": "Daughter of Dr. Eliahu (Eli) Samra and Yafa Samra, and sister of Abraham (Abe) and Shelly.\n\nA New York dentist (D.D.S.), she earned her Doctor of Dental Surgery degree from New York University (NYU) College of Dentistry, completed a General Practice Residency at Coler-Goldwater Hospital, and pursued advanced dental implant training at Rutgers School of Dental Medicine. She practices general and restorative dentistry at Dental Korner in Great Neck, NY and is a member of the Academy of General Dentistry.",
+      "sources": [
+        "User-provided family details",
+        "Dental Korner (Great Neck, NY) Practice Bio",
+        "NY Public Records (confirming Eliahu & Yaffa Samra’s daughter Liron)"
+      ],
+      "notes": "Practicing DDS at Dental Korner (Great Neck, NY). Confirm married name or any additional family details if desired.",
+      "docs": [
+        {
+          "title": "Dental Korner — Dr. Liron Samra, DDS Practice Profile",
+          "type": "Professional Profile",
+          "status": "Direct Link",
+          "url": "https://www.dentalkorner.com/",
+          "note": "Practice overview for Dental Korner in Great Neck, NY featuring Dr. Liron Samra, DDS (NYU College of Dentistry)."
+        }
+      ]
+    },
+    "shelly_samra": {
+      "id": "shelly_samra",
+      "name": "Shelly Samra",
+      "surname": "Samra",
+      "relation": "Samra Line · Child of Eli & Yafa",
+      "branch": "samra",
+      "dates": "Living",
+      "birthplace": "New York, United States (probable)",
+      "residence": "New York, United States",
+      "status": "PROVEN",
+      "dataOrigin": "User-Provided",
+      "fatherId": "eli_samra",
+      "motherId": "yafa_samra",
+      "spouseIds": [],
+      "story": "Child of Dr. Eliahu (Eli) Samra and Yafa Samra, and sibling of Dr. Abraham (Abe) Samra and Dr. Liron Samra.",
+      "sources": [
+        "User-provided family details"
+      ],
+      "notes": "Public lead awaiting family confirmation: NY State Bar records list attorney Shelly Samra (Brooklyn Law School, admitted 2012, New York real estate / legal practice).",
+      "docs": []
     }
   },
   "artifacts": [

@@ -475,7 +475,7 @@ function renderFullFamily() {
             <span class="text-[#B5485C] text-xs font-serif-archival">+</span>
             ${personCardHtml(idOf(dAhnen, 15), 'Samra')}
           </div>
-          ${samraExtra.length ? `<div class="text-[10px] text-[#665E54] bg-[#FAF6EE] border border-[#E6DCCA] rounded-full px-3 py-0.5 inline-block">${samraExtra.join(' · ')}</div>` : ''}
+          ${otherChildrenPillHtml(idOf(dAhnen, 14), idOf(dAhnen, 15), [idOf(dAhnen, 7)], 'Other children:', samraExtra)}
         </div>
         <div class="flex flex-col items-center space-y-2">
           <div class="flex items-center gap-2">
