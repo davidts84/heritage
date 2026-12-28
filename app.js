@@ -615,7 +615,35 @@ function setTreeMode(mode) {
   if (window.lucide) lucide.createIcons();
 }
 
+function clampFfPan() {
+  const container = document.getElementById('fullFamilyContainer');
+  const tree = document.getElementById('fullFamilyTree');
+  if (!container || !tree) return;
+  const cw = container.clientWidth || 1000;
+  const ch = container.clientHeight || 600;
+  const scaledW = (tree.offsetWidth || 2080) * ffZoom;
+  const scaledH = (tree.offsetHeight || 760) * ffZoom;
+  const margin = 20;
+
+  if (scaledW <= cw - margin * 2) {
+    ffPanX = (cw - scaledW) / 2;
+  } else {
+    const minX = cw - scaledW - margin;
+    const maxX = margin;
+    ffPanX = Math.max(minX, Math.min(maxX, ffPanX));
+  }
+
+  if (scaledH <= ch - margin * 2) {
+    ffPanY = (ch - scaledH) / 2;
+  } else {
+    const minY = ch - scaledH - margin;
+    const maxY = margin;
+    ffPanY = Math.max(minY, Math.min(maxY, ffPanY));
+  }
+}
+
 function applyFfTransform() {
+  clampFfPan();
   const scaleWrap = document.getElementById('fullFamilyScaleWrap');
   const label = document.getElementById('ffZoomLabel');
   if (scaleWrap) {
@@ -706,6 +734,13 @@ function renderFanChart() {
   const cx = w / 2;
   const cy = h - 38;
   const maxRadius = Math.min(w * 0.46, h - 76);
+
+  const scaledR = maxRadius * fanZoom;
+  const maxOffsetX = Math.max(0, scaledR - w * 0.35);
+  const maxPanDown = Math.max(0, scaledR - h * 0.65);
+  const maxPanUp = Math.max(0, h * 0.22);
+  fanPanX = Math.max(-maxOffsetX, Math.min(maxOffsetX, fanPanX));
+  fanPanY = Math.max(-maxPanUp, Math.min(maxPanDown, fanPanY));
 
   const rootG = svg.append('g')
     .attr('transform', `translate(${cx + fanPanX}, ${cy + fanPanY}) scale(${fanZoom})`);
@@ -1953,6 +1988,7 @@ function bindUiEvents() {
 
   // Full Family Canvas: Left-click drag to pan (anywhere, even starting on a card) + wheel pan/zoom
   const ffContainer = document.getElementById('fullFamilyContainer');
+  ffContainer.addEventListener('dragstart', e => e.preventDefault());
   ffContainer.addEventListener('pointerdown', e => {
     if (e.button !== 0) return;
     if (e.target.closest('#ffZoomOutBtn, #ffZoomInBtn, #ffZoomFitBtn, #ffZoomResetBtn')) return;
@@ -1977,13 +2013,16 @@ function bindUiEvents() {
       applyFfTransform();
     }
   });
-  window.addEventListener('pointerup', () => {
+  const endFfDrag = () => {
     if (!ffIsDragging) return;
     ffIsDragging = false;
     if (ffDragMoved) {
       setTimeout(() => { ffDragMoved = false; }, 0);
     }
-  });
+  };
+  window.addEventListener('pointerup', endFfDrag);
+  window.addEventListener('pointercancel', endFfDrag);
+  window.addEventListener('blur', endFfDrag);
   ffContainer.addEventListener('wheel', e => {
     e.preventDefault();
     const rect = ffContainer.getBoundingClientRect();
