@@ -72,7 +72,7 @@
   </div>
 
   <!-- Main Workspace -->
-  <main id="appMain" class="flex-1 w-full px-2 sm:px-4 pb-16 pt-1 relative">
+  <main id="appMain" class="flex-1 w-full px-2 sm:px-4 pb-3 pt-1 relative">
 
     <!-- VIEW 1: TREE (FULL FAMILY + HALF-CIRCLE FAN CHART) -->
     <section id="view-tree" class="view-section">
@@ -118,7 +118,7 @@
         </div>
 
         <!-- Full Family All-Generations Overview (Default Homepage — Interactive Pan & Zoom Canvas) -->
-        <div id="fullFamilyContainer" class="tree-canvas-bg relative w-full h-[calc(100vh-168px)] min-h-[520px] overflow-hidden select-none cursor-grab active:cursor-grabbing">
+        <div id="fullFamilyContainer" class="tree-canvas-bg relative w-full h-[calc(100vh-132px)] min-h-[540px] overflow-hidden select-none cursor-grab active:cursor-grabbing">
           <div id="fullFamilyScaleWrap" class="absolute top-0 left-0 will-change-transform" style="transform-origin: 0 0;">
             <div id="fullFamilyTree" class="w-[2080px] px-6 py-6 space-y-4"></div>
           </div>
@@ -145,7 +145,7 @@
         </div>
 
         <!-- Fan Chart Canvas -->
-        <div id="fanContainer" class="hidden relative w-full h-[calc(100vh-168px)] min-h-[520px] overflow-hidden select-none bg-[#FCF9F3] cursor-grab active:cursor-grabbing">
+        <div id="fanContainer" class="hidden relative w-full h-[calc(100vh-132px)] min-h-[540px] overflow-hidden select-none bg-[#FCF9F3] cursor-grab active:cursor-grabbing">
           <svg id="fanSvg" class="w-full h-full"></svg>
 
           <!-- Empty/Guidance Hint -->
@@ -169,9 +169,6 @@
             </button>
           </div>
         </div>
-
-        <!-- Immediate Family Strip -->
-        <div id="immediateFamilyBar" class="border-t border-[#E6DCCA] bg-[#FAF6EE] px-3 sm:px-4 py-2 flex flex-wrap items-center justify-between gap-2"></div>
       </div>
     </section>
 

@@ -242,45 +242,6 @@ function renderChromeFromDb() {
   }
 
   renderHeaderBranchPills();
-
-  const barEl = document.getElementById('immediateFamilyBar');
-  if (barEl) {
-    const strip = meta.immediateFamilyStrip || [];
-    const pillsHtml = strip.map(item => {
-      const dotColor = item.branch === 'tsedaka' ? '#B87D4B'
-        : item.branch === 'ambar' ? '#5E7F6E'
-          : item.branch === 'vladykina' ? '#5C7FA1' : '#231F1B';
-      const borderColor = item.branch === 'tsedaka' ? 'border-[#E2CFB9] hover:bg-[#F8EFE5]'
-        : item.branch === 'vladykina' ? 'border-[#C6D4E2] hover:bg-[#E3EBF3]'
-          : 'border-[#D9CEBA] hover:bg-[#ECE4D4]';
-      return `
-        <button type="button" data-strip-person="${esc(item.personId)}" data-strip-root="${esc(item.rootSwitch || '')}"
-          class="strip-person-btn inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#FCF9F3] border ${borderColor} transition text-[#231F1B] cursor-pointer">
-          <span class="w-2 h-2 rounded-full" style="background:${dotColor}"></span>
-          <span class="font-medium">${esc(item.label)}</span>
-          <span class="text-[#665E54]">· ${esc(item.summary)}</span>
-        </button>`;
-    }).join('');
-
-    barEl.innerHTML = `
-      <div class="flex flex-wrap items-center gap-2 text-xs">
-        <span class="uppercase tracking-[0.12em] text-[10px] font-semibold text-[#665E54]">Immediate Family</span>
-        ${pillsHtml}
-      </div>
-      <span class="text-[11px] text-[#665E54]">${esc(meta.residenceNote || '')}</span>`;
-
-    barEl.querySelectorAll('.strip-person-btn').forEach(btn => {
-      btn.addEventListener('click', () => {
-        const rootSwitch = btn.dataset.stripRoot;
-        const pid = btn.dataset.stripPerson;
-        if (treeMode === 'fan' && rootSwitch) {
-          switchTreeRoot(rootSwitch);
-        } else if (pid) {
-          openPersonDrawer(pid);
-        }
-      });
-    });
-  }
 }
 
 // =============================================================================
