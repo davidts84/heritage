@@ -6,9 +6,7 @@
 const DB_URL = './data/family-db.json';
 
 let DB = null;
-let activeFocusId = 'elon_tsedaka';
 let currentView = 'tree';
-let treeMode = 'full';
 let ffZoom = 1;
 let ffPanX = 0;
 let ffPanY = 0;
@@ -19,8 +17,6 @@ let ffDragOriginY = 0;
 let ffStartPanX = 0;
 let ffStartPanY = 0;
 let ffAutoFitted = true;
-let maxGen = 3;
-let showOpenSlots = true;
 let activeBranchFilter = null;
 let artifactBranch = 'all';
 let artifactLayout = 'grid';
@@ -28,17 +24,6 @@ let timelineFilter = 'all';
 let mapEraFilter = 'all';
 let selectedPlaceId = 'haifa';
 let currentArtifactIdx = 0;
-
-// Fan chart pan/zoom state
-let fanZoom = 1;
-let fanPanX = 0;
-let fanPanY = 0;
-let isDragging = false;
-let fanDragMoved = false;
-let dragStartX = 0;
-let dragStartY = 0;
-let fanOriginX = 0;
-let fanOriginY = 0;
 let worldAtlasData = null;
 
 // Map pan/zoom state
@@ -142,34 +127,7 @@ function buildAhnenMap(rootPersonId, maxDepth = 6) {
 function getRootPersonId(rootKey) {
   if (rootKey && DB && DB.people && DB.people[rootKey]) return rootKey;
   if (rootKey && DB && DB.meta && DB.meta.roots && DB.meta.roots[rootKey]) return DB.meta.roots[rootKey];
-  return (DB && DB.people && DB.people[activeFocusId]) ? activeFocusId : 'elon_tsedaka';
-}
-
-function branchForAhnen(ahnen, ahnenMap) {
-  if (ahnenMap && ahnenMap[ahnen] && ahnenMap[ahnen].branch) {
-    return ahnenMap[ahnen].branch;
-  }
-  if (ahnen === 1 && ahnenMap && ahnenMap[1]) return ahnenMap[1].branch || 'modern';
-  // Walk up to nearest known descendant/ancestor branch in ahnenMap
-  let curr = Math.floor(ahnen / 2);
-  while (curr >= 1) {
-    if (ahnenMap && ahnenMap[curr] && ahnenMap[curr].branch) return ahnenMap[curr].branch;
-    curr = Math.floor(curr / 2);
-  }
-  return 'modern';
-}
-
-function relationLabel(ahnen) {
-  if (ahnen === 1) return 'Selected Person';
-  const gen = Math.floor(Math.log2(ahnen));
-  const isMale = ahnen % 2 === 0;
-  let x = ahnen;
-  while (x > 3) x = Math.floor(x / 2);
-  const side = x === 2 ? 'Paternal' : 'Maternal';
-  if (gen === 1) return isMale ? 'Father' : 'Mother';
-  if (gen === 2) return `${side} ${isMale ? 'Grandfather' : 'Grandmother'}`;
-  if (gen === 3) return `${side} Great-${isMale ? 'Grandfather' : 'Grandmother'}`;
-  return `${side} ${gen - 2}× Great-${isMale ? 'Grandfather' : 'Grandmother'}`;
+  return 'elon_tsedaka';
 }
 
 const BRANCH_ORDER = ['tsedaka', 'ambar', 'samra', 'zimmermann', 'vladykina', 'miller', 'skalnik'];
@@ -285,13 +243,6 @@ function getBranchTheme(branch) {
   return BRANCH_THEME[branch] || BRANCH_THEME.modern;
 }
 
-function branchColors(branch, isFilled) {
-  if (!isFilled) {
-    return { fill: '#F2ECE0', stroke: '#CFC3AD', text: '#7A7063', sub: '#7A7063' };
-  }
-  return getBranchTheme(branch).fan;
-}
-
 function getDataOrigin(person, docsList) {
   if (person && person.dataOrigin) return person.dataOrigin;
   const srcs = Array.isArray(person && person.sources) ? person.sources : [];
@@ -357,8 +308,9 @@ function switchView(view) {
   });
 
   if (view === 'tree') {
-    if (treeMode === 'full') renderFullFamily();
-    else renderFanChart();
+    renderFullFamily();
+    if (ffAutoFitted) requestAnimationFrame(fitFfZoom);
+    else applyFfTransform();
   }
   if (view === 'artifacts') renderArtifacts();
   if (view === 'timeline') renderTimeline();
@@ -369,59 +321,6 @@ function switchView(view) {
   }
   if (view === 'summary') renderSummary();
   if (window.lucide) lucide.createIcons();
-}
-
-function populateFanFocusSelect() {
-  const sel = document.getElementById('fanFocusSelect');
-  if (!sel || !DB || !DB.people) return;
-  const preferredOrder = [
-    'elon_tsedaka',
-    'eyal_zimmermann',
-    'maor_zimmermann',
-    'noami_zimmermann',
-    'david_tsedaka',
-    'vered_tsedaka',
-    'assaf_zimmermann',
-    'inna_vladykina',
-    'evgeniy_vladykin',
-    'avraham_tsedaka',
-    'nira_amber',
-    'valeriy_vladykin',
-    'evelina_vladykina'
-  ];
-  const eligible = Object.values(DB.people).filter(p => p.fatherId || p.motherId);
-  const byId = new Map(eligible.map(p => [p.id, p]));
-  const ordered = [];
-  preferredOrder.forEach(id => {
-    if (byId.has(id)) {
-      ordered.push(byId.get(id));
-      byId.delete(id);
-    }
-  });
-  Array.from(byId.values())
-    .sort((a, b) => a.name.localeCompare(b.name))
-    .forEach(p => ordered.push(p));
-
-  if (!ordered.some(p => p.id === activeFocusId) && ordered.length) {
-    activeFocusId = ordered[0].id;
-  }
-  sel.innerHTML = ordered
-    .map(p => `<option value="${esc(p.id)}" ${p.id === activeFocusId ? 'selected' : ''}>${esc(p.name)}</option>`)
-    .join('');
-}
-
-function switchFanFocus(personId) {
-  if (!DB || !DB.people || !DB.people[personId]) return;
-  activeFocusId = personId;
-  fanPanX = 0;
-  fanPanY = 0;
-  fanZoom = 1;
-  const sel = document.getElementById('fanFocusSelect');
-  if (sel && sel.value !== personId) sel.value = personId;
-  renderFanChart();
-  closePersonDrawer();
-  const focusPerson = getPerson(personId);
-  showToast(`Viewing ancestor fan for ${focusPerson ? focusPerson.name : personId}`);
 }
 
 function renderHeaderBranchPills() {
@@ -449,8 +348,7 @@ function renderHeaderBranchPills() {
       activeBranchFilter = activeBranchFilter === key ? null : key;
       renderHeaderBranchPills();
       if (currentView !== 'tree') switchView('tree');
-      else if (treeMode === 'full') renderFullFamily();
-      else renderFanChart();
+      else renderFullFamily();
       if (activeBranchFilter) {
         showToast(`Highlighting ${branches[activeBranchFilter].label} branch (click again to clear)`);
       } else {
@@ -734,34 +632,6 @@ function renderFullFamily() {
   });
 }
 
-function setTreeMode(mode) {
-  treeMode = mode;
-  const fullEl = document.getElementById('fullFamilyContainer');
-  const fanEl = document.getElementById('fanContainer');
-  const fanCtrls = document.getElementById('fanControlsGroup');
-  document.querySelectorAll('.mode-pill').forEach(btn => {
-    const act = btn.dataset.mode === mode;
-    btn.classList.toggle('tab-active', act);
-    btn.classList.toggle('text-[#475569]', !act);
-  });
-  if (mode === 'full') {
-    fullEl.classList.remove('hidden');
-    fanEl.classList.add('hidden');
-    fanCtrls.classList.add('hidden');
-    fanCtrls.classList.remove('flex');
-    renderFullFamily();
-    if (ffAutoFitted) requestAnimationFrame(fitFfZoom);
-    else applyFfTransform();
-  } else {
-    fullEl.classList.add('hidden');
-    fanEl.classList.remove('hidden');
-    fanCtrls.classList.remove('hidden');
-    fanCtrls.classList.add('flex');
-    renderFanChart();
-  }
-  if (window.lucide) lucide.createIcons();
-}
-
 function clampFfPan() {
   const container = document.getElementById('fullFamilyContainer');
   const tree = document.getElementById('fullFamilyTree');
@@ -849,206 +719,6 @@ function resetFf100() {
 }
 
 // =============================================================================
-// VIEW 1B: HALF-CIRCLE FAN CHART (DYNAMICALLY COMPUTED FROM DB.people)
-// =============================================================================
-function shortenName(name) {
-  if (name.length <= 16) return name;
-  return name.slice(0, 15) + '…';
-}
-
-function renderFanChart() {
-  if (!DB) return;
-  const container = document.getElementById('fanContainer');
-  const svg = d3.select('#fanSvg');
-  const w = container.clientWidth || 960;
-  const h = container.clientHeight || 560;
-  svg.attr('viewBox', `0 0 ${w} ${h}`);
-  svg.selectAll('*').remove();
-
-  const ahnenMap = buildAhnenMap(getRootPersonId(activeFocusId), maxGen + 1);
-
-  const defs = svg.append('defs');
-  const pat = defs.append('pattern')
-    .attr('id', 'hatchPattern')
-    .attr('width', 8)
-    .attr('height', 8)
-    .attr('patternUnits', 'userSpaceOnUse')
-    .attr('patternTransform', 'rotate(45)');
-  pat.append('rect').attr('width', 8).attr('height', 8).attr('fill', '#F6F0E4');
-  pat.append('line').attr('x1', 0).attr('y1', 0).attr('x2', 0).attr('y2', 8)
-    .attr('stroke', '#DDD2BE').attr('stroke-width', 1.6);
-
-  const cx = w / 2;
-  const cy = h - 38;
-  const maxRadius = Math.min(w * 0.46, h - 76);
-
-  const scaledR = maxRadius * fanZoom;
-  const maxOffsetX = Math.max(0, scaledR - w * 0.35);
-  const maxPanDown = Math.max(0, scaledR - h * 0.65);
-  const maxPanUp = Math.max(0, h * 0.22);
-  fanPanX = Math.max(-maxOffsetX, Math.min(maxOffsetX, fanPanX));
-  fanPanY = Math.max(-maxPanUp, Math.min(maxPanDown, fanPanY));
-
-  const rootG = svg.append('g')
-    .attr('transform', `translate(${cx + fanPanX}, ${cy + fanPanY}) scale(${fanZoom})`);
-
-  const recordedCount = Object.keys(ahnenMap).length;
-  const unverifiedCount = Object.values(ahnenMap).filter(p => p.status && p.status !== 'PROVEN').length;
-  document.getElementById('treeStats').textContent =
-    `${recordedCount} ancestors on this chart · ${unverifiedCount} lead${unverifiedCount === 1 ? '' : 's'}`;
-
-  const r0 = Math.max(58, maxRadius / (maxGen + 0.65));
-  const ringStep = (maxRadius - r0) / (maxGen - 1 || 1);
-
-  const arcSelf = d3.arc()
-    .innerRadius(0)
-    .outerRadius(r0)
-    .startAngle(-Math.PI / 2)
-    .endAngle(Math.PI / 2);
-
-  const selfData = ahnenMap[1];
-  const selfBranch = selfData ? selfData.branch : 'modern';
-  const selfColors = branchColors(selfBranch, true);
-  const selfG = rootG.append('g').attr('class', 'fan-node')
-    .attr('opacity', activeBranchFilter && selfBranch !== activeBranchFilter ? 0.25 : 1)
-    .on('click', () => { if (!fanDragMoved && selfData) openPersonDrawer(selfData.id); });
-
-  selfG.append('path')
-    .attr('d', arcSelf())
-    .attr('fill', selfColors.fill)
-    .attr('stroke', selfColors.stroke)
-    .attr('stroke-width', 1.8);
-
-  if (selfData) {
-    selfG.append('text')
-      .attr('y', -r0 * 0.46)
-      .attr('text-anchor', 'middle')
-      .attr('fill', selfColors.text)
-      .attr('font-family', 'Georgia, serif')
-      .attr('font-weight', '600')
-      .attr('font-size', Math.max(12, Math.min(16, r0 * 0.2)))
-      .text(selfData.name);
-
-    const subText = [selfData.dates, (selfData.birthplace || '').split(',')[0]].filter(Boolean).join(' · ');
-    selfG.append('text')
-      .attr('y', -r0 * 0.24)
-      .attr('text-anchor', 'middle')
-      .attr('fill', '#4E6576')
-      .attr('font-size', 10.5)
-      .text(subText);
-  }
-
-  for (let gen = 1; gen < maxGen; gen++) {
-    const innerR = r0 + (gen - 1) * ringStep;
-    const outerR = innerR + ringStep - 3;
-    const count = Math.pow(2, gen);
-    const startBase = Math.pow(2, gen);
-    const span = Math.PI / count;
-
-    for (let i = 0; i < count; i++) {
-      const ahnen = startBase + i;
-      const person = ahnenMap[ahnen];
-      if (!person && !showOpenSlots) continue;
-
-      const branch = branchForAhnen(ahnen, ahnenMap);
-      const isFilled = !!person;
-      const colors = branchColors(branch, isFilled);
-
-      const startAngle = -Math.PI / 2 + i * span;
-      const endAngle = startAngle + span;
-      const midAngle = (startAngle + endAngle) / 2;
-
-      const arc = d3.arc()
-        .innerRadius(innerR + 2)
-        .outerRadius(outerR)
-        .startAngle(startAngle + 0.008)
-        .endAngle(endAngle - 0.008)
-        .cornerRadius(4);
-
-      const g = rootG.append('g')
-        .attr('class', 'fan-node')
-        .attr('opacity', activeBranchFilter && branch !== activeBranchFilter ? 0.22 : 1)
-        .on('click', () => {
-          if (fanDragMoved) return;
-          if (person) openPersonDrawer(person.id);
-          else openEmptySlotDrawer(ahnen, ahnenMap);
-        });
-
-      g.append('path')
-        .attr('d', arc())
-        .attr('class', isFilled ? '' : 'hatched-slot')
-        .attr('fill', isFilled ? colors.fill : 'url(#hatchPattern)')
-        .attr('stroke', colors.stroke)
-        .attr('stroke-width', isFilled ? 1.4 : 1)
-        .attr('stroke-dasharray', (!isFilled || (person && person.status === 'HYPOTHESIS')) ? '4 3' : null);
-
-      const midR = (innerR + outerR) / 2;
-      const labelX = Math.sin(midAngle) * midR;
-      const labelY = -Math.cos(midAngle) * midR;
-
-      let rotDeg = (midAngle * 180) / Math.PI;
-      if (gen >= 3) {
-        rotDeg = midAngle < 0 ? rotDeg + 90 : rotDeg - 90;
-      } else {
-        rotDeg = rotDeg * 0.45;
-      }
-
-      if (isFilled) {
-        g.append('text')
-          .attr('transform', `translate(${labelX}, ${labelY}) rotate(${rotDeg})`)
-          .attr('text-anchor', 'middle')
-          .attr('dominant-baseline', 'middle')
-          .attr('fill', colors.text)
-          .attr('font-family', 'Georgia, serif')
-          .attr('font-weight', '600')
-          .attr('font-size', gen === 1 ? 14 : (gen === 2 ? 11.5 : 9.5))
-          .text(gen >= 3 ? shortenName(person.name) : person.name);
-
-        if (gen === 1) {
-          g.append('text')
-            .attr('transform', `translate(${labelX}, ${labelY + 15}) rotate(${rotDeg})`)
-            .attr('text-anchor', 'middle')
-            .attr('fill', colors.sub || colors.text)
-            .attr('font-size', 10)
-            .text((person.birthplace || '').slice(0, 28));
-        }
-      } else if (gen <= 3) {
-        g.append('text')
-          .attr('transform', `translate(${labelX}, ${labelY}) rotate(${rotDeg})`)
-          .attr('text-anchor', 'middle')
-          .attr('dominant-baseline', 'middle')
-          .attr('fill', '#8A8072')
-          .attr('font-size', gen === 2 ? 10 : 8.5)
-          .text(gen === 2 ? 'Open Grandparent' : 'Open Slot');
-      }
-    }
-  }
-
-  const fatherP = ahnenMap[2];
-  const motherP = ahnenMap[3];
-  const leftSideLabel = fatherP ? `PATERNAL · ${fatherP.name.toUpperCase()}` : 'PATERNAL LINE';
-  const rightSideLabel = motherP ? `MATERNAL · ${motherP.name.toUpperCase()}` : 'MATERNAL LINE';
-
-  rootG.append('text')
-    .attr('x', -maxRadius * 0.62)
-    .attr('y', 22)
-    .attr('text-anchor', 'middle')
-    .attr('fill', fatherP ? getBranchTheme(fatherP.branch).color : '#665E54')
-    .attr('font-size', 10.5)
-    .attr('letter-spacing', '0.1em')
-    .text(leftSideLabel);
-
-  rootG.append('text')
-    .attr('x', maxRadius * 0.62)
-    .attr('y', 22)
-    .attr('text-anchor', 'middle')
-    .attr('fill', motherP ? getBranchTheme(motherP.branch).color : '#665E54')
-    .attr('font-size', 10.5)
-    .attr('letter-spacing', '0.1em')
-    .text(rightSideLabel);
-}
-
-// =============================================================================
 // UNIFIED PERSON DRAWER (WORKS FOR ALL PEOPLE IN DB.people)
 // =============================================================================
 function subNodeBtn(node) {
@@ -1129,29 +799,6 @@ function closePersonDrawer() {
   overlay.classList.add('opacity-0');
   drawer.classList.add('translate-x-full');
   setTimeout(() => overlay.classList.add('hidden'), 180);
-}
-
-function openEmptySlotDrawer(ahnen, ahnenMap) {
-  const childAhnen = Math.floor(ahnen / 2);
-  const child = ahnenMap[childAhnen];
-  const fieldName = ahnen % 2 === 0 ? 'fatherId' : 'motherId';
-  document.getElementById('personDrawerContent').innerHTML = `
-    <div class="flex items-start justify-between gap-3 mb-5">
-      <div>
-        <span class="inline-block text-[10px] uppercase tracking-[0.12em] px-2 py-0.5 rounded-full border border-[#D9CEBA] bg-[#FAF6EE] text-[#665E54] font-semibold mb-1">${esc(relationLabel(ahnen))}</span>
-        <h2 class="font-serif-archival text-2xl font-semibold text-[#231F1B]">Open Research Slot</h2>
-      </div>
-      <button id="closeDrawerBtn" type="button" class="w-8 h-8 rounded-full hover:bg-[#ECE4D4] flex items-center justify-center cursor-pointer">
-        <i data-lucide="x" class="w-4 h-4"></i>
-      </button>
-    </div>
-    <div class="p-4 rounded-xl bg-[#FAF6EE] border border-[#E6DCCA] text-sm text-[#665E54] leading-relaxed space-y-2">
-      <p>No record has been added for this ancestor yet.</p>
-      ${child ? `<p class="text-xs">To add them to <code class="px-1 py-0.5 rounded bg-[#ECE4D4] text-[#231F1B]">data/family-db.json</code>, create a new entry under <code class="px-1 py-0.5 rounded bg-[#ECE4D4] text-[#231F1B]">people</code> and set <code class="px-1 py-0.5 rounded bg-[#ECE4D4] text-[#231F1B]">"${fieldName}"</code> on <strong>${esc(child.name)}</strong> (<code class="px-1 py-0.5 rounded bg-[#ECE4D4] text-[#231F1B]">${esc(child.id)}</code>).</p>` : ''}
-    </div>`;
-  document.getElementById('closeDrawerBtn').addEventListener('click', closePersonDrawer);
-  showDrawerShell();
-  if (window.lucide) lucide.createIcons();
 }
 
 function openPersonDrawer(personId, tab = 'story') {
@@ -2120,15 +1767,6 @@ function bindUiEvents() {
     btn.addEventListener('click', () => switchView(btn.dataset.view));
   });
 
-  document.querySelectorAll('.mode-pill').forEach(btn => {
-    btn.addEventListener('click', () => setTreeMode(btn.dataset.mode));
-  });
-
-  const fanFocusSelect = document.getElementById('fanFocusSelect');
-  if (fanFocusSelect) {
-    fanFocusSelect.addEventListener('change', e => switchFanFocus(e.target.value));
-  }
-
   document.getElementById('ffZoomOutBtn').addEventListener('click', () => zoomFfAt(ffZoom - 0.12));
   document.getElementById('ffZoomInBtn').addEventListener('click', () => zoomFfAt(ffZoom + 0.12));
   document.getElementById('ffZoomFitBtn').addEventListener('click', fitFfZoom);
@@ -2183,67 +1821,6 @@ function bindUiEvents() {
       ffAutoFitted = false;
       applyFfTransform();
     }
-  }, { passive: false });
-
-  document.getElementById('genSelect').addEventListener('change', e => {
-    maxGen = parseInt(e.target.value, 10);
-    renderFanChart();
-  });
-  document.getElementById('toggleOpenSlots').addEventListener('change', e => {
-    showOpenSlots = e.target.checked;
-    renderFanChart();
-  });
-  document.getElementById('zoomInBtn').addEventListener('click', () => {
-    fanZoom = Math.min(2.6, +(fanZoom * 1.2).toFixed(2));
-    renderFanChart();
-  });
-  document.getElementById('zoomOutBtn').addEventListener('click', () => {
-    fanZoom = Math.max(0.65, +(fanZoom / 1.2).toFixed(2));
-    renderFanChart();
-  });
-  document.getElementById('zoomResetBtn').addEventListener('click', () => {
-    fanZoom = 1; fanPanX = 0; fanPanY = 0;
-    renderFanChart();
-  });
-
-  const fanContainer = document.getElementById('fanContainer');
-  fanContainer.addEventListener('pointerdown', e => {
-    if (e.button !== 0 || e.target.closest('button')) return;
-    isDragging = true;
-    fanDragMoved = false;
-    fanOriginX = e.clientX;
-    fanOriginY = e.clientY;
-    dragStartX = e.clientX - fanPanX;
-    dragStartY = e.clientY - fanPanY;
-  });
-  window.addEventListener('pointermove', e => {
-    if (!isDragging) return;
-    if (!fanDragMoved && Math.hypot(e.clientX - fanOriginX, e.clientY - fanOriginY) > 5) {
-      fanDragMoved = true;
-    }
-    if (fanDragMoved) {
-      fanPanX = e.clientX - dragStartX;
-      fanPanY = e.clientY - dragStartY;
-      renderFanChart();
-    }
-  });
-  window.addEventListener('pointerup', () => {
-    if (!isDragging) return;
-    isDragging = false;
-    if (fanDragMoved) {
-      setTimeout(() => { fanDragMoved = false; }, 0);
-    }
-  });
-  fanContainer.addEventListener('wheel', e => {
-    e.preventDefault();
-    if (e.ctrlKey || e.metaKey) {
-      const factor = e.deltaY < 0 ? 1.08 : 0.92;
-      fanZoom = Math.max(0.65, Math.min(2.6, +(fanZoom * factor).toFixed(2)));
-    } else {
-      fanPanX -= e.deltaX;
-      fanPanY -= e.deltaY;
-    }
-    renderFanChart();
   }, { passive: false });
 
   document.getElementById('personOverlay').addEventListener('click', closePersonDrawer);
@@ -2339,8 +1916,7 @@ function bindUiEvents() {
   });
 
   window.addEventListener('resize', () => {
-    if (currentView === 'tree' && treeMode === 'full' && ffAutoFitted) fitFfZoom();
-    if (currentView === 'tree' && treeMode === 'fan') renderFanChart();
+    if (currentView === 'tree' && ffAutoFitted) fitFfZoom();
     if (currentView === 'places') renderMap();
   });
 
@@ -2362,8 +1938,7 @@ function initWithDb(data) {
   document.getElementById('appMain').classList.remove('hidden');
 
   renderChromeFromDb();
-  populateFanFocusSelect();
-  setTreeMode('full');
+  renderFullFamily();
   requestAnimationFrame(fitFfZoom);
   if (window.lucide) lucide.createIcons();
 }

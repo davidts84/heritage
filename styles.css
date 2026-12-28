@@ -111,19 +111,6 @@ html, body {
   background-color: #B4C0CE !important;
 }
 
-.hatched-slot {
-  fill: url(#hatchPattern);
-}
-
-.fan-node {
-  cursor: pointer;
-  transition: opacity 0.18s ease, filter 0.18s ease;
-}
-
-.fan-node:hover {
-  filter: brightness(0.96);
-}
-
 .tab-active {
   background: linear-gradient(135deg, #ECC98C 0%, #D9A760 100%);
   color: #1E242B !important;
