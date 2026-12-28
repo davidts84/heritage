@@ -1333,8 +1333,10 @@
       "status": "PROVEN",
       "fatherId": "yacov_amber",
       "motherId": "sultana_amber",
-      "spouseIds": [],
-      "story": "Sister of Nira (Ira) Amber; daughter of Yacov Amber and Sultana Amber, who came from Hai, Iraq and settled in Ashkelon, Israel.",
+      "spouseIds": [
+        "jackie_suad"
+      ],
+      "story": "Daughter of Yacov Amber and Sultana Amber (née Samra), who came from Hai, Iraq and settled in Ashkelon, Israel, and sister of Nira (Ira), Eliyahu, Zamir, Ovadya, and David. Married Jackie (deceased), with whom she has three children: Yochai, Sivan, and Keren. She also has a son, Zeev Rosinek, from another marriage.",
       "sources": [
         "User-provided family details"
       ],
@@ -2558,6 +2560,114 @@
         "User-provided family details"
       ],
       "notes": "Confirm birth date, mother’s name, residence, and family details.",
+      "docs": []
+    },
+    "jackie_suad": {
+      "id": "jackie_suad",
+      "name": "Jackie",
+      "surname": "",
+      "relation": "Ambar Line · Husband of Ornat (Suad)",
+      "branch": "ambar",
+      "dates": "Deceased",
+      "birthplace": "",
+      "residence": "Israel (probable)",
+      "status": "PROVEN",
+      "dataOrigin": "User-Provided",
+      "fatherId": null,
+      "motherId": null,
+      "spouseIds": [
+        "suad_amber"
+      ],
+      "story": "Husband of Ornat (Suad) Amber (deceased); father of Yochai, Sivan, and Keren.",
+      "sources": [
+        "User-provided family details"
+      ],
+      "notes": "Confirm surname and birth/death dates.",
+      "docs": []
+    },
+    "yochai_suad": {
+      "id": "yochai_suad",
+      "name": "Yochai",
+      "surname": "",
+      "relation": "Ambar Line · Child of Jackie & Ornat",
+      "branch": "ambar",
+      "dates": "Living",
+      "birthplace": "Israel (probable)",
+      "residence": "",
+      "status": "PROVEN",
+      "dataOrigin": "User-Provided",
+      "fatherId": "jackie_suad",
+      "motherId": "suad_amber",
+      "spouseIds": [],
+      "story": "Child of Jackie and Ornat (Suad) Amber; sibling of Sivan and Keren, and half-sibling of Zeev Rosinek.",
+      "sources": [
+        "User-provided family details"
+      ],
+      "notes": "Confirm surname, birth date, and family details.",
+      "docs": []
+    },
+    "sivan_suad": {
+      "id": "sivan_suad",
+      "name": "Sivan",
+      "surname": "",
+      "relation": "Ambar Line · Child of Jackie & Ornat",
+      "branch": "ambar",
+      "dates": "Living",
+      "birthplace": "Israel (probable)",
+      "residence": "",
+      "status": "PROVEN",
+      "dataOrigin": "User-Provided",
+      "fatherId": "jackie_suad",
+      "motherId": "suad_amber",
+      "spouseIds": [],
+      "story": "Child of Jackie and Ornat (Suad) Amber; sibling of Yochai and Keren, and half-sibling of Zeev Rosinek.",
+      "sources": [
+        "User-provided family details"
+      ],
+      "notes": "Confirm surname, birth date, and family details.",
+      "docs": []
+    },
+    "keren_suad": {
+      "id": "keren_suad",
+      "name": "Keren",
+      "surname": "",
+      "relation": "Ambar Line · Child of Jackie & Ornat",
+      "branch": "ambar",
+      "dates": "Living",
+      "birthplace": "Israel (probable)",
+      "residence": "",
+      "status": "PROVEN",
+      "dataOrigin": "User-Provided",
+      "fatherId": "jackie_suad",
+      "motherId": "suad_amber",
+      "spouseIds": [],
+      "story": "Child of Jackie and Ornat (Suad) Amber; sibling of Yochai and Sivan, and half-sibling of Zeev Rosinek.",
+      "sources": [
+        "User-provided family details"
+      ],
+      "notes": "Confirm surname, birth date, and family details.",
+      "docs": []
+    },
+    "zeev_rosinek": {
+      "id": "zeev_rosinek",
+      "name": "Zeev Rosinek",
+      "surname": "Rosinek",
+      "relation": "Ambar Line · Son of Ornat (Suad)",
+      "branch": "ambar",
+      "dates": "Living",
+      "birthplace": "Israel (probable)",
+      "residence": "",
+      "status": "PROVEN",
+      "dataOrigin": "User-Provided",
+      "fatherId": null,
+      "motherId": "suad_amber",
+      "spouseIds": [],
+      "childNote": "Son (other marriage)",
+      "story": "Son of Ornat (Suad) Amber from another marriage; half-brother of Yochai, Sivan, and Keren.",
+      "sources": [
+        "User-provided family details"
+      ],
+      "notes": "Public lead awaiting family confirmation: CPA Zeev Rosinek, partner at Troyaner, Gelber, Aloni & Co. (Israel).",
       "docs": []
     }
   },
