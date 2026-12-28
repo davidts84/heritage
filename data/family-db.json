@@ -1323,8 +1323,8 @@
     },
     "suad_amber": {
       "id": "suad_amber",
-      "name": "Ornat (Suad) Amber",
-      "surname": "Amber",
+      "name": "Ornat (Suad) Hackam (Amber)",
+      "surname": "Hackam",
       "relation": "Ambar Line · Daughter of Yacov & Sultana",
       "branch": "ambar",
       "dates": "Dates pending",
@@ -1336,7 +1336,7 @@
       "spouseIds": [
         "jackie_suad"
       ],
-      "story": "Daughter of Yacov Amber and Sultana Amber (née Samra), who came from Hai, Iraq and settled in Ashkelon, Israel, and sister of Nira (Ira), Eliyahu, Zamir, Ovadya, and David. Married Jackie (deceased), with whom she has three children: Yochai, Sivan, and Keren. She also has a son, Zeev Rosinek, from another marriage.",
+      "story": "Daughter of Yacov Amber and Sultana Amber (née Samra), who came from Hai, Iraq and settled in Ashkelon, Israel, and sister of Nira (Ira), Eliyahu, Zamir, Ovadya, and David. Married Jackie Hackam (deceased), with whom she has three children: Yochai, Sivan, and Keren Hackam. She also has a son, Zeev Rosinek, from another marriage.",
       "sources": [
         "User-provided family details"
       ],
@@ -2564,8 +2564,8 @@
     },
     "jackie_suad": {
       "id": "jackie_suad",
-      "name": "Jackie",
-      "surname": "",
+      "name": "Jackie Hackam",
+      "surname": "Hackam",
       "relation": "Ambar Line · Husband of Ornat (Suad)",
       "branch": "ambar",
       "dates": "Deceased",
@@ -2578,18 +2578,18 @@
       "spouseIds": [
         "suad_amber"
       ],
-      "story": "Husband of Ornat (Suad) Amber (deceased); father of Yochai, Sivan, and Keren.",
+      "story": "Husband of Ornat (Suad) Hackam (née Amber), deceased; father of Yochai, Sivan, and Keren Hackam.",
       "sources": [
         "User-provided family details"
       ],
-      "notes": "Confirm surname and birth/death dates.",
+      "notes": "Confirm birth/death dates.",
       "docs": []
     },
     "yochai_suad": {
       "id": "yochai_suad",
-      "name": "Yochai",
-      "surname": "",
-      "relation": "Ambar Line · Child of Jackie & Ornat",
+      "name": "Yochai Hackam",
+      "surname": "Hackam",
+      "relation": "Ambar Line · Child of Jackie & Ornat Hackam",
       "branch": "ambar",
       "dates": "Living",
       "birthplace": "Israel (probable)",
@@ -2599,18 +2599,18 @@
       "fatherId": "jackie_suad",
       "motherId": "suad_amber",
       "spouseIds": [],
-      "story": "Child of Jackie and Ornat (Suad) Amber; sibling of Sivan and Keren, and half-sibling of Zeev Rosinek.",
+      "story": "Child of Jackie Hackam and Ornat (Suad) Hackam (née Amber); sibling of Sivan and Keren Hackam, and half-sibling of Zeev Rosinek.",
       "sources": [
         "User-provided family details"
       ],
-      "notes": "Confirm surname, birth date, and family details.",
+      "notes": "Confirm birth date and family details.",
       "docs": []
     },
     "sivan_suad": {
       "id": "sivan_suad",
-      "name": "Sivan",
-      "surname": "",
-      "relation": "Ambar Line · Child of Jackie & Ornat",
+      "name": "Sivan Hackam",
+      "surname": "Hackam",
+      "relation": "Ambar Line · Child of Jackie & Ornat Hackam",
       "branch": "ambar",
       "dates": "Living",
       "birthplace": "Israel (probable)",
@@ -2620,18 +2620,18 @@
       "fatherId": "jackie_suad",
       "motherId": "suad_amber",
       "spouseIds": [],
-      "story": "Child of Jackie and Ornat (Suad) Amber; sibling of Yochai and Keren, and half-sibling of Zeev Rosinek.",
+      "story": "Child of Jackie Hackam and Ornat (Suad) Hackam (née Amber); sibling of Yochai and Keren Hackam, and half-sibling of Zeev Rosinek.",
       "sources": [
         "User-provided family details"
       ],
-      "notes": "Confirm surname, birth date, and family details.",
+      "notes": "Confirm birth date and family details.",
       "docs": []
     },
     "keren_suad": {
       "id": "keren_suad",
-      "name": "Keren",
-      "surname": "",
-      "relation": "Ambar Line · Child of Jackie & Ornat",
+      "name": "Keren Hackam",
+      "surname": "Hackam",
+      "relation": "Ambar Line · Child of Jackie & Ornat Hackam",
       "branch": "ambar",
       "dates": "Living",
       "birthplace": "Israel (probable)",
@@ -2641,11 +2641,11 @@
       "fatherId": "jackie_suad",
       "motherId": "suad_amber",
       "spouseIds": [],
-      "story": "Child of Jackie and Ornat (Suad) Amber; sibling of Yochai and Sivan, and half-sibling of Zeev Rosinek.",
+      "story": "Child of Jackie Hackam and Ornat (Suad) Hackam (née Amber); sibling of Yochai and Sivan Hackam, and half-sibling of Zeev Rosinek.",
       "sources": [
         "User-provided family details"
       ],
-      "notes": "Confirm surname, birth date, and family details.",
+      "notes": "Confirm birth date and family details.",
       "docs": []
     },
     "zeev_rosinek": {
@@ -2663,7 +2663,7 @@
       "motherId": "suad_amber",
       "spouseIds": [],
       "childNote": "Son (other marriage)",
-      "story": "Son of Ornat (Suad) Amber from another marriage; half-brother of Yochai, Sivan, and Keren.",
+      "story": "Son of Ornat (Suad) Hackam (née Amber) from another marriage; half-brother of Yochai, Sivan, and Keren Hackam.",
       "sources": [
         "User-provided family details"
       ],
