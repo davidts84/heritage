@@ -1341,12 +1341,12 @@
       "fatherId": "boris_miller",
       "motherId": "anna_miller",
       "spouseIds": [],
-      "story": "Middle child (daughter) of Boris (Buzi) Miller and Anna Abramovna Miller; sister of Mark Borisovich Miller and Izrail Miller. Taught Russian language and literature and was noted in the 2013 interview for annotating classic volumes of Pushkin and Dostoevsky. Mother of two sons: **Alexander Shomron** and **Michael Shomron**.",
+      "story": "Middle child (daughter) of Boris (Buzi) Miller and Anna Abramovna Miller; sister of Mark Borisovich Miller and Izrail Miller. Taught Russian language and literature and was noted in the 2013 interview for annotating classic volumes of Pushkin and Dostoevsky. Mother of two sons: **Alexander Shomron** and **Michael Shomron** (originally surnamed **Strashnoi** before changing the surname to Shomron).",
       "sources": [
         "Birobidzhaner Shtern (Apr 16, 2013 interview)",
         "User-provided family details"
       ],
-      "notes": "Documented in the April 16, 2013 Birobidzhaner Shtern interview. Sons: Alexander Shomron and Michael Shomron (user-provided).",
+      "notes": "Documented in the April 16, 2013 Birobidzhaner Shtern interview. Sons: Alexander Shomron and Michael Shomron (original surname: Strashnoi, later changed to Shomron; user-provided).",
       "docs": [
         {
           "title": "Birobidzhaner Shtern (Apr 16, 2013) — «Жизнь на полном ходу»",
@@ -1371,11 +1371,11 @@
       "fatherId": null,
       "motherId": "sofya_miller",
       "spouseIds": [],
-      "story": "Son of Sofya Miller; brother of Michael Shomron and grandson of Soviet Yiddish writer Boris (Buzi) Miller and Anna Abramovna Miller.",
+      "story": "Son of Sofya Miller; brother of Michael Shomron and grandson of Soviet Yiddish writer Boris (Buzi) Miller and Anna Abramovna Miller. Originally carried the surname **Strashnoi**, later changed to **Shomron**.",
       "sources": [
         "User-provided family details"
       ],
-      "notes": "User-provided family detail. Add birth year, father’s name, and current residence when known.",
+      "notes": "Original surname: Strashnoi (changed to Shomron). User-provided family detail. Add birth year, father’s name, and current residence when known.",
       "docs": []
     },
     "michael_shomron": {
@@ -1392,11 +1392,11 @@
       "fatherId": null,
       "motherId": "sofya_miller",
       "spouseIds": [],
-      "story": "Son of Sofya Miller; brother of Alexander Shomron and grandson of Soviet Yiddish writer Boris (Buzi) Miller and Anna Abramovna Miller.",
+      "story": "Son of Sofya Miller; brother of Alexander Shomron and grandson of Soviet Yiddish writer Boris (Buzi) Miller and Anna Abramovna Miller. Originally carried the surname **Strashnoi**, later changed to **Shomron**.",
       "sources": [
         "User-provided family details"
       ],
-      "notes": "User-provided family detail. Add birth year, father’s name, and current residence when known.",
+      "notes": "Original surname: Strashnoi (changed to Shomron). User-provided family detail. Add birth year, father’s name, and current residence when known.",
       "docs": []
     },
     "izrail_miller": {
