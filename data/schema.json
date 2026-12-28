@@ -72,6 +72,7 @@
           "dates": { "type": "string" },
           "birthplace": { "type": "string" },
           "residence": { "type": "string" },
+          "photo": { "type": "string" },
           "status": { "type": "string", "enum": ["PROVEN", "PROBABLE", "HYPOTHESIS"] },
           "dataOrigin": { "type": "string" },
           "fatherId": { "type": ["string", "null"] },
@@ -108,6 +109,7 @@
                 "type": { "type": "string" },
                 "status": { "type": "string" },
                 "url": { "type": "string" },
+                "image": { "type": "string" },
                 "note": { "type": "string" },
                 "snapshotId": { "type": "string" }
               }
@@ -130,6 +132,7 @@
           "records": { "type": "string" },
           "language": { "type": "string" },
           "url": { "type": "string" },
+          "image": { "type": "string" },
           "summary": { "type": "string" },
           "keyFacts": { "type": "array", "items": { "type": "string" } },
           "nextStep": { "type": "string" }

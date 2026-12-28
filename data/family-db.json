@@ -88,25 +88,25 @@
       "surname": "Tsedaka",
       "relation": "Self",
       "branch": "modern",
-      "dates": "b. Mar 1984",
+      "dates": "b. Mar 19, 1984",
       "birthplace": "Haifa, Israel",
       "residence": "Odessa, Florida, United States",
       "status": "PROVEN",
       "fatherId": "avraham_tsedaka",
       "motherId": "nira_amber",
       "spouseIds": ["inna_vladykina"],
-      "story": "Born in Haifa, Israel in March 1984. Married to Inna (Inessa) Vladykina and father of Elon Mark Tsedaka. Lives with his family in Odessa, Florida.",
+      "story": "Born March 19, 1984 in Haifa, Israel, to Avraham (Nisim) Tsedaka and Nira (Ira) Amber, and named after his paternal grandfather, **David Tsedaka** (born in Turkey, with Sephardic roots from Spain). Raised in Israel alongside his older sister, Vered Tsedaka.\n\nA real estate and technology entrepreneur, real estate investor, and IT and marketing professional, David spent 18 months living in Bangkok, Thailand—where he married Inna (née Vladykina) in January 2017—before relocating to the United States in February 2017. He lives with Inna and their son, Elon Mark Tsedaka, in Odessa, Florida.",
       "sources": [
         "User-provided family details",
         "Profile record"
       ],
-      "notes": "Sister: Vered Tsedaka. Spouse: Inna (Inessa) Vladykina. Son: Elon Mark Tsedaka. Residence: Odessa, Florida.",
+      "notes": "Born Mar 19, 1984 in Haifa, Israel; named after paternal grandfather David Tsedaka. Career: entrepreneur, real estate investor, IT & marketing. Lived in Israel, then 18 months in Bangkok, Thailand, before moving to the United States in February 2017. Sister: Vered Tsedaka. Spouse: Inna (Inessa) Vladykina. Son: Elon Mark Tsedaka.",
       "docs": [
         {
           "title": "Immediate Family & Birth Details",
           "type": "Family Record",
           "status": "User-Provided",
-          "note": "Born March 1984 in Haifa, Israel. Sister: Vered Tsedaka (b. Jun 7, 1977, Israel), m. Assaf Zimmermann (b. Israel); children Eyal, Maor, Noami (born & live in London, UK). Lives in the United States (Odessa, FL) with wife Inna (Inessa Vladykina / Vladykin, b. Apr 15, 1986, Russian Federation) and son Elon Mark Tsedaka (b. Jun 20, 2022, United States)."
+          "note": "Born March 19, 1984 in Haifa, Israel; named after paternal grandfather David Tsedaka. Lived in Israel, spent 18 months in Bangkok, Thailand, and moved to the United States in February 2017. Sister: Vered Tsedaka (b. Jun 7, 1977, Israel), m. Assaf Zimmermann (b. Israel); children Eyal, Maor, Noami (born & live in London, UK). Lives in Odessa, FL with wife Inna (Inessa Vladykina / Vladykin, b. Apr 15, 1986, Russian Federation) and son Elon Mark Tsedaka (b. Jun 20, 2022, Trinity, FL)."
         },
         {
           "title": "Sephardim.com Namelist — Tsedaka(31/4/14)",
@@ -127,28 +127,37 @@
     },
     "avraham_tsedaka": {
       "id": "avraham_tsedaka",
-      "name": "Avraham (Nisim) Tsedaka",
+      "name": "Avraham (Avi / Nisim) Tsedaka",
       "surname": "Tsedaka",
       "relation": "Father",
       "branch": "tsedaka",
       "dates": "b. Dec 17, 1949",
       "birthplace": "Israel",
       "residence": "Haifa, Israel",
+      "photo": "./assets/photos/avraham_tsedaka_1978_portrait.jpg",
       "status": "PROVEN",
       "fatherId": "david_tsedaka_sr",
       "motherId": "hava_tsedaka",
       "spouseIds": ["nira_amber"],
-      "story": "Born in Israel on December 17, 1949. Son of David Tsedaka and Hava (Fanny) Tsedaka. Married to Nira (Ira) Amber; father of David Tsedaka and Vered Tsedaka.",
+      "story": "Born in Israel on December 17, 1949—shortly after his parents, David Tsedaka and Hava (Fanny) Tsedaka, immigrated from Turkey during the 1949 aliyah wave, making him the first Israeli-born child in the family after his older sisters Matilda (Mazal, b. 1937) and Suzana/Shoshana (b. 1939). Known as **Avi** (full Hebrew name Avraham Nisim Tsedaka).\n\nAn **electrical engineer**, he graduated from the **Technion – Israel Institute of Technology** Faculty of Electrical Engineering in **1978** (*מחזור נ' תשל\"ח*, 50th graduating class; pictured bottom-right as *א. צדקה*) and worked for **Rafael** (Rafael Advanced Defense Systems) in northern Israel. Settled in Haifa with his wife, **Nira (Ira) Amber**; father of Vered Zimmermann (née Tsedaka) and David Tsedaka.",
       "sources": [
-        "User-provided family details"
+        "User-provided family details",
+        "Technion Faculty of Electrical Engineering — Class of 1978 (מחזור נ' תשל\"ח) Graduation Photo"
       ],
-      "notes": "Born in Israel — exclude Turkish records for Avraham (Nisim) himself. Siblings: Matilda (Mazal, b. 1937), Suzana → Shoshana (b. 1939).",
+      "notes": "Born in Israel (Dec 17, 1949) — exclude Turkish records for Avraham himself. Electrical engineer, Technion Faculty of Electrical Engineering Class of 1978 (מחזור נ' תשל\"ח, bottom-right portrait labeled א. צדקה), worked for Rafael. Siblings: Matilda (Mazal, b. 1937), Suzana → Shoshana (b. 1939). Open questions: exact birth city/hospital and marriage year.",
       "docs": [
+        {
+          "title": "Technion Electrical Engineering — Class of 1978 Graduation Photo (א. צדקה)",
+          "type": "Archival Photograph",
+          "status": "Archived Photo",
+          "image": "./assets/photos/technion_ee_1978_class_photo.jpg",
+          "note": "Official Technion Faculty of Electrical Engineering Class of 1978 (מחזור נ' תשל\"ח, 50th graduating class) composite photograph. Avraham Tsedaka (א. צדקה) appears in the bottom row, far right corner."
+        },
         {
           "title": "Birth Record Note (December 17, 1949, Israel)",
           "type": "Family Record",
           "status": "User-Provided",
-          "note": "Born in Israel on December 17, 1949 (12/17/1949). Turkish records are excluded for Avraham (Nisim) himself."
+          "note": "Born in Israel on December 17, 1949 (12/17/1949). Turkish records are excluded for Avraham himself."
         }
       ]
     },
@@ -547,28 +556,28 @@
     },
     "inna_vladykina": {
       "id": "inna_vladykina",
-      "name": "Inna (Inessa) Vladykina",
-      "surname": "Vladykina",
+      "name": "Inna Tsedaka",
+      "surname": "Tsedaka",
       "relation": "Wife",
       "branch": "vladykina",
       "dates": "b. Apr 15, 1986",
-      "birthplace": "Russian Federation",
-      "residence": "United States (Odessa, Florida)",
+      "birthplace": "Khabarovsk, Russian Federation",
+      "residence": "Odessa, Florida, United States",
       "status": "PROVEN",
       "fatherId": "valeriy_vladykin",
       "motherId": "evelina_vladykina",
       "spouseIds": ["david_tsedaka"],
-      "story": "Born April 15, 1986 in the Russian Federation. Daughter of Valeriy Vladykin and Evelina Vladykina; sister of Evgeniy Vladykin. Married to David Tsedaka and mother of Elon Mark Tsedaka. Lives with her family in Odessa, Florida.",
+      "story": "Born **Inessa Vladykina** on April 15, 1986 in Khabarovsk in Russia’s Far East, daughter of Valeriy Vladykin and Evelina Vladykina (née Miller) and older sister of Evgeniy Vladykin. She grew up in Khabarovsk before immigrating to Israel at age 15 (around 2001), settling in the **Krayot** area near Haifa.\n\nShe married David Tsedaka in **Bangkok, Thailand in January 2017**, and moved with him to the United States in February 2017. They live in Odessa, Florida with their son, Elon Mark Tsedaka (whose middle name honors her maternal grandfather, Mark Borisovich Miller).",
       "sources": [
         "User-provided family details"
       ],
-      "notes": "Alternate surname spelling: Vladykin. Parents: Valeriy Vladykin (b. 08/18/1959) & Evelina Vladykina (b. 08/17/1964). Brother: Evgeniy Vladykin (b. 12/10/1996). Next step: add city/region in the Russian Federation and grandparents’ names.",
+      "notes": "Maiden name: Inessa Vladykina (alternate transliteration: Vladykin). Born Apr 15, 1986 in Khabarovsk, Russia; moved to Israel (Krayot) at age 15. Married David Tsedaka in Bangkok, Thailand in January 2017; relocated to the US in February 2017. Parents: Valeriy Vladykin (b. 08/18/1959) & Evelina Vladykina (b. 08/17/1964). Brother: Evgeniy Vladykin (b. 12/10/1996).",
       "docs": [
         {
           "title": "Immediate Family & Birth Details",
           "type": "Family Record",
           "status": "User-Provided",
-          "note": "Born April 15, 1986 (04/15/1986) in the Russian Federation. Parents: Valeriy Vladykin (b. Aug 18, 1959) and Evelina Vladykina née Miller (b. Aug 17, 1964). Brother: Evgeniy Vladykin (b. Dec 10, 1996). Lives in the United States (Odessa, FL) with husband David Tsedaka and son Elon Mark Tsedaka."
+          "note": "Born Inessa Vladykina on April 15, 1986 in Khabarovsk, Russian Federation. Moved to Israel (Krayot) at age 15. Married David Tsedaka in Bangkok, Thailand in January 2017. Parents: Valeriy Vladykin (b. Aug 18, 1959) and Evelina Vladykina née Miller (b. Aug 17, 1964). Brother: Evgeniy Vladykin (b. Dec 10, 1996). Lives in Odessa, FL with husband David Tsedaka and son Elon Mark Tsedaka."
         }
       ]
     },
@@ -978,46 +987,56 @@
       "relation": "Son",
       "branch": "modern",
       "dates": "b. Jun 20, 2022",
-      "birthplace": "United States",
-      "residence": "United States (Odessa, Florida)",
+      "birthplace": "Trinity, Florida, United States",
+      "residence": "Odessa, Florida, United States",
       "status": "PROVEN",
       "dataOrigin": "User-Provided",
       "fatherId": "david_tsedaka",
       "motherId": "inna_vladykina",
       "spouseIds": [],
-      "story": "Born June 20, 2022 in the United States. Son of David Tsedaka and Inna (Inessa) Vladykina. Lives with his parents in Odessa, Florida.",
+      "story": "Born June 20, 2022 in Trinity, Florida, United States. Son of David Tsedaka and Inna (Inessa) Vladykina, uniting the Sephardic Turkish-Israeli (Tsedaka), Iraqi-Israeli (Amber/Samra), and Siberian/Birobidzhan (Vladykin/Miller/Skalnik) branches of the family. His middle name, **Mark**, honors his maternal great-grandfather, **Mark Borisovich Miller**. Lives with his parents in Odessa, Florida.",
       "sources": [
         "User-provided family details"
       ],
-      "notes": "Lives in the United States with parents David Tsedaka and Inessa Vladykina.",
+      "notes": "Born in Trinity, FL. Middle name Mark honors maternal great-grandfather Mark Borisovich Miller. Lives in Odessa, Florida with parents David Tsedaka and Inessa Vladykina.",
       "docs": [
         {
           "title": "Immediate Family & Birth Details",
           "type": "Family Record",
           "status": "User-Provided",
-          "note": "Born June 20, 2022 (06/20/2022) in the United States. Son of David Tsedaka and Inna (Inessa Vladykina / Vladykin). Lives in the United States (Odessa, FL)."
+          "note": "Born June 20, 2022 (06/20/2022) in Trinity, Florida, United States. Middle name Mark honors maternal great-grandfather Mark Borisovich Miller. Son of David Tsedaka and Inna (Inessa Vladykina / Vladykin). Lives in Odessa, FL."
         }
       ]
     },
     "vered_tsedaka": {
       "id": "vered_tsedaka",
-      "name": "Vered Tsedaka",
-      "surname": "Tsedaka",
+      "name": "Vered Zimmermann (Tsedaka)",
+      "surname": "Zimmermann",
       "relation": "David’s Sister",
       "branch": "tsedaka",
       "dates": "b. Jun 7, 1977",
-      "birthplace": "Israel",
-      "residence": "",
+      "birthplace": "Haifa, Israel",
+      "residence": "London, United Kingdom",
       "status": "PROVEN",
       "fatherId": "avraham_tsedaka",
       "motherId": "nira_amber",
       "spouseIds": ["assaf_zimmermann"],
-      "story": "Born June 7, 1977 in Israel. Daughter of Avraham (Nisim) Tsedaka and Nira (Ira) Amber; sister of David Tsedaka. Married to Assaf Zimmermann; mother of Eyal, Maor, and Noami (London, UK).",
+      "story": "Born **Vered Tsedaka** on June 7, 1977 in Haifa, Israel, daughter of Avraham (Nisim) Tsedaka and Nira (Ira) Amber and older sister of David Tsedaka. She pursued graduate academic work in computer science and machine learning (M.Sc. / Ph.D. research) at the **Hebrew University of Jerusalem**, and also worked in international energy and finance conference and project management in London (including Euromoney Energy Events and IPA Energy & Water Economics).\n\nBased in London, United Kingdom, she founded **FinText** (operating out of Canary Wharf’s Level39 fintech hub), specializing in data-driven financial writing, content strategy, and natural language processing (NLP) for the UK and global financial services sector. Married to **Assaf Zimmermann**; mother of Eyal, Maor, and Noami (all born and living in London).",
       "sources": [
-        "User-provided family details"
+        "User-provided family details (confirmed)",
+        "Hebrew University of Jerusalem (CS/ML research)",
+        "FinText / Level39 London"
       ],
-      "notes": "Birth date confirmed: 06/07/1977.",
-      "docs": []
+      "notes": "Birth date confirmed: 06/07/1977 (Haifa, Israel). Lives in London, UK with husband Assaf Zimmermann and children Eyal, Maor, and Noami. Marriage/move year pending.",
+      "docs": [
+        {
+          "title": "FinText (London / Level39) — Financial Content & NLP",
+          "type": "Company Profile",
+          "status": "Direct Link",
+          "url": "https://fintext.io/",
+          "note": "London-based financial content strategy and NLP company founded by Vered Zimmermann."
+        }
+      ]
     },
     "assaf_zimmermann": {
       "id": "assaf_zimmermann",
@@ -1026,17 +1045,17 @@
       "relation": "Vered’s Husband",
       "branch": "tsedaka",
       "dates": "Dates pending",
-      "birthplace": "Israel",
-      "residence": "",
+      "birthplace": "Jerusalem, Israel (probable)",
+      "residence": "London, United Kingdom",
       "status": "PROVEN",
       "fatherId": null,
       "motherId": null,
       "spouseIds": ["vered_tsedaka"],
-      "story": "Husband of Vered Tsedaka. Born in Israel. Their three children—Eyal, Maor, and Noami—were all born and live in London, United Kingdom.",
+      "story": "Husband of Vered Zimmermann (née Tsedaka). Born in Israel (believed to be Jerusalem) and works in mathematics, programming, and banking. Lives in London, United Kingdom with Vered and their three children—Eyal, Maor, and Noami—who were all born and raised in London.",
       "sources": [
         "User-provided family details"
       ],
-      "notes": "Add birth date and parents’ names if available.",
+      "notes": "Career: mathematics, programming, and banking. Unconfirmed public lead to verify: an 'Asaf Zimmerman' (degrees in math & CS) is a longtime recurring solver on IBM Research's Ponder This math/algorithm challenge (2020–2026). Add birth year and parents’ names if available.",
       "docs": []
     },
     "evgeniy_vladykin": {
@@ -1046,17 +1065,17 @@
       "relation": "Inna’s Brother",
       "branch": "vladykina",
       "dates": "b. Dec 10, 1996",
-      "birthplace": "Russian Federation (city pending)",
-      "residence": "",
+      "birthplace": "Khabarovsk, Russian Federation",
+      "residence": "Khabarovsk, Russian Federation",
       "status": "PROVEN",
       "fatherId": "valeriy_vladykin",
       "motherId": "evelina_vladykina",
       "spouseIds": [],
-      "story": "Born December 10, 1996. Son of Valeriy Vladykin and Evelina Vladykina; brother of Inna (Inessa) Vladykina.",
+      "story": "Born December 10, 1996 in Khabarovsk, Russian Federation, son of Valeriy Vladykin and Evelina Vladykina (née Miller) and younger brother of Inna Tsedaka. He remained in Khabarovsk, where he is actively involved in the local Jewish community.",
       "sources": [
         "User-provided family details"
       ],
-      "notes": "Birth date confirmed: 12/10/1996.",
+      "notes": "Birth date confirmed: 12/10/1996 (Khabarovsk). Lives in Khabarovsk; actively involved in the Jewish community of Khabarovsk.",
       "docs": []
     },
     "matilda_tsedaka": {
@@ -2076,6 +2095,23 @@
   },
   "artifacts": [
     {
+      "id": "art-technion-1978-avraham",
+      "title": "Technion Electrical Engineering — Class of 1978 (Avraham Tsedaka)",
+      "branch": "tsedaka",
+      "era": "1978 (תשל\"ח)",
+      "type": "Family Archival Photo",
+      "records": "50th Graduating Class (מחזור נ')",
+      "language": "Hebrew",
+      "image": "./assets/photos/technion_ee_1978_class_photo.jpg",
+      "summary": "Official Technion – Israel Institute of Technology Faculty of Electrical Engineering composite graduation photograph for the 1978 graduating class (מחזור נ' תשל\"ח). Avraham (Avi) Tsedaka appears in the bottom row, far right corner, labeled א. צדקה.",
+      "keyFacts": [
+        "Confirms Avraham (Avi / Nisim) Tsedaka’s 1978 graduation from the Technion Faculty of Electrical Engineering in Haifa.",
+        "Located in the bottom row, far right portrait (א. צדקה), immediately right of ד. צרפתי.",
+        "Photographed by Photo Hanan, Haifa (פוטו חנן חיפה); Technion President Amos Horev pictured top right."
+      ],
+      "nextStep": "Show the photo to Avraham to confirm classmates and memories from his Technion years."
+    },
+    {
       "id": "art-jg-sephardic",
       "title": "JewishGen Sephardic Database",
       "branch": "tsedaka",
@@ -2356,7 +2392,7 @@
       "kind": "family",
       "title": "David Tsedaka Born in Haifa",
       "place": "Haifa, Israel",
-      "description": "Born in March 1984 to Avraham Tsedaka and Ira Ambar, marking the convergence of the paternal Turkish/Spanish line and the maternal Iraqi line.",
+      "description": "Born March 19, 1984 in Haifa, Israel to Avraham (Nisim) Tsedaka and Nira (Ira) Amber, named after his paternal grandfather David Tsedaka. Later lived 18 months in Bangkok, Thailand before moving to the United States in February 2017.",
       "source": "User-Provided Family Record"
     },
     {
@@ -2409,9 +2445,9 @@
       "era": "1950-present",
       "branch": "modern",
       "kind": "family",
-      "title": "Vered Tsedaka Born",
-      "place": "Israel",
-      "description": "Born June 7, 1977 in Israel to Avraham (Nisim) Tsedaka and Nira (Ira) Amber. Sister of David Tsedaka. Married to Assaf Zimmermann (born in Israel); their children Eyal, Maor, and Noami were all born and live in London, United Kingdom.",
+      "title": "Vered Zimmermann (Tsedaka) Born",
+      "place": "Haifa, Israel → London, United Kingdom",
+      "description": "Born June 7, 1977 in Haifa, Israel to Avraham (Nisim) Tsedaka and Nira (Ira) Amber. Sister of David Tsedaka. Computer science/ML researcher (Hebrew University) and founder of FinText in London. Married to Assaf Zimmermann; their children Eyal, Maor, and Noami were born and live in London, United Kingdom.",
       "source": "User-Provided Family Record"
     },
     {
@@ -2420,9 +2456,9 @@
       "era": "1950-present",
       "branch": "modern",
       "kind": "family",
-      "title": "Inna (Inessa) Vladykina Born",
-      "place": "Russian Federation",
-      "description": "Born April 15, 1986 in the Russian Federation (also spelled Vladykin). Wife of David Tsedaka and mother of Elon Mark Tsedaka.",
+      "title": "Inna Tsedaka (née Vladykina) Born",
+      "place": "Khabarovsk, Russian Federation → Krayot, Israel",
+      "description": "Born Inessa Vladykina on April 15, 1986 in Khabarovsk, Russian Federation. Moved to Israel (Krayot) at age 15. Married David Tsedaka in Bangkok, Thailand in January 2017 and moved to the United States in February 2017.",
       "source": "User-Provided Family Record"
     },
     {
@@ -2432,8 +2468,8 @@
       "branch": "vladykina",
       "kind": "family",
       "title": "Evgeniy Vladykin Born",
-      "place": "Russian Federation (city pending)",
-      "description": "Born December 10, 1996 (12/10/1996). Brother of Inna (Inessa) Vladykina; son of Valeriy Vladykin and Evelina Vladykina.",
+      "place": "Khabarovsk, Russian Federation",
+      "description": "Born December 10, 1996 in Khabarovsk, Russian Federation. Younger brother of Inna Tsedaka; son of Valeriy Vladykin and Evelina Vladykina. Lives in Khabarovsk and is actively involved in the local Jewish community.",
       "source": "User-Provided Family Record"
     },
     {

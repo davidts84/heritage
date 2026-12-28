@@ -1143,8 +1143,13 @@ function openPersonDrawer(personId, tab = 'story') {
                 <div class="font-serif-archival text-sm font-semibold text-[#231F1B] leading-snug">${esc(d.title)}</div>
               </div>
               ${d.note ? `<p class="text-xs text-[#665E54] leading-relaxed">${esc(d.note)}</p>` : ''}
+              ${d.image ? `
+                <a href="${esc(d.image)}" target="_blank" rel="noopener noreferrer" class="block overflow-hidden rounded-lg border border-[#D9CEBA] bg-white hover:opacity-95 transition">
+                  <img src="${esc(d.image)}" alt="${esc(d.title)}" loading="lazy" class="w-full max-h-48 object-cover" />
+                </a>` : ''}
               <div class="flex flex-wrap items-center gap-2 pt-0.5">
-                ${d.url ? `<a href="${esc(d.url)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-[#231F1B] text-[#FCF9F3] text-[11px] font-medium hover:bg-[#3A332C] transition">Open online ↗</a>` : ''}
+                ${d.image ? `<a href="${esc(d.image)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-[#231F1B] text-[#FCF9F3] text-[11px] font-medium hover:bg-[#3A332C] transition">Open full photo ↗</a>` : ''}
+                ${d.url && d.url !== d.image ? `<a href="${esc(d.url)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-[#231F1B] text-[#FCF9F3] text-[11px] font-medium hover:bg-[#3A332C] transition">Open online ↗</a>` : ''}
                 ${d.snapshot ? `<button type="button" data-snap-idx="${idx}" class="toggle-snap inline-flex items-center gap-1 px-2.5 py-1 rounded-full border border-[#C9BFA9] bg-[#FCF9F3] text-[#231F1B] text-[11px] font-medium hover:bg-[#ECE4D4] transition cursor-pointer">View saved transcript</button>
                 <button type="button" data-dl-idx="${idx}" class="dl-snap inline-flex items-center gap-1 px-2.5 py-1 rounded-full border border-[#C9BFA9] bg-[#FCF9F3] text-[#665E54] text-[11px] font-medium hover:bg-[#ECE4D4] hover:text-[#231F1B] transition cursor-pointer">Download .txt</button>` : ''}
               </div>
@@ -1175,7 +1180,9 @@ function openPersonDrawer(personId, tab = 'story') {
   document.getElementById('personDrawerContent').innerHTML = `
     <div class="flex items-start justify-between gap-3 mb-5">
       <div class="flex items-center gap-3.5">
-        <div class="w-12 h-12 rounded-full border ${badgeClass} flex items-center justify-center font-serif-archival text-lg font-semibold shrink-0">${esc(initials)}</div>
+        ${p.photo
+          ? `<a href="${esc(p.photo)}" target="_blank" rel="noopener noreferrer" title="View full portrait" class="shrink-0"><img src="${esc(p.photo)}" alt="${esc(p.name)}" class="w-14 h-14 rounded-full object-cover object-top border-2 ${badgeClass} shadow-sm hover:opacity-90 transition" /></a>`
+          : `<div class="w-12 h-12 rounded-full border ${badgeClass} flex items-center justify-center font-serif-archival text-lg font-semibold shrink-0">${esc(initials)}</div>`}
         <div>
           <span class="inline-block text-[10px] uppercase tracking-[0.12em] px-2 py-0.5 rounded-full border ${badgeClass} font-semibold mb-1">${esc(p.relation || branch)}</span>
           <h2 class="font-serif-archival text-2xl font-semibold leading-tight text-[#231F1B]">${esc(p.name)}</h2>
@@ -1271,6 +1278,7 @@ function renderArtifacts() {
               <span class="text-[10px] uppercase tracking-[0.12em] font-semibold px-2.5 py-0.5 rounded-full ${tagClass}">${tagLabel}</span>
               <span class="text-[11px] font-mono text-[#665E54]">${esc(a.era)}</span>
             </div>
+            ${a.image ? `<div class="mb-3 overflow-hidden rounded-xl border border-[#DFD5C3] bg-[#F6F1E7]"><img src="${esc(a.image)}" alt="${esc(a.title)}" loading="lazy" class="w-full h-36 object-cover" /></div>` : ''}
             <h3 class="font-serif-archival text-lg font-semibold leading-snug text-[#231F1B] mb-2">${esc(a.title)}</h3>
             <p class="text-xs text-[#665E54] leading-relaxed">${esc(a.summary)}</p>
           </div>
@@ -1313,6 +1321,10 @@ function openArtifactModal(idx) {
         <div>
           <p class="text-[10px] uppercase tracking-[0.18em] text-[#C9BFA9] mb-2">Archival Index Card · ${esc(a.type)}</p>
           <h3 class="font-serif-archival text-2xl sm:text-3xl font-semibold text-[#F6F1E7] leading-snug mb-4">${esc(a.title)}</h3>
+          ${a.image ? `
+            <a href="${esc(a.image)}" target="_blank" rel="noopener noreferrer" class="block mb-4 overflow-hidden rounded-xl border border-white/15 bg-black/40 hover:opacity-95 transition">
+              <img src="${esc(a.image)}" alt="${esc(a.title)}" class="w-full max-h-[420px] object-contain" />
+            </a>` : ''}
           <p class="text-sm text-[#DDD4C5] leading-relaxed">${esc(a.summary)}</p>
         </div>
         <div class="mt-6 pt-4 border-t border-white/10 flex flex-wrap gap-3 text-xs text-[#C9BFA9]">
@@ -1334,7 +1346,13 @@ function openArtifactModal(idx) {
           <h4 class="text-xs uppercase tracking-[0.14em] text-[#C9BFA9] mb-1.5">Recommended Next Step</h4>
           <p class="text-xs text-[#F6F1E7] leading-relaxed">${esc(a.nextStep)}</p>
         </div>` : ''}
-        ${a.url ? `
+        ${a.image ? `
+        <a href="${esc(a.image)}" target="_blank" rel="noopener noreferrer"
+          class="inline-flex items-center justify-center gap-2 w-full py-2.5 px-4 rounded-xl bg-[#F6F1E7] text-[#231F1B] text-xs font-semibold hover:bg-white transition">
+          <span>Open Full-Resolution Photo</span>
+          <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+        </a>` : ''}
+        ${a.url && a.url !== a.image ? `
         <a href="${esc(a.url)}" target="_blank" rel="noopener noreferrer"
           class="inline-flex items-center justify-center gap-2 w-full py-2.5 px-4 rounded-xl bg-[#F6F1E7] text-[#231F1B] text-xs font-semibold hover:bg-white transition">
           <span>Open Primary Archive</span>
