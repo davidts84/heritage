@@ -6,7 +6,7 @@
 const DB_URL = './data/family-db.json';
 
 let DB = null;
-let activeRoot = 'david';
+let activeFocusId = 'elon_tsedaka';
 let currentView = 'tree';
 let treeMode = 'full';
 let ffZoom = 1;
@@ -139,34 +139,28 @@ function buildAhnenMap(rootPersonId, maxDepth = 6) {
   return map;
 }
 
-function getRootPersonId(rootKey = activeRoot) {
-  return (DB && DB.meta && DB.meta.roots && DB.meta.roots[rootKey]) || 'david_tsedaka';
+function getRootPersonId(rootKey) {
+  if (rootKey && DB && DB.people && DB.people[rootKey]) return rootKey;
+  if (rootKey && DB && DB.meta && DB.meta.roots && DB.meta.roots[rootKey]) return DB.meta.roots[rootKey];
+  return (DB && DB.people && DB.people[activeFocusId]) ? activeFocusId : 'elon_tsedaka';
 }
 
 function branchForAhnen(ahnen, ahnenMap) {
   if (ahnenMap && ahnenMap[ahnen] && ahnenMap[ahnen].branch) {
     return ahnenMap[ahnen].branch;
   }
-  if (ahnen === 1) return activeRoot === 'inna' ? 'vladykina' : 'modern';
-  if (activeRoot === 'inna') return 'vladykina';
-  if (activeRoot === 'elon') {
-    const depth = Math.floor(Math.log2(ahnen));
-    const side = ahnen >> (depth - 1);
-    if (side === 3) return 'vladykina';
-    const offset = ahnen - (side << (depth - 1));
-    const localAhnen = (1 << (depth - 1)) + offset;
-    if (localAhnen === 1) return 'tsedaka';
-    let lx = localAhnen;
-    while (lx > 3) lx = Math.floor(lx / 2);
-    return lx === 2 ? 'tsedaka' : 'ambar';
+  if (ahnen === 1 && ahnenMap && ahnenMap[1]) return ahnenMap[1].branch || 'modern';
+  // Walk up to nearest known descendant/ancestor branch in ahnenMap
+  let curr = Math.floor(ahnen / 2);
+  while (curr >= 1) {
+    if (ahnenMap && ahnenMap[curr] && ahnenMap[curr].branch) return ahnenMap[curr].branch;
+    curr = Math.floor(curr / 2);
   }
-  let x = ahnen;
-  while (x > 3) x = Math.floor(x / 2);
-  return x === 2 ? 'tsedaka' : 'ambar';
+  return 'modern';
 }
 
 function relationLabel(ahnen) {
-  if (ahnen === 1) return 'Self';
+  if (ahnen === 1) return 'Selected Person';
   const gen = Math.floor(Math.log2(ahnen));
   const isMale = ahnen % 2 === 0;
   let x = ahnen;
@@ -377,21 +371,57 @@ function switchView(view) {
   if (window.lucide) lucide.createIcons();
 }
 
-function switchTreeRoot(newRoot) {
-  if (!DB || !DB.meta || !DB.meta.roots || !DB.meta.roots[newRoot]) return;
-  activeRoot = newRoot;
+function populateFanFocusSelect() {
+  const sel = document.getElementById('fanFocusSelect');
+  if (!sel || !DB || !DB.people) return;
+  const preferredOrder = [
+    'elon_tsedaka',
+    'eyal_zimmermann',
+    'maor_zimmermann',
+    'noami_zimmermann',
+    'david_tsedaka',
+    'vered_tsedaka',
+    'assaf_zimmermann',
+    'inna_vladykina',
+    'evgeniy_vladykin',
+    'avraham_tsedaka',
+    'nira_amber',
+    'valeriy_vladykin',
+    'evelina_vladykina'
+  ];
+  const eligible = Object.values(DB.people).filter(p => p.fatherId || p.motherId);
+  const byId = new Map(eligible.map(p => [p.id, p]));
+  const ordered = [];
+  preferredOrder.forEach(id => {
+    if (byId.has(id)) {
+      ordered.push(byId.get(id));
+      byId.delete(id);
+    }
+  });
+  Array.from(byId.values())
+    .sort((a, b) => a.name.localeCompare(b.name))
+    .forEach(p => ordered.push(p));
+
+  if (!ordered.some(p => p.id === activeFocusId) && ordered.length) {
+    activeFocusId = ordered[0].id;
+  }
+  sel.innerHTML = ordered
+    .map(p => `<option value="${esc(p.id)}" ${p.id === activeFocusId ? 'selected' : ''}>${esc(p.name)}</option>`)
+    .join('');
+}
+
+function switchFanFocus(personId) {
+  if (!DB || !DB.people || !DB.people[personId]) return;
+  activeFocusId = personId;
   fanPanX = 0;
   fanPanY = 0;
   fanZoom = 1;
-  document.querySelectorAll('.root-pill').forEach(btn => {
-    const active = btn.dataset.root === activeRoot;
-    btn.classList.toggle('tab-active', active);
-    btn.classList.toggle('text-[#665E54]', !active);
-  });
+  const sel = document.getElementById('fanFocusSelect');
+  if (sel && sel.value !== personId) sel.value = personId;
   renderFanChart();
   closePersonDrawer();
-  const rootPerson = getPerson(getRootPersonId(activeRoot));
-  showToast(`Viewing tree rooted at ${rootPerson ? rootPerson.name : activeRoot}`);
+  const focusPerson = getPerson(personId);
+  showToast(`Viewing ancestor fan for ${focusPerson ? focusPerson.name : personId}`);
 }
 
 function renderHeaderBranchPills() {
@@ -498,14 +528,8 @@ function renderFullFamily() {
 
   const idOf = (map, k) => (map[k] ? map[k].id : null);
 
-  // Build Zimmermann children cards dynamically (rendered parallel to Elon in Next Generation)
+  // Build Zimmermann children cards dynamically (rendered parallel to Elon in Generation V)
   const veredKids = getChildrenOfCouple('assaf_zimmermann', 'vered_tsedaka');
-  const veredKidTag = k => {
-    const rel = k.relation || '';
-    if (/niece/i.test(rel)) return 'Niece · Vered & Assaf';
-    if (/nephew/i.test(rel)) return 'Nephew · Vered & Assaf';
-    return rel || 'Vered & Assaf’s Child';
-  };
   const vkWidth = veredKids.length ? veredKids.length * 205 + Math.max(0, veredKids.length - 1) * 8 : 0;
   const vkGap = veredKids.length ? Math.max(24, Math.round(460 - vkWidth / 2 - 102.5)) : 0;
   const vkRightSpacer = veredKids.length
@@ -522,52 +546,52 @@ function renderFullFamily() {
           </div>
         ` : `<div class="w-px h-[18px] bg-[#1E7E85]/50"></div>`}
         <div class="flex items-start justify-center gap-2">
-          ${veredKids.map(k => personCardHtml(k.id, veredKidTag(k))).join('')}
+          ${veredKids.map(k => personCardHtml(k.id, 'Zimmermann')).join('')}
         </div>
       </div>`
     : '';
 
-  // Also include Ezra/Rachel Ambar and Eliyahu/Julia Samra (plus Judge Daoud Samra) in Great-Grandparents!
+  // Also include Ezra/Rachel Ambar and Eliyahu/Julia Samra (plus Judge Daoud Samra) in Generation I
   const samraExtra = getPerson('daoud_samra')
-    ? [`Uncle: ${personInlineLink('daoud_samra', 'Judge Daoud Samra')} (1877–1960)`]
+    ? [`Brother: ${personInlineLink('daoud_samra', 'Judge Daoud Samra')} (1877–1960)`]
     : [];
 
   wrap.innerHTML = `
-    <!-- Gen -2: Great-Grandparents -->
+    <!-- Generation I -->
     <div class="text-center">
-      <div class="text-[10px] uppercase tracking-[0.14em] text-[#8B8175] font-semibold mb-2">Great-Grandparents · Ottoman Turkey, Iraq &amp; Birobidzhan (USSR)</div>
+      <div class="text-[10px] uppercase tracking-[0.14em] text-[#8B8175] font-semibold mb-2">Generation I · Ottoman Turkey, Iraq &amp; USSR</div>
       <div class="flex items-start justify-center gap-4">
         <div class="flex flex-col items-center space-y-2">
-          ${personCardHtml(idOf(dAhnen, 11), 'Hava’s Mother')}
+          ${personCardHtml(idOf(dAhnen, 11), 'Tsedaka')}
         </div>
         <div class="flex flex-col items-center space-y-2">
           <div class="flex items-center gap-2">
-            ${personCardHtml(idOf(dAhnen, 12), 'Yacov’s Father')}
+            ${personCardHtml(idOf(dAhnen, 12), 'Ambar')}
             <span class="text-[#3B7F5A] text-xs font-serif-archival">+</span>
-            ${personCardHtml(idOf(dAhnen, 13), 'Yacov’s Mother')}
+            ${personCardHtml(idOf(dAhnen, 13), 'Ambar')}
           </div>
         </div>
         <div class="flex flex-col items-center space-y-2">
           <div class="flex items-center gap-2">
-            ${personCardHtml(idOf(dAhnen, 14), 'Sultana’s Father')}
+            ${personCardHtml(idOf(dAhnen, 14), 'Samra')}
             <span class="text-[#B5485C] text-xs font-serif-archival">+</span>
-            ${personCardHtml(idOf(dAhnen, 15), 'Sultana’s Mother')}
+            ${personCardHtml(idOf(dAhnen, 15), 'Samra')}
           </div>
           ${samraExtra.length ? `<div class="text-[10px] text-[#665E54] bg-[#FAF6EE] border border-[#E6DCCA] rounded-full px-3 py-0.5 inline-block">${samraExtra.join(' · ')}</div>` : ''}
         </div>
         <div class="flex flex-col items-center space-y-2">
           <div class="flex items-center gap-2">
-            ${personCardHtml(idOf(iAhnen, 12), 'Evelina’s Paternal Grandfather')}
+            ${personCardHtml(idOf(iAhnen, 12), 'Miller')}
             <span class="text-[#734D96] text-xs font-serif-archival">+</span>
-            ${personCardHtml(idOf(iAhnen, 13), 'Evelina’s Paternal Grandmother')}
+            ${personCardHtml(idOf(iAhnen, 13), 'Miller')}
           </div>
           ${otherChildrenPillHtml(idOf(iAhnen, 12), idOf(iAhnen, 13), [idOf(iAhnen, 6)])}
         </div>
         <div class="flex flex-col items-center space-y-2">
           <div class="flex items-center gap-2">
-            ${personCardHtml(idOf(iAhnen, 14), 'Mark’s Father-in-Law')}
+            ${personCardHtml(idOf(iAhnen, 14), 'Skalnik')}
             <span class="text-[#7A772A] text-xs font-serif-archival">+</span>
-            ${personCardHtml(idOf(iAhnen, 15), 'Mark’s Mother-in-Law')}
+            ${personCardHtml(idOf(iAhnen, 15), 'Skalnik')}
           </div>
           ${otherChildrenPillHtml(idOf(iAhnen, 14), idOf(iAhnen, 15), [idOf(iAhnen, 7)])}
         </div>
@@ -581,98 +605,98 @@ function renderFullFamily() {
       <div class="w-[432px] flex justify-center"><div class="w-px h-5 bg-[#734D96]/50"></div></div>
     </div>
 
-    <!-- Gen -1: Grandparents -->
+    <!-- Generation II -->
     <div class="text-center">
-      <div class="text-[10px] uppercase tracking-[0.14em] text-[#8B8175] font-semibold mb-2">Grandparents · Turkey, Iraq, Siberia &amp; Birobidzhan</div>
+      <div class="text-[10px] uppercase tracking-[0.14em] text-[#8B8175] font-semibold mb-2">Generation II · Turkey, Iraq, Siberia &amp; Birobidzhan</div>
       <div class="flex items-start justify-center gap-5">
         <div class="space-y-2">
           <div class="flex items-center gap-2">
-            ${personCardHtml(idOf(dAhnen, 4), 'David’s Paternal Grandfather')}
+            ${personCardHtml(idOf(dAhnen, 4), 'Tsedaka')}
             <span class="text-[#B87333] text-xs font-serif-archival">+</span>
-            ${personCardHtml(idOf(dAhnen, 5), 'David’s Paternal Grandmother')}
+            ${personCardHtml(idOf(dAhnen, 5), 'Tsedaka')}
           </div>
           ${otherChildrenPillHtml(idOf(dAhnen, 4), idOf(dAhnen, 5), [idOf(dAhnen, 2)])}
         </div>
         <div class="space-y-2">
           <div class="flex items-center gap-2">
-            ${personCardHtml(idOf(dAhnen, 6), 'David’s Maternal Grandfather')}
+            ${personCardHtml(idOf(dAhnen, 6), 'Ambar')}
             <span class="text-[#3B7F5A] text-xs font-serif-archival">+</span>
-            ${personCardHtml(idOf(dAhnen, 7), 'David’s Maternal Grandmother')}
+            ${personCardHtml(idOf(dAhnen, 7), 'Ambar · née Samra')}
           </div>
           ${otherChildrenPillHtml(idOf(dAhnen, 6), idOf(dAhnen, 7), [idOf(dAhnen, 3)])}
         </div>
         <div class="space-y-2">
           <div class="flex items-center gap-2">
-            ${personCardHtml(idOf(iAhnen, 4), 'Valeriy’s Father')}
+            ${personCardHtml(idOf(iAhnen, 4), 'Vladykin')}
             <span class="text-[#3A6EA5] text-xs font-serif-archival">+</span>
-            ${personCardHtml(idOf(iAhnen, 5), 'Valeriy’s Mother')}
+            ${personCardHtml(idOf(iAhnen, 5), 'Vladykin')}
           </div>
           ${otherChildrenPillHtml(idOf(iAhnen, 4), idOf(iAhnen, 5), [idOf(iAhnen, 2)])}
         </div>
         <div class="space-y-2">
           <div class="flex items-center gap-2">
-            ${personCardHtml(idOf(iAhnen, 6), 'Evelina’s Father')}
+            ${personCardHtml(idOf(iAhnen, 6), 'Miller')}
             <span class="text-[#734D96] text-xs font-serif-archival">+</span>
-            ${personCardHtml(idOf(iAhnen, 7), 'Evelina’s Mother')}
+            ${personCardHtml(idOf(iAhnen, 7), 'Miller · née Skalnik')}
           </div>
           ${otherChildrenPillHtml(idOf(iAhnen, 6), idOf(iAhnen, 7), [idOf(iAhnen, 3)], 'Also:')}
         </div>
       </div>
     </div>
 
-    <!-- Vertical connectors down to Parents -->
+    <!-- Vertical connectors down to Generation III -->
     <div class="flex items-center justify-center gap-5 -my-3 pointer-events-none">
       <div class="w-[432px] flex justify-center"><div class="w-px h-5 bg-[#B87333]/50"></div></div>
       <div class="w-[432px] flex justify-center"><div class="w-px h-5 bg-[#3B7F5A]/50"></div></div>
       <div class="w-[432px] flex justify-center"><div class="w-px h-5 bg-[#3A6EA5]/50"></div></div>
     </div>
 
-    <!-- Gen 0: Parents -->
+    <!-- Generation III -->
     <div class="text-center">
-      <div class="text-[10px] uppercase tracking-[0.14em] text-[#8B8175] font-semibold mb-2">Parents · Israel &amp; Russian Federation</div>
+      <div class="text-[10px] uppercase tracking-[0.14em] text-[#8B8175] font-semibold mb-2">Generation III · Israel &amp; Russian Federation</div>
       <div class="flex items-center justify-center gap-4">
         <div class="flex items-center gap-2">
-          ${personCardHtml(idOf(dAhnen, 2), 'David’s Father')}
+          ${personCardHtml(idOf(dAhnen, 2), 'Tsedaka')}
           <span class="text-[#B87333] text-xs font-serif-archival">+</span>
-          ${personCardHtml(idOf(dAhnen, 3), 'David’s Mother')}
+          ${personCardHtml(idOf(dAhnen, 3), 'Tsedaka · née Amber')}
         </div>
         <div class="w-[24px]"></div>
         <div class="flex items-center gap-2">
-          ${personCardHtml(idOf(iAhnen, 2), 'Inna’s Father')}
+          ${personCardHtml(idOf(iAhnen, 2), 'Vladykin')}
           <span class="text-[#3A6EA5] text-xs font-serif-archival">+</span>
-          ${personCardHtml(idOf(iAhnen, 3), 'Inna’s Mother')}
+          ${personCardHtml(idOf(iAhnen, 3), 'Vladykin · née Miller')}
         </div>
       </div>
     </div>
 
-    <!-- Vertical connectors down to Current Generation -->
+    <!-- Vertical connectors down to Generation IV -->
     <div class="flex items-center justify-center gap-4 -my-3 pointer-events-none">
       <div class="w-[432px] flex justify-center"><div class="w-px h-5 bg-[#B87333]/50"></div></div>
       <div class="w-[24px]"></div>
       <div class="w-[432px] flex justify-center"><div class="w-px h-5 bg-[#3A6EA5]/50"></div></div>
     </div>
 
-    <!-- Gen +1: Siblings, David & Inna -->
+    <!-- Generation IV -->
     <div class="text-center">
-      <div class="text-[10px] uppercase tracking-[0.14em] text-[#8B8175] font-semibold mb-2">Your Generation · Israel, UK, Russia &amp; USA</div>
+      <div class="text-[10px] uppercase tracking-[0.14em] text-[#8B8175] font-semibold mb-2">Generation IV · Israel, UK, Russia &amp; USA</div>
       <div class="flex items-start justify-center gap-2">
         <div class="w-[432px] flex items-center justify-center gap-1.5">
-          ${personCardHtml('assaf_zimmermann', 'Vered’s Husband')}
+          ${personCardHtml('assaf_zimmermann', 'Zimmermann')}
           <span class="text-[#1E7E85] font-semibold text-xs" title="Married">♥</span>
-          ${personCardHtml('vered_tsedaka', 'David’s Sister')}
+          ${personCardHtml('vered_tsedaka', 'Zimmermann · née Tsedaka')}
         </div>
         <span class="w-3 h-px bg-[#D9CEBA] mt-[38px]"></span>
         <div class="w-[432px] flex items-center justify-center gap-1.5">
-          ${personCardHtml(dRoot, 'Self · Root')}
+          ${personCardHtml(dRoot, 'Tsedaka')}
           <span class="text-[#B87333] font-semibold text-xs" title="Married">♥</span>
-          ${personCardHtml(iRoot, 'Wife · Root')}
+          ${personCardHtml(iRoot, 'Tsedaka · née Vladykina')}
         </div>
         <span class="w-3 h-px bg-[#D9CEBA] mt-[38px]"></span>
-        ${personCardHtml('evgeniy_vladykin', 'Inna’s Brother')}
+        ${personCardHtml('evgeniy_vladykin', 'Vladykin')}
       </div>
     </div>
 
-    <!-- Vertical connectors down to Next Generation -->
+    <!-- Vertical connectors down to Generation V -->
     <div class="flex items-center justify-center gap-2 -my-3 pointer-events-none">
       <div class="w-[432px] flex justify-center">${veredKids.length ? '<div class="w-px h-5 bg-[#1E7E85]/50"></div>' : ''}</div>
       <div class="w-3"></div>
@@ -681,15 +705,15 @@ function renderFullFamily() {
       <div class="w-[205px]"></div>
     </div>
 
-    <!-- Gen +2: Next Generation (Vered & Assaf’s children parallel to Elon) -->
+    <!-- Generation V -->
     <div class="text-center">
-      <div class="text-[10px] uppercase tracking-[0.14em] text-[#8B8175] font-semibold mb-1.5">Next Generation · UK &amp; USA</div>
+      <div class="text-[10px] uppercase tracking-[0.14em] text-[#8B8175] font-semibold mb-1.5">Generation V · UK &amp; USA</div>
       <div class="flex items-start justify-center">
         ${veredKidsGroupHtml}
         ${veredKids.length ? `<div style="width:${vkGap}px" class="shrink-0"></div>` : ''}
         <div class="flex flex-col items-center shrink-0">
           <div class="w-px h-[18px] bg-[#B87333]/50"></div>
-          ${personCardHtml(eRoot, 'Son · Unites Both Lines')}
+          ${personCardHtml(eRoot, 'Tsedaka')}
         </div>
         ${veredKids.length ? `<div style="width:${vkRightSpacer}px" class="shrink-0"></div>` : ''}
       </div>
@@ -841,7 +865,7 @@ function renderFanChart() {
   svg.attr('viewBox', `0 0 ${w} ${h}`);
   svg.selectAll('*').remove();
 
-  const ahnenMap = buildAhnenMap(getRootPersonId(activeRoot), maxGen + 1);
+  const ahnenMap = buildAhnenMap(getRootPersonId(activeFocusId), maxGen + 1);
 
   const defs = svg.append('defs');
   const pat = defs.append('pattern')
@@ -1000,18 +1024,16 @@ function renderFanChart() {
     }
   }
 
-  const leftSideLabel = activeRoot === 'inna' ? 'PATERNAL · VLADYKIN / SIBERIA'
-    : activeRoot === 'elon' ? 'PATERNAL · TSEDAKA & AMBAR'
-      : 'PATERNAL · TSEDAKA / SPAIN → TURKEY';
-  const rightSideLabel = activeRoot === 'inna' ? 'MATERNAL · MILLER & SKALNIK / BIROBIDZHAN'
-    : activeRoot === 'elon' ? 'MATERNAL · VLADYKINA & MILLER'
-      : 'MATERNAL · AMBAR / IRAQ';
+  const fatherP = ahnenMap[2];
+  const motherP = ahnenMap[3];
+  const leftSideLabel = fatherP ? `PATERNAL · ${fatherP.name.toUpperCase()}` : 'PATERNAL LINE';
+  const rightSideLabel = motherP ? `MATERNAL · ${motherP.name.toUpperCase()}` : 'MATERNAL LINE';
 
   rootG.append('text')
     .attr('x', -maxRadius * 0.62)
     .attr('y', 22)
     .attr('text-anchor', 'middle')
-    .attr('fill', activeRoot === 'inna' ? '#2F4E6C' : '#8A562C')
+    .attr('fill', fatherP ? getBranchTheme(fatherP.branch).color : '#665E54')
     .attr('font-size', 10.5)
     .attr('letter-spacing', '0.1em')
     .text(leftSideLabel);
@@ -1020,7 +1042,7 @@ function renderFanChart() {
     .attr('x', maxRadius * 0.62)
     .attr('y', 22)
     .attr('text-anchor', 'middle')
-    .attr('fill', activeRoot === 'david' ? '#3C5B4B' : '#2F4E6C')
+    .attr('fill', motherP ? getBranchTheme(motherP.branch).color : '#665E54')
     .attr('font-size', 10.5)
     .attr('letter-spacing', '0.1em')
     .text(rightSideLabel);
@@ -2102,9 +2124,10 @@ function bindUiEvents() {
     btn.addEventListener('click', () => setTreeMode(btn.dataset.mode));
   });
 
-  document.querySelectorAll('.root-pill').forEach(btn => {
-    btn.addEventListener('click', () => switchTreeRoot(btn.dataset.root));
-  });
+  const fanFocusSelect = document.getElementById('fanFocusSelect');
+  if (fanFocusSelect) {
+    fanFocusSelect.addEventListener('change', e => switchFanFocus(e.target.value));
+  }
 
   document.getElementById('ffZoomOutBtn').addEventListener('click', () => zoomFfAt(ffZoom - 0.12));
   document.getElementById('ffZoomInBtn').addEventListener('click', () => zoomFfAt(ffZoom + 0.12));
@@ -2339,11 +2362,7 @@ function initWithDb(data) {
   document.getElementById('appMain').classList.remove('hidden');
 
   renderChromeFromDb();
-  document.querySelectorAll('.root-pill').forEach(btn => {
-    const active = btn.dataset.root === activeRoot;
-    btn.classList.toggle('tab-active', active);
-    btn.classList.toggle('text-[#665E54]', !active);
-  });
+  populateFanFocusSelect();
   setTreeMode('full');
   requestAnimationFrame(fitFfZoom);
   if (window.lucide) lucide.createIcons();
