@@ -1879,12 +1879,13 @@
       "fatherId": "assaf_zimmermann",
       "motherId": "vered_tsedaka",
       "spouseIds": [],
-      "story": "Child of Vered Tsedaka and Assaf Zimmermann. Born and lives in London, United Kingdom.",
+      "story": "Son of Vered Zimmermann (née Tsedaka) and Assaf Zimmermann. Born and lives in London, United Kingdom.",
       "sources": [
         "User-provided family details"
       ],
       "notes": "Add birth year when known.",
-      "docs": []
+      "docs": [],
+      "childNote": "Son"
     },
     "maor_zimmermann": {
       "id": "maor_zimmermann",
@@ -1899,12 +1900,13 @@
       "fatherId": "assaf_zimmermann",
       "motherId": "vered_tsedaka",
       "spouseIds": [],
-      "story": "Child of Vered Tsedaka and Assaf Zimmermann. Born and lives in London, United Kingdom.",
+      "story": "Son of Vered Zimmermann (née Tsedaka) and Assaf Zimmermann. Born and lives in London, United Kingdom.",
       "sources": [
         "User-provided family details"
       ],
       "notes": "Add birth year when known.",
-      "docs": []
+      "docs": [],
+      "childNote": "Son"
     },
     "noami_zimmermann": {
       "id": "noami_zimmermann",
@@ -1919,12 +1921,13 @@
       "fatherId": "assaf_zimmermann",
       "motherId": "vered_tsedaka",
       "spouseIds": [],
-      "story": "Child of Vered Tsedaka and Assaf Zimmermann. Born and lives in London, United Kingdom.",
+      "story": "Daughter of Vered Zimmermann (née Tsedaka) and Assaf Zimmermann. Born and lives in London, United Kingdom.",
       "sources": [
         "User-provided family details"
       ],
       "notes": "Add birth year when known.",
-      "docs": []
+      "docs": [],
+      "childNote": "Daughter"
     },
     "yutaka_ishijima": {
       "id": "yutaka_ishijima",
