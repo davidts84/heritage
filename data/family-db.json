@@ -435,13 +435,13 @@
           "label": "Uncle (1877–1960)"
         }
       ],
-      "story": "Wife of Yacov Amber; maiden surname Samra (סמרה / סמרא, Arabic for brunette), verified in the Consolidated Baghdadi Jewish Surnames Index (1874–2001). Daughter of Eliyahu Samra and Julia Samra, and niece of Judge Daoud (David) Samra (1877–1960, Vice President of the Iraqi Supreme Court), confirmed by Eliyahu Amber. From Hai (Al-Hayy), Iraq; arrived via the December 1950 Baghdad→Lod airlift during Operation Ezra and Nehemiah and settled in Ashkelon (Migdal), Israel.",
+      "story": "Wife of Yacov Amber; maiden surname Samra (סמרה / סמרא, Arabic for brunette), verified in the Consolidated Baghdadi Jewish Surnames Index (1874–2001). Daughter of Eliyahu Samra and Julia Samra, sister of Avraham (Abraham) Samra and Lulu Samra, and niece of Judge Daoud (David) Samra (1877–1960, Vice President of the Iraqi Supreme Court), confirmed by Eliyahu Amber. From Hai (Al-Hayy), Iraq; arrived via the December 1950 Baghdad→Lod airlift during Operation Ezra and Nehemiah and settled in Ashkelon (Migdal), Israel.",
       "sources": [
         "User-provided family details (Eli Ambar)",
         "Consolidated Baghdadi Jewish Surnames Index (1874–2001)",
         "Hebrew Wikipedia: דאוד סמרה"
       ],
-      "notes": "Parents: Eliyahu & Julia Samra (אליהו וג׳וליה סמרה). Uncle: Judge Daoud (David) Samra (דאוד סמרה). Children: Ira, Eliyahu, Zamir, Ornat (Suad), Ovadya, David.",
+      "notes": "Parents: Eliyahu & Julia Samra (אליהו וג׳וליה סמרה). Siblings: Avraham (Abraham) Samra, Lulu Samra. Uncle: Judge Daoud (David) Samra (דאוד סמרה). Children: Nira (Ira), Eliyahu, Zamir, Ornat (Suad), Ovadya, David.",
       "docs": [
         {
           "title": "Geni — Farha Ambar (Baghdad Sasson Tree, 1831)",
@@ -1265,7 +1265,7 @@
       "fatherId": "yacov_amber",
       "motherId": "sultana_amber",
       "spouseIds": [],
-      "story": "Brother of Nira (Ira) Amber; son of Yacov Amber and Sultana Amber, who came from Hai, Iraq and settled in Ashkelon, Israel. Confirmed the family flew from Baghdad to Lod in December 1950 aboard a “Constellation” aircraft during Operation Ezra and Nehemiah.",
+      "story": "Son of Yacov Amber and Sultana Amber (née Samra), who came from Hai, Iraq and settled in Ashkelon, Israel. Brother of Nira (Ira), Zamir, Ornat (Suad), Ovadya, and David; father of Jacob and Liat Amber. Confirmed the family flew from Baghdad to Lod in December 1950 aboard a “Constellation” aircraft during Operation Ezra and Nehemiah.",
       "sources": [
         "User-provided family details"
       ],
@@ -1314,7 +1314,7 @@
       "fatherId": "yacov_amber",
       "motherId": "sultana_amber",
       "spouseIds": [],
-      "story": "Brother of Nira (Ira) Amber; son of Yacov Amber and Sultana Amber, who came from Hai, Iraq and settled in Ashkelon, Israel.",
+      "story": "Son of Yacov Amber and Sultana Amber (née Samra), who came from Hai, Iraq and settled in Ashkelon, Israel. Brother of Nira (Ira), Eliyahu, Ornat (Suad), Ovadya, and David; father of Asaf Amber.",
       "sources": [
         "User-provided family details"
       ],
@@ -2495,6 +2495,69 @@
         "User-provided family details"
       ],
       "notes": "Confirm full formal given name (if Lulu was a nickname), birth/death dates, spouse, children, and residence.",
+      "docs": []
+    },
+    "jacob_amber": {
+      "id": "jacob_amber",
+      "name": "Jacob Amber",
+      "surname": "Amber",
+      "relation": "Ambar Line · Son of Eliyahu Amber",
+      "branch": "ambar",
+      "dates": "Living",
+      "birthplace": "Israel (probable)",
+      "residence": "",
+      "status": "PROVEN",
+      "dataOrigin": "User-Provided",
+      "fatherId": "eliyahu_amber",
+      "motherId": null,
+      "spouseIds": [],
+      "story": "Son of Eliyahu Amber and brother of Liat Amber.",
+      "sources": [
+        "User-provided family details"
+      ],
+      "notes": "Confirm birth date, mother’s name, residence, and family details.",
+      "docs": []
+    },
+    "liat_amber": {
+      "id": "liat_amber",
+      "name": "Liat Amber",
+      "surname": "Amber",
+      "relation": "Ambar Line · Daughter of Eliyahu Amber",
+      "branch": "ambar",
+      "dates": "Living",
+      "birthplace": "Israel (probable)",
+      "residence": "",
+      "status": "PROVEN",
+      "dataOrigin": "User-Provided",
+      "fatherId": "eliyahu_amber",
+      "motherId": null,
+      "spouseIds": [],
+      "story": "Daughter of Eliyahu Amber and sister of Jacob Amber.",
+      "sources": [
+        "User-provided family details"
+      ],
+      "notes": "Confirm birth date, mother’s name, married surname (if any), and residence.",
+      "docs": []
+    },
+    "asaf_amber": {
+      "id": "asaf_amber",
+      "name": "Asaf Amber",
+      "surname": "Amber",
+      "relation": "Ambar Line · Son of Zamir Amber",
+      "branch": "ambar",
+      "dates": "Living",
+      "birthplace": "Israel (probable)",
+      "residence": "",
+      "status": "PROVEN",
+      "dataOrigin": "User-Provided",
+      "fatherId": "zamir_amber",
+      "motherId": null,
+      "spouseIds": [],
+      "story": "Son of Zamir Amber.",
+      "sources": [
+        "User-provided family details"
+      ],
+      "notes": "Confirm birth date, mother’s name, residence, and family details.",
       "docs": []
     }
   },
