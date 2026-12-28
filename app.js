@@ -10,6 +10,15 @@ let activeRoot = 'david';
 let currentView = 'tree';
 let treeMode = 'full';
 let ffZoom = 1;
+let ffPanX = 0;
+let ffPanY = 0;
+let ffIsDragging = false;
+let ffDragMoved = false;
+let ffDragOriginX = 0;
+let ffDragOriginY = 0;
+let ffStartPanX = 0;
+let ffStartPanY = 0;
+let ffAutoFitted = true;
 let maxGen = 3;
 let showOpenSlots = true;
 let activeBranchFilter = null;
@@ -25,8 +34,11 @@ let fanZoom = 1;
 let fanPanX = 0;
 let fanPanY = 0;
 let isDragging = false;
+let fanDragMoved = false;
 let dragStartX = 0;
 let dragStartY = 0;
+let fanOriginX = 0;
+let fanOriginY = 0;
 let worldAtlasData = null;
 
 // Map pan/zoom state
@@ -602,6 +614,11 @@ function renderFullFamily() {
 
   wrap.querySelectorAll('.ff-card, .ff-inline').forEach(btn => {
     btn.addEventListener('click', e => {
+      if (ffDragMoved) {
+        e.preventDefault();
+        e.stopPropagation();
+        return;
+      }
       e.stopPropagation();
       const pid = btn.dataset.personId;
       if (pid) openPersonDrawer(pid);
@@ -625,6 +642,8 @@ function setTreeMode(mode) {
     fanCtrls.classList.add('hidden');
     fanCtrls.classList.remove('flex');
     renderFullFamily();
+    if (ffAutoFitted) requestAnimationFrame(fitFfZoom);
+    else applyFfTransform();
   } else {
     fullEl.classList.add('hidden');
     fanEl.classList.remove('hidden');
@@ -635,26 +654,62 @@ function setTreeMode(mode) {
   if (window.lucide) lucide.createIcons();
 }
 
-function applyFfZoom(next) {
-  ffZoom = Math.max(0.35, Math.min(1.5, Math.round(next * 100) / 100));
+function applyFfTransform() {
   const scaleWrap = document.getElementById('fullFamilyScaleWrap');
   const label = document.getElementById('ffZoomLabel');
   if (scaleWrap) {
-    scaleWrap.style.transform = `scale(${ffZoom})`;
-    scaleWrap.style.width = ffZoom < 1 ? `${Math.round(100 / ffZoom)}%` : '100%';
+    scaleWrap.style.transform = `translate3d(${Math.round(ffPanX)}px, ${Math.round(ffPanY)}px, 0) scale(${ffZoom})`;
   }
   if (label) label.textContent = `${Math.round(ffZoom * 100)}%`;
+}
+
+function zoomFfAt(nextZoom, anchorX, anchorY) {
+  const container = document.getElementById('fullFamilyContainer');
+  if (!container) return;
+  const clamped = Math.max(0.3, Math.min(2.0, Math.round(nextZoom * 100) / 100));
+  const cx = anchorX != null ? anchorX : container.clientWidth / 2;
+  const cy = anchorY != null ? anchorY : container.clientHeight / 2;
+  const worldX = (cx - ffPanX) / ffZoom;
+  const worldY = (cy - ffPanY) / ffZoom;
+  ffZoom = clamped;
+  ffPanX = cx - worldX * ffZoom;
+  ffPanY = cy - worldY * ffZoom;
+  ffAutoFitted = false;
+  applyFfTransform();
 }
 
 function fitFfZoom() {
   const container = document.getElementById('fullFamilyContainer');
   const tree = document.getElementById('fullFamilyTree');
   if (!container || !tree) return;
-  const availW = Math.max(320, container.clientWidth - 48);
-  const naturalW = 2100;
-  const ratio = Math.min(1, Math.max(0.35, availW / naturalW));
-  applyFfZoom(ratio);
-  container.scrollLeft = 0;
+  const cw = Math.max(320, container.clientWidth);
+  const ch = Math.max(320, container.clientHeight);
+  const tw = tree.offsetWidth || 2080;
+  const th = tree.offsetHeight || 760;
+  const padX = 24;
+  const padTop = 44;
+  const padBottom = 16;
+  const ratio = Math.min((cw - padX * 2) / tw, (ch - padTop - padBottom) / th, 1.15);
+  ffZoom = Math.max(0.35, Math.round(ratio * 100) / 100);
+  ffPanX = (cw - tw * ffZoom) / 2;
+  ffPanY = padTop + Math.max(0, (ch - padTop - padBottom - th * ffZoom) / 2);
+  ffAutoFitted = true;
+  applyFfTransform();
+}
+
+function resetFf100() {
+  const container = document.getElementById('fullFamilyContainer');
+  const tree = document.getElementById('fullFamilyTree');
+  if (!container || !tree) return;
+  const cw = container.clientWidth || 1000;
+  const ch = container.clientHeight || 600;
+  const tw = tree.offsetWidth || 2080;
+  const th = tree.offsetHeight || 760;
+  ffZoom = 1;
+  ffPanX = (cw - tw) / 2;
+  ffPanY = Math.min(40, (ch - th) / 2);
+  ffAutoFitted = false;
+  applyFfTransform();
 }
 
 // =============================================================================
@@ -713,7 +768,7 @@ function renderFanChart() {
   const selfColors = branchColors(selfBranch, true);
   const selfG = rootG.append('g').attr('class', 'fan-node')
     .attr('opacity', activeBranchFilter && selfBranch !== activeBranchFilter ? 0.25 : 1)
-    .on('click', () => { if (selfData) openPersonDrawer(selfData.id); });
+    .on('click', () => { if (!fanDragMoved && selfData) openPersonDrawer(selfData.id); });
 
   selfG.append('path')
     .attr('d', arcSelf())
@@ -771,6 +826,7 @@ function renderFanChart() {
         .attr('class', 'fan-node')
         .attr('opacity', activeBranchFilter && branch !== activeBranchFilter ? 0.22 : 1)
         .on('click', () => {
+          if (fanDragMoved) return;
           if (person) openPersonDrawer(person.id);
           else openEmptySlotDrawer(ahnen, ahnenMap);
         });
@@ -1929,10 +1985,57 @@ function bindUiEvents() {
     btn.addEventListener('click', () => switchTreeRoot(btn.dataset.root));
   });
 
-  document.getElementById('ffZoomOutBtn').addEventListener('click', () => applyFfZoom(ffZoom - 0.1));
-  document.getElementById('ffZoomInBtn').addEventListener('click', () => applyFfZoom(ffZoom + 0.1));
+  document.getElementById('ffZoomOutBtn').addEventListener('click', () => zoomFfAt(ffZoom - 0.12));
+  document.getElementById('ffZoomInBtn').addEventListener('click', () => zoomFfAt(ffZoom + 0.12));
   document.getElementById('ffZoomFitBtn').addEventListener('click', fitFfZoom);
-  document.getElementById('ffZoomResetBtn').addEventListener('click', () => applyFfZoom(1));
+  document.getElementById('ffZoomResetBtn').addEventListener('click', resetFf100);
+
+  // Full Family Canvas: Left-click drag to pan (anywhere, even starting on a card) + wheel pan/zoom
+  const ffContainer = document.getElementById('fullFamilyContainer');
+  ffContainer.addEventListener('pointerdown', e => {
+    if (e.button !== 0) return;
+    if (e.target.closest('#ffZoomOutBtn, #ffZoomInBtn, #ffZoomFitBtn, #ffZoomResetBtn')) return;
+    ffIsDragging = true;
+    ffDragMoved = false;
+    ffDragOriginX = e.clientX;
+    ffDragOriginY = e.clientY;
+    ffStartPanX = ffPanX;
+    ffStartPanY = ffPanY;
+  });
+  window.addEventListener('pointermove', e => {
+    if (!ffIsDragging) return;
+    const dx = e.clientX - ffDragOriginX;
+    const dy = e.clientY - ffDragOriginY;
+    if (!ffDragMoved && Math.hypot(dx, dy) > 5) {
+      ffDragMoved = true;
+      ffAutoFitted = false;
+    }
+    if (ffDragMoved) {
+      ffPanX = ffStartPanX + dx;
+      ffPanY = ffStartPanY + dy;
+      applyFfTransform();
+    }
+  });
+  window.addEventListener('pointerup', () => {
+    if (!ffIsDragging) return;
+    ffIsDragging = false;
+    if (ffDragMoved) {
+      setTimeout(() => { ffDragMoved = false; }, 0);
+    }
+  });
+  ffContainer.addEventListener('wheel', e => {
+    e.preventDefault();
+    const rect = ffContainer.getBoundingClientRect();
+    if (e.ctrlKey || e.metaKey) {
+      const factor = e.deltaY < 0 ? 1.08 : 0.92;
+      zoomFfAt(ffZoom * factor, e.clientX - rect.left, e.clientY - rect.top);
+    } else {
+      ffPanX -= e.deltaX;
+      ffPanY -= e.deltaY;
+      ffAutoFitted = false;
+      applyFfTransform();
+    }
+  }, { passive: false });
 
   document.getElementById('genSelect').addEventListener('change', e => {
     maxGen = parseInt(e.target.value, 10);
@@ -1957,18 +2060,43 @@ function bindUiEvents() {
 
   const fanContainer = document.getElementById('fanContainer');
   fanContainer.addEventListener('pointerdown', e => {
-    if (e.target.closest('.fan-node') || e.target.closest('button')) return;
+    if (e.button !== 0 || e.target.closest('button')) return;
     isDragging = true;
+    fanDragMoved = false;
+    fanOriginX = e.clientX;
+    fanOriginY = e.clientY;
     dragStartX = e.clientX - fanPanX;
     dragStartY = e.clientY - fanPanY;
   });
   window.addEventListener('pointermove', e => {
     if (!isDragging) return;
-    fanPanX = e.clientX - dragStartX;
-    fanPanY = e.clientY - dragStartY;
-    renderFanChart();
+    if (!fanDragMoved && Math.hypot(e.clientX - fanOriginX, e.clientY - fanOriginY) > 5) {
+      fanDragMoved = true;
+    }
+    if (fanDragMoved) {
+      fanPanX = e.clientX - dragStartX;
+      fanPanY = e.clientY - dragStartY;
+      renderFanChart();
+    }
   });
-  window.addEventListener('pointerup', () => { isDragging = false; });
+  window.addEventListener('pointerup', () => {
+    if (!isDragging) return;
+    isDragging = false;
+    if (fanDragMoved) {
+      setTimeout(() => { fanDragMoved = false; }, 0);
+    }
+  });
+  fanContainer.addEventListener('wheel', e => {
+    e.preventDefault();
+    if (e.ctrlKey || e.metaKey) {
+      const factor = e.deltaY < 0 ? 1.08 : 0.92;
+      fanZoom = Math.max(0.65, Math.min(2.6, +(fanZoom * factor).toFixed(2)));
+    } else {
+      fanPanX -= e.deltaX;
+      fanPanY -= e.deltaY;
+    }
+    renderFanChart();
+  }, { passive: false });
 
   document.getElementById('personOverlay').addEventListener('click', closePersonDrawer);
 
@@ -2063,6 +2191,7 @@ function bindUiEvents() {
   });
 
   window.addEventListener('resize', () => {
+    if (currentView === 'tree' && treeMode === 'full' && ffAutoFitted) fitFfZoom();
     if (currentView === 'tree' && treeMode === 'fan') renderFanChart();
     if (currentView === 'places') renderMap();
   });

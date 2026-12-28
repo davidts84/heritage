@@ -15,7 +15,7 @@
   <div class="heritage-top-ribbon w-full relative z-20"></div>
 
   <!-- Minimal Archival Header -->
-  <header class="w-full px-4 sm:px-6 pt-4 pb-2.5 flex flex-wrap items-center justify-between gap-3 z-20 relative">
+  <header class="w-full px-3 sm:px-5 pt-2.5 pb-1.5 flex flex-wrap items-center justify-between gap-2 z-20 relative">
     <div class="flex items-center gap-3 min-w-0">
       <div class="w-9 h-9 rounded-full bg-gradient-to-br from-[#E2B570] to-[#A97532] shadow-lg flex items-center justify-center shrink-0">
         <span id="archiveMonogram" class="font-serif-archival text-sm font-bold text-[#0C1322] tracking-wide">FA</span>
@@ -72,13 +72,13 @@
   </div>
 
   <!-- Main Workspace -->
-  <main id="appMain" class="flex-1 w-full max-w-7xl mx-auto px-3 sm:px-6 pb-24 pt-2 relative">
+  <main id="appMain" class="flex-1 w-full px-2 sm:px-4 pb-16 pt-1 relative">
 
     <!-- VIEW 1: TREE (FULL FAMILY + HALF-CIRCLE FAN CHART) -->
     <section id="view-tree" class="view-section">
       <div class="bg-white border border-[#D4DCE6] rounded-2xl card-shadow overflow-hidden relative">
         <!-- Top Subtle Control Strip -->
-        <div class="tree-toolbar-bg px-4 sm:px-5 py-3 border-b border-[#D5C9B5] flex flex-wrap items-center justify-between gap-3">
+        <div class="tree-toolbar-bg px-3 sm:px-4 py-2 border-b border-[#D5C9B5] flex flex-wrap items-center justify-between gap-2">
           <div class="flex flex-wrap items-center gap-2.5 text-xs">
             <div id="treeModeSwitcher" class="inline-flex items-center gap-0.5 p-0.5 rounded-full bg-[#E9EEF4] border border-[#D4DCE6]" role="group" aria-label="Tree layout mode">
               <button type="button" data-mode="full" class="mode-pill px-2.5 py-1 rounded-full text-[11px] font-medium tab-active transition cursor-pointer">Full Family</button>
@@ -116,38 +116,39 @@
           </div>
         </div>
 
-        <!-- Full Family All-Generations Overview (Default Homepage) -->
-        <div id="fullFamilyContainer" class="tree-canvas-bg relative w-full overflow-auto custom-scroll px-4 sm:px-6 py-6 sm:py-8">
+        <!-- Full Family All-Generations Overview (Default Homepage — Interactive Pan & Zoom Canvas) -->
+        <div id="fullFamilyContainer" class="tree-canvas-bg relative w-full h-[calc(100vh-168px)] min-h-[520px] overflow-hidden select-none cursor-grab active:cursor-grabbing">
+          <!-- Subtle Pan/Click Hint -->
+          <div class="pointer-events-none absolute top-3 left-3 z-20 text-[11px] text-[#5C6B7C] bg-white/88 backdrop-blur-sm px-3 py-1 rounded-full border border-[#DCE3EC] shadow-sm">
+            Left-click &amp; drag to pan · Click any card for dossier
+          </div>
           <!-- Floating Zoom Controls for Full Family View -->
-          <div class="sticky top-2 z-20 flex justify-end mb-2 pointer-events-none">
-            <div class="pointer-events-auto inline-flex items-center gap-0.5 p-1 rounded-full bg-[#FCF9F3]/95 backdrop-blur-sm border border-[#D9CEBA] pill-shadow">
-              <button id="ffZoomOutBtn" type="button" title="Zoom out"
-                class="w-7 h-7 rounded-full flex items-center justify-center text-[#231F1B] hover:bg-[#ECE4D4] transition cursor-pointer">
-                <i data-lucide="minus" class="w-3.5 h-3.5"></i>
-              </button>
-              <span id="ffZoomLabel" class="px-1.5 text-[11px] font-medium text-[#665E54] tabular-nums min-w-[40px] text-center">100%</span>
-              <button id="ffZoomInBtn" type="button" title="Zoom in"
-                class="w-7 h-7 rounded-full flex items-center justify-center text-[#231F1B] hover:bg-[#ECE4D4] transition cursor-pointer">
-                <i data-lucide="plus" class="w-3.5 h-3.5"></i>
-              </button>
-              <button id="ffZoomFitBtn" type="button" title="Fit entire family on screen"
-                class="px-2.5 h-7 rounded-full text-[11px] font-medium text-[#231F1B] hover:bg-[#ECE4D4] transition cursor-pointer border-l border-[#E6DCCA] ml-0.5">
-                Fit
-              </button>
-              <button id="ffZoomResetBtn" type="button" title="Reset to 100%"
-                class="px-2 h-7 rounded-full text-[11px] font-medium text-[#665E54] hover:bg-[#ECE4D4] hover:text-[#231F1B] transition cursor-pointer">
-                100%
-              </button>
-            </div>
+          <div class="absolute top-3 right-3 z-20 inline-flex items-center gap-0.5 p-1 rounded-full bg-[#FCF9F3]/95 backdrop-blur-sm border border-[#D9CEBA] pill-shadow">
+            <button id="ffZoomOutBtn" type="button" title="Zoom out"
+              class="w-7 h-7 rounded-full flex items-center justify-center text-[#231F1B] hover:bg-[#ECE4D4] transition cursor-pointer">
+              <i data-lucide="minus" class="w-3.5 h-3.5"></i>
+            </button>
+            <span id="ffZoomLabel" class="px-1.5 text-[11px] font-medium text-[#665E54] tabular-nums min-w-[40px] text-center">100%</span>
+            <button id="ffZoomInBtn" type="button" title="Zoom in"
+              class="w-7 h-7 rounded-full flex items-center justify-center text-[#231F1B] hover:bg-[#ECE4D4] transition cursor-pointer">
+              <i data-lucide="plus" class="w-3.5 h-3.5"></i>
+            </button>
+            <button id="ffZoomFitBtn" type="button" title="Fit entire family on screen"
+              class="px-2.5 h-7 rounded-full text-[11px] font-medium text-[#231F1B] hover:bg-[#ECE4D4] transition cursor-pointer border-l border-[#E6DCCA] ml-0.5">
+              Fit
+            </button>
+            <button id="ffZoomResetBtn" type="button" title="Zoom to 100% centered"
+              class="px-2 h-7 rounded-full text-[11px] font-medium text-[#665E54] hover:bg-[#ECE4D4] hover:text-[#231F1B] transition cursor-pointer">
+              100%
+            </button>
           </div>
-          <div id="fullFamilyScaleWrap" class="relative z-10 mx-auto transition-transform duration-150 ease-out" style="transform-origin: top left;">
-            <div id="fullFamilyTree" class="min-w-[2060px] max-w-[2160px] mx-auto space-y-5"></div>
+          <div id="fullFamilyScaleWrap" class="absolute top-0 left-0 will-change-transform" style="transform-origin: 0 0;">
+            <div id="fullFamilyTree" class="w-[2080px] px-6 py-6 space-y-4"></div>
           </div>
-          <div id="fullFamilyLegend" class="mt-6 pt-4 border-t border-[#E6DCCA] flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-[11px] text-[#665E54]"></div>
         </div>
 
         <!-- Fan Chart Canvas -->
-        <div id="fanContainer" class="hidden relative w-full h-[460px] sm:h-[540px] lg:h-[600px] overflow-hidden select-none bg-[#FCF9F3] cursor-grab active:cursor-grabbing">
+        <div id="fanContainer" class="hidden relative w-full h-[calc(100vh-168px)] min-h-[520px] overflow-hidden select-none bg-[#FCF9F3] cursor-grab active:cursor-grabbing">
           <svg id="fanSvg" class="w-full h-full"></svg>
 
           <!-- Empty/Guidance Hint -->
@@ -173,12 +174,12 @@
         </div>
 
         <!-- Immediate Family Strip -->
-        <div id="immediateFamilyBar" class="border-t border-[#E6DCCA] bg-[#FAF6EE] px-4 py-3.5 flex flex-wrap items-center justify-between gap-3"></div>
+        <div id="immediateFamilyBar" class="border-t border-[#E6DCCA] bg-[#FAF6EE] px-3 sm:px-4 py-2 flex flex-wrap items-center justify-between gap-2"></div>
       </div>
     </section>
 
     <!-- VIEW 2: ARTIFACTS (VERIFIED ARCHIVAL SOURCES) -->
-    <section id="view-artifacts" class="view-section hidden">
+    <section id="view-artifacts" class="view-section hidden max-w-7xl mx-auto pt-2">
       <div class="flex flex-wrap items-end justify-between gap-4 mb-5">
         <div>
           <p class="text-[11px] uppercase tracking-[0.14em] text-[#665E54] font-semibold mb-1">Archival Leads &amp; Primary Indexes</p>
@@ -208,7 +209,7 @@
     </section>
 
     <!-- VIEW 3: TIMELINE -->
-    <section id="view-timeline" class="view-section hidden">
+    <section id="view-timeline" class="view-section hidden max-w-6xl mx-auto pt-2">
       <div class="flex flex-wrap items-end justify-between gap-4 mb-6">
         <div>
           <p class="text-[11px] uppercase tracking-[0.14em] text-[#665E54] font-semibold mb-1">Chronology · 1492 to Present</p>
@@ -227,10 +228,10 @@
 
     <!-- VIEW 4: PLACES (D3 + TOPOJSON VECTOR MAP) -->
     <section id="view-places" class="view-section hidden">
-      <div class="flex flex-wrap items-end justify-between gap-4 mb-4">
+      <div class="flex flex-wrap items-end justify-between gap-3 mb-3 px-1">
         <div>
-          <p class="text-[11px] uppercase tracking-[0.14em] text-[#665E54] font-semibold mb-1">Geography &amp; Diaspora Routes</p>
-          <h2 class="font-serif-archival text-2xl sm:text-3xl font-semibold text-[#231F1B]">Places Across Time</h2>
+          <p class="text-[11px] uppercase tracking-[0.14em] text-[#665E54] font-semibold mb-0.5">Geography &amp; Diaspora Routes</p>
+          <h2 class="font-serif-archival text-xl sm:text-2xl font-semibold text-[#231F1B]">Places Across Time</h2>
         </div>
 
         <div id="eraFilters" class="inline-flex flex-wrap items-center gap-1 p-1 rounded-full bg-[#ECE4D4] border border-[#D9CEBA]">
@@ -241,9 +242,9 @@
         </div>
       </div>
 
-      <div class="grid grid-cols-1 lg:grid-cols-3 gap-4">
+      <div class="grid grid-cols-1 lg:grid-cols-4 gap-3">
         <!-- Map Box -->
-        <div class="lg:col-span-2 bg-[#FCF9F3] border border-[#D9CEBA] rounded-2xl card-shadow overflow-hidden relative min-h-[380px] sm:min-h-[460px]">
+        <div class="lg:col-span-3 bg-[#FCF9F3] border border-[#D9CEBA] rounded-2xl card-shadow overflow-hidden relative min-h-[460px]">
           <div id="mapStatus" class="absolute top-3 left-3 z-10 text-[11px] px-2.5 py-1 rounded-full bg-white/92 border border-[#D4DCE6] text-[#334155] backdrop-blur-sm shadow-sm">
             Loading world map…
           </div>
@@ -265,8 +266,8 @@
               World
             </button>
           </div>
-          <svg id="placesSvg" class="w-full h-[400px] sm:h-[480px] block bg-[#DDE5EE] cursor-grab active:cursor-grabbing"></svg>
-          <div class="px-4 py-2.5 border-t border-[#E6DCCA] bg-[#FAF6EE] flex flex-wrap items-center gap-4 text-[11px] text-[#665E54]">
+          <svg id="placesSvg" class="w-full h-[calc(100vh-250px)] min-h-[460px] block bg-[#DDE5EE] cursor-grab active:cursor-grabbing"></svg>
+          <div class="px-4 py-2 border-t border-[#E6DCCA] bg-[#FAF6EE] flex flex-wrap items-center gap-4 text-[11px] text-[#665E54]">
             <span class="inline-flex items-center gap-1.5"><span class="w-4 border-t-2 border-dashed border-[#B87D4B]"></span>Paternal (Spain → Turkey → Haifa)</span>
             <span class="inline-flex items-center gap-1.5"><span class="w-4 border-t-2 border-dashed border-[#5E7F6E]"></span>Maternal (Iraq → Haifa)</span>
             <span class="inline-flex items-center gap-1.5"><span class="w-4 border-t-2 border-dashed border-[#53748C]"></span>Modern (Haifa → Odessa, FL)</span>
@@ -274,15 +275,15 @@
         </div>
 
         <!-- Place Details Panel -->
-        <div id="placeDetailPanel" class="bg-[#FCF9F3] border border-[#D9CEBA] rounded-2xl card-shadow p-5 flex flex-col justify-between"></div>
+        <div id="placeDetailPanel" class="lg:col-span-1 bg-[#FCF9F3] border border-[#D9CEBA] rounded-2xl card-shadow p-4 flex flex-col justify-between overflow-y-auto custom-scroll max-h-[calc(100vh-205px)]"></div>
       </div>
 
       <!-- Compact Place Chips -->
-      <div id="placesList" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2.5 mt-4"></div>
+      <div id="placesList" class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-7 gap-2 mt-3"></div>
     </section>
 
     <!-- VIEW 5: SUMMARY (BOOK-LIKE NARRATIVE) -->
-    <section id="view-summary" class="view-section hidden">
+    <section id="view-summary" class="view-section hidden max-w-6xl mx-auto pt-2">
       <div class="grid grid-cols-1 lg:grid-cols-4 gap-6">
         <!-- Side Section Rail -->
         <aside class="lg:col-span-1">
