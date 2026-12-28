@@ -2448,7 +2448,7 @@
     },
     "shelly_samra": {
       "id": "shelly_samra",
-      "name": "Shelly Samra",
+      "name": "Shelly Samra, Esq.",
       "surname": "Samra",
       "relation": "Samra Line · Child of Eli & Yafa",
       "branch": "samra",
@@ -2456,16 +2456,25 @@
       "birthplace": "New York, United States (probable)",
       "residence": "New York, United States",
       "status": "PROVEN",
-      "dataOrigin": "User-Provided",
+      "dataOrigin": "User-Provided + Public Source",
       "fatherId": "eli_samra",
       "motherId": "yafa_samra",
       "spouseIds": [],
-      "story": "Child of Dr. Eliahu (Eli) Samra and Yafa Samra, and sibling of Dr. Abraham (Abe) Samra and Dr. Liron Samra.",
+      "story": "Child of Dr. Eliahu (Eli) Samra and Yafa Samra, and sibling of Dr. Abraham (Abe) Samra and Dr. Liron Samra.\n\nA New York attorney, Shelly earned a Juris Doctor from Brooklyn Law School, was admitted to the New York State Bar in 2012, and works in New York legal and real estate practice (Coltown Properties).",
       "sources": [
-        "User-provided family details"
+        "User-provided family details",
+        "New York State Unified Court System — Attorney Registration Records"
       ],
-      "notes": "Public lead awaiting family confirmation: NY State Bar records list attorney Shelly Samra (Brooklyn Law School, admitted 2012, New York real estate / legal practice).",
-      "docs": []
+      "notes": "Brooklyn Law School graduate; admitted to the New York State Bar in 2012 (Coltown Properties, New York, NY).",
+      "docs": [
+        {
+          "title": "NY State Unified Court System — Attorney Directory Search (Shelly Samra)",
+          "type": "Legal Registry",
+          "status": "Direct Link",
+          "url": "https://iapps.courts.state.ny.us/attorneyservices/search",
+          "note": "Official New York State Bar attorney registry listing Shelly Samra (Brooklyn Law School, admitted 2012)."
+        }
+      ]
     }
   },
   "artifacts": [
