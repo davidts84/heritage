@@ -1341,11 +1341,12 @@
       "fatherId": "boris_miller",
       "motherId": "anna_miller",
       "spouseIds": [],
-      "story": "Middle child (daughter) of Boris (Buzi) Miller and Anna Abramovna Miller. Taught Russian language and literature; noted in the 2013 interview for annotating classic volumes of Pushkin and Dostoevsky.",
+      "story": "Middle child (daughter) of Boris (Buzi) Miller and Anna Abramovna Miller; sister of Mark Borisovich Miller and Izrail Miller. Taught Russian language and literature and was noted in the 2013 interview for annotating classic volumes of Pushkin and Dostoevsky. Mother of two sons: **Alexander Shomron** and **Michael Shomron**.",
       "sources": [
-        "Birobidzhaner Shtern (Apr 16, 2013 interview)"
+        "Birobidzhaner Shtern (Apr 16, 2013 interview)",
+        "User-provided family details"
       ],
-      "notes": "Documented in the April 16, 2013 Birobidzhaner Shtern interview.",
+      "notes": "Documented in the April 16, 2013 Birobidzhaner Shtern interview. Sons: Alexander Shomron and Michael Shomron (user-provided).",
       "docs": [
         {
           "title": "Birobidzhaner Shtern (Apr 16, 2013) — «Жизнь на полном ходу»",
@@ -1355,6 +1356,48 @@
           "note": "Mentions Sofya teaching Russian language and literature."
         }
       ]
+    },
+    "alexander_shomron": {
+      "id": "alexander_shomron",
+      "name": "Alexander Shomron",
+      "surname": "Shomron",
+      "relation": "Sofya Miller’s Son (Evelina’s First Cousin)",
+      "branch": "vladykina",
+      "dates": "Dates pending",
+      "birthplace": "",
+      "residence": "",
+      "status": "PROVEN",
+      "dataOrigin": "User-Provided",
+      "fatherId": null,
+      "motherId": "sofya_miller",
+      "spouseIds": [],
+      "story": "Son of Sofya Miller; brother of Michael Shomron and grandson of Soviet Yiddish writer Boris (Buzi) Miller and Anna Abramovna Miller.",
+      "sources": [
+        "User-provided family details"
+      ],
+      "notes": "User-provided family detail. Add birth year, father’s name, and current residence when known.",
+      "docs": []
+    },
+    "michael_shomron": {
+      "id": "michael_shomron",
+      "name": "Michael Shomron",
+      "surname": "Shomron",
+      "relation": "Sofya Miller’s Son (Evelina’s First Cousin)",
+      "branch": "vladykina",
+      "dates": "Dates pending",
+      "birthplace": "",
+      "residence": "",
+      "status": "PROVEN",
+      "dataOrigin": "User-Provided",
+      "fatherId": null,
+      "motherId": "sofya_miller",
+      "spouseIds": [],
+      "story": "Son of Sofya Miller; brother of Alexander Shomron and grandson of Soviet Yiddish writer Boris (Buzi) Miller and Anna Abramovna Miller.",
+      "sources": [
+        "User-provided family details"
+      ],
+      "notes": "User-provided family detail. Add birth year, father’s name, and current residence when known.",
+      "docs": []
     },
     "izrail_miller": {
       "id": "izrail_miller",
