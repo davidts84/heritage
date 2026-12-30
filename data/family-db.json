@@ -2495,7 +2495,7 @@
       "fatherId": "eliyahu_samra",
       "motherId": "julia_samra",
       "spouseIds": [],
-      "story": "Son of Eliyahu Samra and Julia Samra, and brother of Sultana Amber (née Samra) and Avraham (Abraham) Samra.",
+      "story": "Son of Eliyahu Samra and Julia Samra, and brother of Sultana Amber (née Samra) and Avraham (Abraham) Samra. Father of Eli Somech.",
       "sources": [
         "User-provided family details"
       ],
@@ -2740,6 +2740,28 @@
         "User-provided family details"
       ],
       "notes": "Confirm birth date, mother’s name, married surname (if any), and residence.",
+      "docs": []
+    },
+    "eli_somech": {
+      "id": "eli_somech",
+      "name": "Eli Somech",
+      "surname": "Somech",
+      "relation": "Samra Line · Son of Lulu Samra",
+      "branch": "samra",
+      "dates": "Dates pending",
+      "birthplace": "Israel (probable)",
+      "residence": "Israel (probable)",
+      "status": "PROVEN",
+      "dataOrigin": "User-Provided",
+      "fatherId": "lulu_samra",
+      "motherId": null,
+      "spouseIds": [],
+      "childNote": "Son",
+      "story": "Son of Lulu Samra (Samra family line; first cousin of Dr. Eliahu Samra, Carmela Samra, and the Amber siblings). Studied physics at the Technion – Israel Institute of Technology in Haifa.",
+      "sources": [
+        "User-provided family details"
+      ],
+      "notes": "Studied physics at the Technion. Note: surname Somech (סומך) alongside Samra branch. Confirm birth date, Technion graduation year, career, and family details.",
       "docs": []
     }
   },
