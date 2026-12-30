@@ -1265,7 +1265,7 @@
       "fatherId": "yacov_amber",
       "motherId": "sultana_amber",
       "spouseIds": [],
-      "story": "Son of Yacov Amber and Sultana Amber (née Samra), who came from Hai, Iraq and settled in Ashkelon, Israel. Brother of Nira (Ira), Zamir, Ornat (Suad), Ovadya, and David; father of Jacob, Liat, and Daniel Amber. Confirmed the family flew from Baghdad to Lod in December 1950 aboard a “Constellation” aircraft during Operation Ezra and Nehemiah.",
+      "story": "Son of Yacov Amber and Sultana Amber (née Samra), who came from Hai, Iraq and settled in Ashkelon, Israel. Brother of Nira (Ira), Zamir, Ornat (Suad), Ovadya, and David; father of Jacob, Liat, Daniel, and Yael Amber. Confirmed the family flew from Baghdad to Lod in December 1950 aboard a “Constellation” aircraft during Operation Ezra and Nehemiah.",
       "sources": [
         "User-provided family details"
       ],
@@ -2516,7 +2516,7 @@
       "fatherId": "eliyahu_amber",
       "motherId": null,
       "spouseIds": [],
-      "story": "Son of Eliyahu Amber and brother of Liat and Daniel Amber.",
+      "story": "Son of Eliyahu Amber and brother of Liat, Daniel, and Yael Amber.",
       "sources": [
         "User-provided family details"
       ],
@@ -2538,7 +2538,7 @@
       "fatherId": "eliyahu_amber",
       "motherId": null,
       "spouseIds": [],
-      "story": "Daughter of Eliyahu Amber and sister of Jacob and Daniel Amber.",
+      "story": "Daughter of Eliyahu Amber and sister of Jacob, Daniel, and Yael Amber.",
       "sources": [
         "User-provided family details"
       ],
@@ -2713,11 +2713,33 @@
       "motherId": null,
       "spouseIds": [],
       "childNote": "Son",
-      "story": "Son of Eliyahu Amber and brother of Jacob and Liat Amber.",
+      "story": "Son of Eliyahu Amber and brother of Jacob, Liat, and Yael Amber.",
       "sources": [
         "User-provided family details"
       ],
       "notes": "Confirm birth date, mother’s name, residence, and family details.",
+      "docs": []
+    },
+    "yael_amber": {
+      "id": "yael_amber",
+      "name": "Yael Amber",
+      "surname": "Amber",
+      "relation": "Ambar Line · Daughter of Eliyahu Amber",
+      "branch": "ambar",
+      "dates": "Living",
+      "birthplace": "Israel (probable)",
+      "residence": "",
+      "status": "PROVEN",
+      "dataOrigin": "User-Provided",
+      "fatherId": "eliyahu_amber",
+      "motherId": null,
+      "spouseIds": [],
+      "childNote": "Daughter",
+      "story": "Daughter of Eliyahu Amber and sister of Jacob, Liat, and Daniel Amber.",
+      "sources": [
+        "User-provided family details"
+      ],
+      "notes": "Confirm birth date, mother’s name, married surname (if any), and residence.",
       "docs": []
     }
   },
