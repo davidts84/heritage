@@ -1265,7 +1265,7 @@
       "fatherId": "yacov_amber",
       "motherId": "sultana_amber",
       "spouseIds": [],
-      "story": "Son of Yacov Amber and Sultana Amber (née Samra), who came from Hai, Iraq and settled in Ashkelon, Israel. Brother of Nira (Ira), Zamir, Ornat (Suad), Ovadya, and David; father of Jacob and Liat Amber. Confirmed the family flew from Baghdad to Lod in December 1950 aboard a “Constellation” aircraft during Operation Ezra and Nehemiah.",
+      "story": "Son of Yacov Amber and Sultana Amber (née Samra), who came from Hai, Iraq and settled in Ashkelon, Israel. Brother of Nira (Ira), Zamir, Ornat (Suad), Ovadya, and David; father of Jacob, Liat, and Daniel Amber. Confirmed the family flew from Baghdad to Lod in December 1950 aboard a “Constellation” aircraft during Operation Ezra and Nehemiah.",
       "sources": [
         "User-provided family details"
       ],
@@ -1314,7 +1314,7 @@
       "fatherId": "yacov_amber",
       "motherId": "sultana_amber",
       "spouseIds": [],
-      "story": "Son of Yacov Amber and Sultana Amber (née Samra), who came from Hai, Iraq and settled in Ashkelon, Israel. Brother of Nira (Ira), Eliyahu, Ornat (Suad), Ovadya, and David; father of Asaf Amber.",
+      "story": "Son of Yacov Amber and Sultana Amber (née Samra), who came from Hai, Iraq and settled in Ashkelon, Israel. Brother of Nira (Ira), Eliyahu, Ornat (Suad), Ovadya, and David; father of Asaf and Nir Amber.",
       "sources": [
         "User-provided family details"
       ],
@@ -2516,12 +2516,13 @@
       "fatherId": "eliyahu_amber",
       "motherId": null,
       "spouseIds": [],
-      "story": "Son of Eliyahu Amber and brother of Liat Amber.",
+      "story": "Son of Eliyahu Amber and brother of Liat and Daniel Amber.",
       "sources": [
         "User-provided family details"
       ],
       "notes": "Confirm birth date, mother’s name, residence, and family details.",
-      "docs": []
+      "docs": [],
+      "childNote": "Son"
     },
     "liat_amber": {
       "id": "liat_amber",
@@ -2537,12 +2538,13 @@
       "fatherId": "eliyahu_amber",
       "motherId": null,
       "spouseIds": [],
-      "story": "Daughter of Eliyahu Amber and sister of Jacob Amber.",
+      "story": "Daughter of Eliyahu Amber and sister of Jacob and Daniel Amber.",
       "sources": [
         "User-provided family details"
       ],
       "notes": "Confirm birth date, mother’s name, married surname (if any), and residence.",
-      "docs": []
+      "docs": [],
+      "childNote": "Daughter"
     },
     "asaf_amber": {
       "id": "asaf_amber",
@@ -2558,12 +2560,13 @@
       "fatherId": "zamir_amber",
       "motherId": null,
       "spouseIds": [],
-      "story": "Son of Zamir Amber.",
+      "story": "Son of Zamir Amber and brother of Nir Amber.",
       "sources": [
         "User-provided family details"
       ],
       "notes": "Confirm birth date, mother’s name, residence, and family details.",
-      "docs": []
+      "docs": [],
+      "childNote": "Son"
     },
     "jackie_suad": {
       "id": "jackie_suad",
@@ -2671,6 +2674,50 @@
         "User-provided family details"
       ],
       "notes": "Public lead awaiting family confirmation: CPA Zeev Rosinek, partner at Troyaner, Gelber, Aloni & Co. (Israel).",
+      "docs": []
+    },
+    "nir_amber": {
+      "id": "nir_amber",
+      "name": "Nir Amber",
+      "surname": "Amber",
+      "relation": "Ambar Line · Son of Zamir Amber",
+      "branch": "ambar",
+      "dates": "Living",
+      "birthplace": "Israel (probable)",
+      "residence": "",
+      "status": "PROVEN",
+      "dataOrigin": "User-Provided",
+      "fatherId": "zamir_amber",
+      "motherId": null,
+      "spouseIds": [],
+      "childNote": "Son",
+      "story": "Son of Zamir Amber and brother of Asaf Amber.",
+      "sources": [
+        "User-provided family details"
+      ],
+      "notes": "Confirm birth date, mother’s name, residence, and family details.",
+      "docs": []
+    },
+    "daniel_amber": {
+      "id": "daniel_amber",
+      "name": "Daniel Amber",
+      "surname": "Amber",
+      "relation": "Ambar Line · Son of Eliyahu Amber",
+      "branch": "ambar",
+      "dates": "Living",
+      "birthplace": "Israel (probable)",
+      "residence": "",
+      "status": "PROVEN",
+      "dataOrigin": "User-Provided",
+      "fatherId": "eliyahu_amber",
+      "motherId": null,
+      "spouseIds": [],
+      "childNote": "Son",
+      "story": "Son of Eliyahu Amber and brother of Jacob and Liat Amber.",
+      "sources": [
+        "User-provided family details"
+      ],
+      "notes": "Confirm birth date, mother’s name, residence, and family details.",
       "docs": []
     }
   },
